@@ -506,7 +506,7 @@ window.__CENAS.dispensa = function (ctx) {
     dp.caixas = []; for (let k = 0; k < 4; k++) { const c = grp(8.5, 0, 0); c.add(box(2.0, 0.92, 1.6, k < 3 ? 0xD9C7A3 : 0xE8B86A, 0, 0.46, 0));
       c.add(placa(1.9, 0.6, tex(380, 120, (gg, w, h) => { txt(gg, "R$ 20 mil", w / 2, h / 2, 54, "#3A2E1E", 700); }))); c.children[1].position.set(0, 0.46, 0.81); D.add(c); dp.caixas.push(c); }
     dp.linha = box(4.6, 0.06, 0.06, 0xF4F6F9, 8.5, 3.0, 0.9); D.add(dp.linha);
-    dp.lt = placa(3.4, 0.6, tex(680, 120, (gg, w, h) => { txt(gg, "limite no ano: R$ 65 mil", w / 2, h / 2, 48, "#F4F6F9", 600); })); dp.lt.position.set(12.0, 2.55, 0.9); D.add(dp.lt);
+    dp.lt = placa(3.0, 0.53, tex(680, 120, (gg, w, h) => { txt(gg, "limite no ano: R$ 65 mil", w / 2, h / 2, 48, "#F4F6F9", 600); })); dp.lt.position.set(11.6, 2.55, 0.9); D.add(dp.lt);
     dp.x = placa(1.6, 1.6, tex(320, 320, (gg, w, h) => { gg.strokeStyle = "#FF6B5B"; gg.lineWidth = 46; gg.lineCap = "round"; gg.beginPath(); gg.moveTo(60, 60); gg.lineTo(260, 260); gg.moveTo(260, 60); gg.lineTo(60, 260); gg.stroke(); })); dp.x.position.set(11.6, 3.6, 1.0); D.add(dp.x);
     // aviso no mural + 3 dias uteis
     const mural = box(6.4, 4.6, 0.2, 0x3A4A42, 22, 3.0, -1.0); D.add(mural);

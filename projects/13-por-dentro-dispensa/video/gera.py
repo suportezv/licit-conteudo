@@ -60,7 +60,7 @@ chip("a75", at("02", "aviso"), st("03") - 0.3, "Lei 14.133, art. 75", 560, 1250,
 # ======================= 03: limites de valor em 2026
 cam(st("03") - 0.15, "dispensa", (-1.9, 3.6, 18.0), (-1.9, 3.0, 0), 50, mv=(0.05, 0, -0.2)); sfx(st("03") - 0.15, "whoosh", 0.6)
 cap(at("03", "Ela"), "Vale para compras", "de valor baixo")
-E("lim1", at("03", "até")); sfx(at("03", "até"), "levelup", 0.5)
+E("lim1", at("03", "Ela") + 0.25); sfx(at("03", "Ela") + 0.25, "levelup", 0.5)
 cap(at("03", "até"), "Compras e serviços:", "até R$ 65.492")
 E("lim2", at("03", "até", 2)); sfx(at("03", "até", 2), "levelup", 0.6)
 cap(at("03", "até", 2), "Obras, engenharia e veículos:", "até R$ 130.984")
@@ -69,7 +69,8 @@ chip("dec", at("03", "até"), st("04") - 0.3, "Decreto 12.807/2025", 470, 1250, 
 # ======================= 04: soma no ano
 cam(st("04") - 0.15, "dispensa", (9.9, 3.0, 14.5), (9.9, 2.3, 0), 50, mv=(0, 0, -0.2)); sfx(st("04") - 0.15, "whoosh", 0.6)
 cap(at("04", "E"), "O limite não vale", "compra por compra")
-E("soma", at("04", "soma")); [sfx(at("04", "soma") + 0.55 * k + 0.4, "sacks", 0.4) for k in range(4)]; sfx(at("04", "soma") + 2.15, "error_click", 0.6)
+TS = at("04", "E") + 0.35
+E("soma", TS); [sfx(TS + 0.55 * k + 0.4, "sacks", 0.4) for k in range(4)]; sfx(TS + 2.15, "error_click", 0.6)
 cap(at("04", "soma"), "Soma o mesmo ramo", "no ano inteiro")
 cap(at("04", "fatiar"), "Para ninguém fatiar", "uma compra grande")
 chip("a75b", at("04", "soma"), st("05") - 0.3, "Lei 14.133, art. 75, § 1º", 560, 1250, "mag")
@@ -133,7 +134,7 @@ cam(st("11") - 0.15, "escritorio", (0.9, 2.75, 3.8), (-0.3, 2.2, -3), 50, mv=(0,
 cap(at("11", "Por"), "Uma boa porta", "de entrada")
 for k, (w, txt_) in enumerate([("valor", "Valor menor"), ("menos", "Menos papel"), ("decisão", "Decisão rápida")]):
     chip(f"pe{k}", at("11", w), at("11", "Mas") - 0.2, txt_, 330 + 0 * k, 1150 + 120 * k, "mag"); sfx(at("11", w), "pop_soft", 0.5)
-corte(at("11", "Mas") - 0.1, "dispensa", (22, 9.5, 12.5), (22, 0.6, 2.6), 46, mv=(0, -0.04, -0.15))
+corte(at("11", "Mas") - 0.1, "dispensa", (22, 8.0, 14.5), (22, 0.0, 4.0), 46, mv=(0, -0.04, -0.15))
 cap(at("11", "Mas"), "Mas é dura", "com quem demora")
 cap(at("11", "Três"), "Três dias", "passam rápido")
 
