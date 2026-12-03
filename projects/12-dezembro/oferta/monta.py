@@ -22,7 +22,8 @@ def nivela(src,dst):
     subprocess.run(X+['-i','tmp/x.wav','-af',f'volume={-21-mean:.2f}dB,alimiter=limit=0.8',dst],timeout=60)
 import sys
 EP=sys.argv[1]
-SEG=[EP+'1','n2']; GAP=0.12; S={}; words=[]; t=0.35
+N2='n2c' if EP=='c' else 'n2'
+SEG=[EP+'1',N2]; GAP=0.12; S={}; words=[]; t=0.35
 Wd=lambda k:json.load(open(f'audio/{k}.json'))
 for k in SEG:
     nivela(f'audio/{k}.mp3',f'tmp/{k}.wav'); S[k]=t
@@ -51,7 +52,7 @@ def pill(d,cx,cy,t,f,fg=GRAF,bg=LIM,pad=(44,22)):
     d.rounded_rectangle((cx-w/2-pad[0],cy-h/2-pad[1],cx+w/2+pad[0],cy+h/2+pad[1]),(h+2*pad[1])//2,fill=bg); d.text((cx,cy),t,font=f,fill=fg,anchor='mm')
 
 # ---------- ancoras
-K=EP+'1'; tA=S[K]; tB=S['n2']-0.1; tTri=at('n2','30'); tDez=at('n2','dezembro'); tCar=at('n2','cartão')
+K=EP+'1'; tA=S[K]; tB=S[N2]-0.1; tTri=at(N2,'30'); tDez=at(N2,'dezembro'); tCar=at(N2,'cartão'); DL='31/dez' if EP=='c' else '19/dez'
 NUM=8 if EP=='a' else 1; ROT='dias para 19/dez' if NUM>1 else 'dia: é até amanhã'
 def cenaA(t):
     im=fundo(FLO); d=ImageDraw.Draw(im)
@@ -71,6 +72,29 @@ def cenaA(t):
             lay=lay.rotate(-6,resample=Image.BICUBIC).resize((int(620*s2),int(200*s2)),Image.BICUBIC)
             im.paste(lay,(int(W/2-lay.width/2),int(1330-lay.height/2)),lay)
     return im
+def cenaC(t):
+    im=fundo(FLO); d=ImageDraw.Draw(im)
+    pill(d,W/2,300,'Oferta de lançamento',font(46,600))
+    x0,y0,x1,y1=240,520,840,1240
+    d.rounded_rectangle((x0,y0,x1,y1),40,fill=SUP); d.rounded_rectangle((x0,y0,x1,y0+150),40,fill=GRAF); d.rectangle((x0,y0+110,x1,y0+150),fill=GRAF)
+    d.text((W/2,y0+75),'Dezembro',font=font(56,600),fill=BR,anchor='mm')
+    for xx in (x0+130,x1-130): d.rounded_rectangle((xx-18,y0-40,xx+18,y0+40),18,fill=(60,64,74))
+    tR=at(K,'prorrog'); t31=at(K,'31'); k=ease((t-t31+0.15)/0.35)
+    if k<1:
+        d.text((W/2,y0+400-int(80*k)),'19',font=font(330,600),fill=(GRAF if k==0 else (110,116,128)),anchor='mm')
+    if t>=tR and k<1:
+        kk=ease((t-tR)/0.25); d.line((x0+120,y0+520,x0+120+(x1-x0-240)*kk,y0+280),fill=(196,92,38),width=26)
+    if k>0:
+        lay=Image.new('RGBA',(600,400),(0,0,0,0)); ImageDraw.Draw(lay).text((300,200),'31',font=font(330,600),fill=FLO,anchor='mm')
+        lay=lay.resize((int(600*(1.5-0.5*k)),int(400*(1.5-0.5*k))),Image.BICUBIC); lay.putalpha(lay.getchannel('A').point(lambda a:int(a*k)))
+        im.paste(lay,(int(W/2-lay.width/2),int(y0+400-lay.height/2)),lay)
+    d.text((W/2,y1-90),'novo prazo para começar',font=font(38,600),fill=FLO,anchor='mm')
+    if t>=t31+0.5:
+        kk=cl((t-t31-0.5)/0.18); s2=1.6-0.6*ease(kk)
+        lay=Image.new('RGBA',(620,200),(0,0,0,0)); pill(ImageDraw.Draw(lay),310,100,'Comece até 31/dez',font(60,600),pad=(48,24))
+        lay=lay.resize((int(620*s2),int(200*s2)),Image.BICUBIC)
+        im.paste(lay,(int(W/2-lay.width/2),int(1330-lay.height/2)),lay)
+    return im
 def cartao(d,cx,cy):
     d.rounded_rectangle((cx-230,cy-145,cx+230,cy+145),28,fill=(60,64,74)); d.rectangle((cx-230,cy-80,cx+230,cy-30),fill=(30,33,42))
     d.rounded_rectangle((cx-180,cy+10,cx-80,cy+80),12,fill=(200,170,90)); d.text((cx+180,cy+70),'•••• 0000',font=font(34),fill=(200,206,214),anchor='rm')
@@ -85,13 +109,13 @@ def cenaB(t):
         d.rounded_rectangle((x,y,x+110,y+110),20,fill=LIM if on else (40,44,54))
         d.text((x+55,y+55),str(i+1),font=font(38,600),fill=GRAF if on else (110,116,128),anchor='mm')
     if t>=tDez-0.1:
-        kk=back((t-tDez+0.1)/0.35); pill(d,W/2,1160+30*(1-kk),'Para quem começa até 19/dez',font(44,600),BR,FLO)
+        kk=back((t-tDez+0.1)/0.35); pill(d,W/2,1160+30*(1-kk),'Para quem começa até '+DL,font(44,600),BR,FLO)
     if t>=tCar-0.1:
         kk=ease((t-tCar+0.1)/0.35); cy=1430+60*(1-kk); cartao(d,W/2,cy)
         if t>=tCar+0.25:
             k2=ease((t-tCar-0.25)/0.2); d.line((W/2-260,cy+170,W/2-260+520*k2,cy-170),fill=(196,92,38),width=22)
     return im
-CEN=[(0,cenaA),(tB,cenaB)]
+CEN=[(0,cenaC if EP=='c' else cenaA),(tB,cenaB)]
 p=subprocess.Popen(X+['-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-crf','16','-preset','fast','-pix_fmt','yuv420p','tmp/corpo.mp4'],stdin=subprocess.PIPE)
 N=round(T0*FPS)
 for n in range(N):
@@ -107,7 +131,7 @@ open('tmp/l.txt','w').write("file 'corpo.mp4'\nfile 'ass.mp4'\n")
 subprocess.run(X+['-f','concat','-safe','0','-i','tmp/l.txt','-c:v','libx264','-crf','16','-preset','fast','-pix_fmt','yuv420p','tmp/v.mp4'],timeout=600)
 def ts(x): h=int(x//3600); m=int(x%3600//60); return f"{h}:{m:02d}:{x%60:05.2f}"
 sub=["[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,6,2,2,60,60,110,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"]
-FIX={'Proficio':'Profissio','Licite,':'Licit,','Licite':'Licit','19':'19','30':'30'}
+FIX={'Profissiolicite':'Profissio Licit','Proficio':'Profissio','Licite,':'Licit,','Licite':'Licit','19':'19','30':'30'}
 blk=[]
 def flush():
     global blk
@@ -119,7 +143,7 @@ for a,b,w in words:
     blk.append((a,b,w))
 flush(); open('tmp/l.ass','w').write(''.join(sub))
 Sx=R+'remotion/public/sfx/'; CARIMBO='/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/audio/carimbo.wav'; TR=R+'remotion/public/trilha-tech-warm-33s.mp3'
-ev=[('swell',0.1,0.3)]+[('tique',0.15+0.09*i,0.3) for i in range(12)]+[(CARIMBO,1.3,0.7),('sweep',tB,0.3)]+[('tique',tTri+0.05*i,0.25) for i in range(0,30,3)]+[('pop',tDez,0.45),('move',tCar,0.35),(CARIMBO,tCar+0.3,0.5),('swell',T0+0.05,0.35),('typing',T0+T_CAMPO+0.2,0.3),('pop',T0+T_PIL,0.5),('shimmer',T0+T_URL,0.35)]
+ev=([('swell',0.1,0.3),('move',at(K,'prorrog'),0.4),('pop',at(K,'31')-0.15,0.5),(CARIMBO,at(K,'31')+0.5,0.7)] if EP=='c' else [('swell',0.1,0.3)]+[('tique',0.15+0.09*i,0.3) for i in range(12)]+[(CARIMBO,1.3,0.7)])+[('sweep',tB,0.3)]+[('tique',tTri+0.05*i,0.25) for i in range(0,30,3)]+[('pop',tDez,0.45),('move',tCar,0.35),(CARIMBO,tCar+0.3,0.5),('swell',T0+0.05,0.35),('typing',T0+T_CAMPO+0.2,0.3),('pop',T0+T_PIL,0.5),('shimmer',T0+T_URL,0.35)]
 CAM=lambda nm:nm if nm.startswith('/') else Sx+nm+'.mp3'
 ev=[e for e in ev if os.path.exists(CAM(e[0]))]
 cmd=X[:]; fc=[]; mix=[]
