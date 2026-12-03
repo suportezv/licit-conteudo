@@ -1,0 +1,96 @@
+<template>
+<style>
+  @font-face { font-family: Sora; src: url('assets/Sora-Variable.ttf') format('truetype'); font-weight: 100 800; }
+  #root { position:absolute; inset:0; font-family: Sora, sans-serif; }
+  #pausa { position:absolute; inset:0; }
+  #pausa .bg { position:absolute; inset:0; background:rgba(16,18,24,0.62); }
+  #pausa .ic { position:absolute; left:50%; top:760px; width:230px; height:230px; margin-left:-115px; border-radius:50%; background:#F4F6F9; display:flex; align-items:center; justify-content:center; gap:26px; box-shadow:0 12px 50px rgba(0,0,0,0.5); }
+  #pausa .ic i { display:block; width:30px; height:92px; background:#101218; border-radius:8px; }
+  #pausa .t1 { position:absolute; left:0; right:0; top:1040px; text-align:center; color:#F4F6F9; font-size:70px; font-weight:700; }
+  #pausa .t2 { position:absolute; left:0; right:0; top:1140px; text-align:center; color:#F4F6F9; font-size:38px; font-weight:700; opacity:0.95; }
+  #pausa .t2 b { color:#A8F27A; }
+  .pil { display:inline-block; padding:22px 40px 26px; border-radius:40px; background:rgba(30,50,41,0.9); border:3px solid #B8C5BC; text-align:center; min-width:380px; }
+  .pil .k { color:#B8C5BC; font-size:28px; font-weight:700; letter-spacing:0.2em; }
+  .pil .v { color:#F4F6F9; font-size:60px; font-weight:700; line-height:1.1; white-space:nowrap; }
+  .tag { position:absolute; display:inline-block; padding:12px 28px 14px; border-radius:28px; background:rgba(16,18,24,0.78); color:#F4F6F9; font-size:34px; font-weight:700; white-space:nowrap; }
+  .tag.mag { color:#A8F27A; } .tag.verde { color:#A8F27A; } .tag.amarelo { color:#F2C94C; }
+  #fim { position:absolute; inset:0; }
+  #fim .bg { position:absolute; left:0; right:0; bottom:0; height:1150px; background:linear-gradient(180deg, rgba(16,18,24,0) 0%, rgba(16,18,24,0.9) 22%, rgba(16,18,24,0.97) 100%); }
+  #fim .logo { position:absolute; left:50%; top:1080px; width:340px; margin-left:-170px; }
+  #fim .logo img { width:340px; display:block; }
+  #fim .nome { position:absolute; left:50%; top:1440px; width:560px; margin-left:-280px; }
+  #fim .nome img { width:560px; display:block; }
+  #fim .sub { position:absolute; left:0; right:0; top:1640px; text-align:center; color:#B8C5BC; font-size:34px; font-weight:700; }
+
+
+
+
+
+
+
+
+  #prod { position:absolute; left:100px; width:880px; top:1090px; border-radius:34px; background:#F4F6F9; box-shadow:0 22px 70px rgba(0,0,0,0.45); overflow:hidden; }
+  #prod .top { display:flex; align-items:center; gap:18px; padding:20px 30px; background:#243D32; }
+  #prod .top img { height:44px; } #prod .top span { color:#B8C5BC; font-size:28px; font-weight:500; }
+  #prod .corpo { padding:8px 28px 4px; }
+  #prod .ln { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 0; border-bottom:2px solid #E2E7E3; }
+  #prod .tx { display:flex; flex-direction:column; gap:4px; } #prod .tx b { font-size:32px; font-weight:600; color:#101218; } #prod .tx span { font-size:28px; color:#59616E; }
+  #prod .st { font-size:28px; font-weight:600; padding:6px 16px 8px; border-radius:16px; white-space:nowrap; }
+  #prod .st.ok { color:#243D32; background:#E1F4D4; } #prod .st.av { color:#7A4A00; background:#FBE3B4; }
+  #prod .ilu { color:#59616E; font-size:28px; text-align:right; padding:8px 30px 20px; }
+</style>
+<div id="root" data-composition-id="cartoes" data-width="1080" data-height="1920">
+  <div id="pausa" class="clip" data-start="74.251" data-duration="6.23" data-track-index="0" data-layout-allow-overlap>
+    <div class="bg"></div><div class="ic"><i></i><i></i></div>
+    <div class="t1">Pausa rapidinha!</div>
+    <div class="t2">Deixa o like e segue a <b>Licit</b></div>
+  </div>
+  <div id="a75" class="clip tag mag" style="left:560px; top:1250px" data-start="23.517" data-duration="4.206" data-track-index="3">Lei 14.133, art. 75</div>
+  <div id="dec" class="clip tag mag" style="left:470px; top:1250px" data-start="33.063" data-duration="10.657" data-track-index="3">Decreto 12.807/2025</div>
+  <div id="a75b" class="clip tag mag" style="left:560px; top:1250px" data-start="47.7" data-duration="8.021" data-track-index="3">Lei 14.133, art. 75, § 1º</div>
+  <div id="a75c" class="clip tag mag" style="left:560px; top:1250px" data-start="68.788" data-duration="5.463" data-track-index="3">Lei 14.133, art. 75, § 3º</div>
+  <div id="in67" class="clip tag mag" style="left:600px; top:1250px" data-start="85.633" data-duration="8.899" data-track-index="3">IN SEGES 67/2021</div>
+  <div id="pe0" class="clip tag mag" style="left:330px; top:1150px" data-start="115.015" data-duration="3.7" data-track-index="3">Valor menor</div>
+  <div id="pe1" class="clip tag mag" style="left:330px; top:1270px" data-start="116.055" data-duration="2.66" data-track-index="3">Menos papel</div>
+  <div id="pe2" class="clip tag mag" style="left:330px; top:1390px" data-start="117.175" data-duration="1.54" data-track-index="3">Decisão rápida</div>
+  <div id="prod" class="clip" data-start="130.524" data-duration="7.2" data-track-index="2">
+    <div class="top"><img src="assets/logo_wordmark.png" alt=""><span>Licitações abertas para a sua empresa</span></div>
+    <div class="corpo"><div class="ln" id="hl0"><div class="tx"><b>30 cadeiras escolares</b><span>Dispensa eletrônica</span></div><div class="st av">3 dias úteis</div></div><div class="ln" id="hl1"><div class="tx"><b>Reforma de escola municipal</b><span>Concorrência eletrônica</span></div><div class="st ok">até 21/12</div></div><div class="ln" id="hl2"><div class="tx"><b>Manutenção de ar-condicionado</b><span>Pregão eletrônico</span></div><div class="st ok">até 18/12</div></div></div>
+    <div class="ilu">exemplo ilustrativo</div></div>
+  <div id="fim" class="clip" data-start="139.624" data-duration="3.426" data-track-index="0" data-layout-allow-overlap>
+    <div class="bg"></div><div class="logo"><img src="assets/logo_marca.png" alt="" /></div><div class="nome"><img src="assets/logo_wordmark.png" alt="" /></div><div class="sub">Por Dentro da Licitação</div>
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo("#pausa .bg", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 74.251);
+  tl.fromTo("#pausa .ic", { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 74.351);
+  tl.fromTo("#pausa .t1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 74.501);
+  tl.fromTo("#pausa .t2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 74.70100000000001);
+  tl.fromTo("#a75", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 23.517);
+  tl.to("#a75", { opacity: 0, duration: 0.3 }, 27.423);
+  tl.fromTo("#dec", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 33.063);
+  tl.to("#dec", { opacity: 0, duration: 0.3 }, 43.42);
+  tl.fromTo("#a75b", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 47.7);
+  tl.to("#a75b", { opacity: 0, duration: 0.3 }, 55.421);
+  tl.fromTo("#a75c", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 68.788);
+  tl.to("#a75c", { opacity: 0, duration: 0.3 }, 73.95100000000001);
+  tl.fromTo("#in67", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 85.633);
+  tl.to("#in67", { opacity: 0, duration: 0.3 }, 94.232);
+  tl.fromTo("#pe0", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 115.015);
+  tl.to("#pe0", { opacity: 0, duration: 0.3 }, 118.415);
+  tl.fromTo("#pe1", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 116.055);
+  tl.to("#pe1", { opacity: 0, duration: 0.3 }, 118.415);
+  tl.fromTo("#pe2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 117.175);
+  tl.to("#pe2", { opacity: 0, duration: 0.3 }, 118.415);
+  tl.fromTo("#prod", { opacity: 0, y: 70 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 130.524);
+  tl.fromTo("#prod .ln", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.3, stagger: 0.18, ease: "power2.out" }, 130.874);
+  tl.fromTo("#hl0 .st", { scale: 1 }, { scale: 1.12, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 135.744);
+  tl.to("#prod", { opacity: 0, y: 40, duration: 0.4 }, 137.324);
+  tl.fromTo("#fim .bg", { opacity: 0 }, { opacity: 1, duration: 0.5 }, 139.624);
+  tl.fromTo("#fim .logo", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, 139.774);
+  tl.fromTo("#fim .nome", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 139.974);
+  tl.fromTo("#fim .sub", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 140.174);
+  window.__timelines["cartoes"] = tl;
+</script>
+</template>
