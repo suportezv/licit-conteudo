@@ -22,7 +22,7 @@ def nivela(src,dst):
     subprocess.run(X+['-i','tmp/x.wav','-af',f'volume={-21-mean:.2f}dB,alimiter=limit=0.8',dst],timeout=60)
 import sys
 EP=sys.argv[1]
-SEG=[EP+'1','n2']; GAP=0.3; S={}; words=[]; t=0.35
+SEG=[EP+'1','n2']; GAP=0.12; S={}; words=[]; t=0.35
 Wd=lambda k:json.load(open(f'audio/{k}.json'))
 for k in SEG:
     nivela(f'audio/{k}.mp3',f'tmp/{k}.wav'); S[k]=t
@@ -35,7 +35,7 @@ def at(k,word,fim=False,occ=1):
             n+=1
             if n==occ: return S[k]+w['end' if fim else 'start']
     raise SystemExit(f'ancora {k} {word}')
-T0=t; LEAD=0.95
+T0=t; LEAD=0.6
 nivela('audio/n5.mp3','tmp/n5.wav'); f5=Wd('n5'); tw=lambda p,fim=False:[x['end' if fim else 'start'] for x in f5 if x['text'].lower().startswith(p)][0]
 for x in f5: words.append((T0+LEAD+x['start'],T0+LEAD+x['end'],x['text']))
 T_CAMPO=LEAD-0.1; T_DIG=LEAD+tw('cnpj',True); T_PIL=LEAD+tw('teste')-0.05; T_URL=LEAD+f5[-1]['end']+0.25; DASS=T_URL+2.3

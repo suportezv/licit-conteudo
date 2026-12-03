@@ -1,5 +1,5 @@
 import json,subprocess,os
-GAP=0.12; FPS=30; R1='../storyboard-r1/'
+GAP=0.0; FPS=30; R1='../storyboard-r1/'
 X=['ffmpeg','-nostdin','-v','error','-y']
 os.makedirs('tmp',exist_ok=True)
 def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]).decode())
@@ -15,18 +15,18 @@ def nivela(src,dst,ss=None,t=None):
     mean=float(m.split('mean_volume:')[1].split('dB')[0])
     subprocess.run(X+['-i','tmp/x.wav','-af',f'volume={-21-mean:.2f}dB,alimiter=limit=0.8,afade=t=in:d=0.03',dst],timeout=60)
 SEG=['d1','d2','d3','d4','d5','d6','d7']
-PRE={'d1':0.35}; POS={'d1':0.45,'d2':0.4,'d3':0.45,'d4':0.35,'d5':0.5,'d6':0.45,'d7':0.6}
+PRE={}; POS={'d1':0.2,'d2':0.2,'d3':0.2,'d4':0.2,'d5':0.2,'d6':0.2,'d7':0.45}
 t=0.0; A={}; words=[]
 for k in SEG:
-    w=Wd(k); a=max(w[0]['start']-PRE.get(k,0.22),0); b=min(w[-1]['end']+POS.get(k,0.22),dur(f'omni/{k}.mp4'))
+    w=Wd(k); a=max(w[0]['start']-PRE.get(k,0.12),0); b=min(w[-1]['end']+POS.get(k,0.2),dur(f'omni/{k}.mp4'))
     nivela(f'omni/{k}_norma.mp3',f'tmp/{k}.wav',a,b-a)
     A[k]=(t,a,b-a)
     for x in w: words.append((t+x['start']-a,t+x['end']-a,x['text']))
     t+=b-a+GAP+{'d4':1.6}.get(k,0)
 s=lambda k:A[k][0]; rel=lambda k,word,fim=False:anc(k,word,fim)-A[k][1]
-T0=t; LEAD=0.95
-subprocess.run(X+['-i','audio/f11.wav','-af','atempo=1.08','tmp/f11a.wav'],timeout=60); nivela('tmp/f11a.wav','tmp/q11.wav')
-f11=[(x['text'],x['start']/1.08,x['end']/1.08) for x in json.load(open('audio/f11.json'))]
+T0=t; LEAD=0.6
+subprocess.run(X+['-i','audio/f11.wav','-af','atempo=1.12','tmp/f11a.wav'],timeout=60); nivela('tmp/f11a.wav','tmp/q11.wav')
+f11=[(x['text'],x['start']/1.12,x['end']/1.12) for x in json.load(open('audio/f11.json'))]
 tw=lambda p,fim=False:[b if fim else a for x,a,b in f11 if x.lower().startswith(p)][0]
 A['q11']=(T0+LEAD,0,dur('tmp/q11.wav'))
 T_CAMPO=LEAD-0.1; T_DIG=LEAD+tw('cnpj',True); T_PIL=LEAD+tw('teste')-0.05; T_URL=LEAD+f11[-1][2]+0.25; DASS=T_URL+2.3

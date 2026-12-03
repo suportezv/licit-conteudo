@@ -10,34 +10,35 @@ Style: L,Sora,84,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.35,0:00:00.85,L,,0,0,0,,Por que você
-Dialogue: 0,0:00:00.89,0:00:01.39,L,,0,0,0,,não chama a
-Dialogue: 0,0:00:01.43,0:00:02.59,L,,0,0,0,,empresa daqui pra
-Dialogue: 0,0:00:02.65,0:00:03.37,L,,0,0,0,,participar?
-Dialogue: 0,0:00:04.18,0:00:04.66,L,,0,0,0,,Porque se eu
-Dialogue: 0,0:00:04.72,0:00:05.40,L,,0,0,0,,chamo uma,
-Dialogue: 0,0:00:05.82,0:00:06.58,L,,0,0,0,,eu tô escolhendo
-Dialogue: 0,0:00:06.64,0:00:07.36,L,,0,0,0,,quem disputa.
-Dialogue: 0,0:00:08.12,0:00:08.48,L,,0,0,0,,E a lei
-Dialogue: 0,0:00:08.56,0:00:09.00,L,,0,0,0,,não deixa eu
-Dialogue: 0,0:00:09.06,0:00:09.60,L,,0,0,0,,{\c&H7AF2A8&}escolher.{\c&HFFFFFF&}
-Dialogue: 0,0:00:10.40,0:00:10.78,L,,0,0,0,,Tem que ser
-Dialogue: 0,0:00:10.82,0:00:11.60,L,,0,0,0,,igual pra todo
-Dialogue: 0,0:00:11.68,0:00:12.00,L,,0,0,0,,mundo.
-Dialogue: 0,0:00:12.81,0:00:13.53,L,,0,0,0,,Então eu faço
-Dialogue: 0,0:00:13.57,0:00:13.75,L,,0,0,0,,o que a
-Dialogue: 0,0:00:13.83,0:00:14.33,L,,0,0,0,,lei manda.
-Dialogue: 0,0:00:15.59,0:00:16.63,L,,0,0,0,,Publico o edital
-Dialogue: 0,0:00:16.71,0:00:17.85,L,,0,0,0,,no PNCP.
-Dialogue: 0,0:00:20.16,0:00:20.66,L,,0,0,0,,Quem viu,
-Dialogue: 0,0:00:20.88,0:00:21.50,L,,0,0,0,,participa.
-Dialogue: 0,0:00:22.02,0:00:22.62,L,,0,0,0,,Quem não viu,
-Dialogue: 0,0:00:23.14,0:00:24.06,L,,0,0,0,,nem fica sabendo.
-Dialogue: 0,0:00:24.92,0:00:25.22,L,,0,0,0,,Se a sua
-Dialogue: 0,0:00:25.28,0:00:26.26,L,,0,0,0,,empresa quer vender
-Dialogue: 0,0:00:26.32,0:00:26.96,L,,0,0,0,,pro governo,
-Dialogue: 0,0:00:27.34,0:00:28.02,L,,0,0,0,,quem procura é
-Dialogue: 0,0:00:28.10,0:00:28.46,L,,0,0,0,,{\c&H7AF2A8&}você.{\c&HFFFFFF&}
-Dialogue: 0,0:00:29.27,0:00:29.91,L,,0,0,0,,E a Profissio
-Dialogue: 0,0:00:29.99,0:00:30.99,L,,0,0,0,,Licit procura
-Dialogue: 0,0:00:31.09,0:00:31.47,L,,0,0,0,,{\c&H7AF2A8&}junto.{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.12,0:00:00.58,L,,0,0,0,,Por que você
+Dialogue: 0,0:00:00.64,0:00:01.06,L,,0,0,0,,não chama a
+Dialogue: 0,0:00:01.10,0:00:01.98,L,,0,0,0,,empresa daqui pra
+Dialogue: 0,0:00:02.04,0:00:02.64,L,,0,0,0,,participar da
+Dialogue: 0,0:00:02.72,0:00:03.34,L,,0,0,0,,licitação?
+Dialogue: 0,0:00:03.68,0:00:04.16,L,,0,0,0,,Porque se eu
+Dialogue: 0,0:00:04.22,0:00:04.90,L,,0,0,0,,chamo uma,
+Dialogue: 0,0:00:05.32,0:00:06.08,L,,0,0,0,,eu tô escolhendo
+Dialogue: 0,0:00:06.14,0:00:06.86,L,,0,0,0,,quem disputa.
+Dialogue: 0,0:00:07.20,0:00:07.56,L,,0,0,0,,E a lei
+Dialogue: 0,0:00:07.64,0:00:08.08,L,,0,0,0,,não deixa eu
+Dialogue: 0,0:00:08.14,0:00:08.68,L,,0,0,0,,{\c&H7AF2A8&}escolher.{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.00,0:00:09.38,L,,0,0,0,,Tem que ser
+Dialogue: 0,0:00:09.42,0:00:10.20,L,,0,0,0,,igual pra todo
+Dialogue: 0,0:00:10.28,0:00:10.60,L,,0,0,0,,mundo.
+Dialogue: 0,0:00:10.94,0:00:11.66,L,,0,0,0,,Então eu faço
+Dialogue: 0,0:00:11.70,0:00:11.88,L,,0,0,0,,o que a
+Dialogue: 0,0:00:11.96,0:00:12.46,L,,0,0,0,,lei manda.
+Dialogue: 0,0:00:12.78,0:00:13.82,L,,0,0,0,,Publico o edital
+Dialogue: 0,0:00:13.90,0:00:15.04,L,,0,0,0,,no PNCP.
+Dialogue: 0,0:00:16.98,0:00:17.48,L,,0,0,0,,Quem viu,
+Dialogue: 0,0:00:17.70,0:00:18.32,L,,0,0,0,,participa.
+Dialogue: 0,0:00:18.64,0:00:19.24,L,,0,0,0,,Quem não viu,
+Dialogue: 0,0:00:19.56,0:00:20.48,L,,0,0,0,,nem fica sabendo.
+Dialogue: 0,0:00:20.82,0:00:21.12,L,,0,0,0,,Se a sua
+Dialogue: 0,0:00:21.18,0:00:22.16,L,,0,0,0,,empresa quer vender
+Dialogue: 0,0:00:22.22,0:00:22.86,L,,0,0,0,,pro governo,
+Dialogue: 0,0:00:23.24,0:00:23.92,L,,0,0,0,,quem procura é
+Dialogue: 0,0:00:24.00,0:00:24.36,L,,0,0,0,,{\c&H7AF2A8&}você.{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.70,0:00:25.34,L,,0,0,0,,E a Profissio
+Dialogue: 0,0:00:25.42,0:00:26.42,L,,0,0,0,,Licit procura
+Dialogue: 0,0:00:26.52,0:00:26.90,L,,0,0,0,,{\c&H7AF2A8&}junto.{\c&HFFFFFF&}

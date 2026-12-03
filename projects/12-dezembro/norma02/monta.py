@@ -1,5 +1,5 @@
 import json,subprocess,os
-GAP=0.12; FPS=30; R1='../storyboard-r1/'
+GAP=0.0; FPS=30; R1='../storyboard-r1/'
 X=['ffmpeg','-nostdin','-v','error','-y']
 os.makedirs('tmp',exist_ok=True)
 def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]).decode())
@@ -15,18 +15,18 @@ def nivela(src,dst,ss=None,t=None):
     mean=float(m.split('mean_volume:')[1].split('dB')[0])
     subprocess.run(X+['-i','tmp/x.wav','-af',f'volume={-21-mean:.2f}dB,alimiter=limit=0.8,afade=t=in:d=0.03',dst],timeout=60)
 SEG=['e1','e2','e3','e4','e5','e6','e7']
-PRE={'e1':0.35}; POS={'e1':0.4,'e2':0.5,'e3':0.25,'e4':0.25,'e5':0.4,'e6':0.45,'e7':0.6}
+PRE={}; POS={'e1':0.2,'e2':0.2,'e3':0.15,'e4':0.15,'e5':0.2,'e6':0.2,'e7':0.45}
 t=0.0; A={}; words=[]
 for k in SEG:
-    w=Wd(k); a=max(w[0]['start']-PRE.get(k,0.22),0); b=min(w[-1]['end']+POS.get(k,0.22),dur(f'omni/{k}.mp4') if os.path.exists(f'omni/{k}.mp4') else dur(f'omni/{k}_norma.mp3'))
+    w=Wd(k); a=max(w[0]['start']-PRE.get(k,0.12),0); b=min(w[-1]['end']+POS.get(k,0.2),dur(f'omni/{k}.mp4') if os.path.exists(f'omni/{k}.mp4') else dur(f'omni/{k}_norma.mp3'))
     nivela(f'omni/{k}_norma.mp3',f'tmp/{k}.wav',a,b-a)
     A[k]=(t,a,b-a)
     for x in w: words.append((t+x['start']-a,t+x['end']-a,x['text']))
     t+=b-a+GAP
 s=lambda k:A[k][0]; rel=lambda k,word,fim=False:anc(k,word,fim)-A[k][1]
-T0=t; LEAD=0.95
-subprocess.run(X+['-i','audio/f11.wav','-af','atempo=1.08','tmp/f11a.wav'],timeout=60); nivela('tmp/f11a.wav','tmp/q11.wav')
-f11=[(x['text'],x['start']/1.08,x['end']/1.08) for x in json.load(open('audio/f11.json'))]
+T0=t; LEAD=0.6
+subprocess.run(X+['-i','audio/f11.wav','-af','atempo=1.12','tmp/f11a.wav'],timeout=60); nivela('tmp/f11a.wav','tmp/q11.wav')
+f11=[(x['text'],x['start']/1.12,x['end']/1.12) for x in json.load(open('audio/f11.json'))]
 tw=lambda p,fim=False:[b if fim else a for x,a,b in f11 if x.lower().startswith(p)][0]
 A['q11']=(T0+LEAD,0,dur('tmp/q11.wav'))
 T_CAMPO=LEAD-0.1; T_DIG=LEAD+tw('cnpj',True); T_PIL=LEAD+tw('teste')-0.05; T_URL=LEAD+f11[-1][2]+0.25; DASS=T_URL+2.3
