@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Sora,84,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,7,2,2,60,60,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.35,0:00:00.71,L,,0,0,0,,Sabe o que
+Dialogue: 0,0:00:00.79,0:00:01.77,L,,0,0,0,,mais tira empresa
+Dialogue: 0,0:00:01.85,0:00:02.63,L,,0,0,0,,boa do pregão?
+Dialogue: 0,0:00:03.39,0:00:03.71,L,,0,0,0,,Não é o
+Dialogue: 0,0:00:03.81,0:00:04.25,L,,0,0,0,,preço,
+Dialogue: 0,0:00:05.41,0:00:05.95,L,,0,0,0,,é {\c&H7AF2A8&}papel.{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.67,0:00:08.13,L,,0,0,0,,Certidão que venceu
+Dialogue: 0,0:00:08.19,0:00:08.91,L,,0,0,0,,na semana da
+Dialogue: 0,0:00:09.01,0:00:09.53,L,,0,0,0,,sessão.
+Dialogue: 0,0:00:09.98,0:00:11.12,L,,0,0,0,,Declaração que o
+Dialogue: 0,0:00:11.22,0:00:12.74,L,,0,0,0,,edital pedia e
+Dialogue: 0,0:00:12.82,0:00:13.74,L,,0,0,0,,ninguém mandou.
+Dialogue: 0,0:00:14.19,0:00:15.37,L,,0,0,0,,Atestado que não
+Dialogue: 0,0:00:15.43,0:00:16.05,L,,0,0,0,,prova o que
+Dialogue: 0,0:00:16.11,0:00:17.27,L,,0,0,0,,o edital exige.
+Dialogue: 0,0:00:17.78,0:00:18.60,L,,0,0,0,,Se faltou e
+Dialogue: 0,0:00:18.68,0:00:19.08,L,,0,0,0,,não dá pra
+Dialogue: 0,0:00:19.14,0:00:19.68,L,,0,0,0,,corrigir na
+Dialogue: 0,0:00:19.74,0:00:20.46,L,,0,0,0,,diligência,
+Dialogue: 0,0:00:21.10,0:00:21.54,L,,0,0,0,,eu tenho que
+Dialogue: 0,0:00:21.60,0:00:22.28,L,,0,0,0,,{\c&H7AF2A8&}inabilitar,{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.96,0:00:23.42,L,,0,0,0,,mesmo com o
+Dialogue: 0,0:00:23.48,0:00:24.18,L,,0,0,0,,melhor preço.
+Dialogue: 0,0:00:24.99,0:00:26.19,L,,0,0,0,,Na Profissio Licit,
+Dialogue: 0,0:00:26.49,0:00:27.63,L,,0,0,0,,cada exigência vem
+Dialogue: 0,0:00:27.71,0:00:28.47,L,,0,0,0,,com a página
+Dialogue: 0,0:00:28.53,0:00:29.09,L,,0,0,0,,do {\c&H7AF2A8&}edital.{\c&HFFFFFF&}
