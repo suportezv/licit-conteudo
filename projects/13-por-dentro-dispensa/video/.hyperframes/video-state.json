@@ -437,16 +437,12 @@
     }
   },
   "checks": {
-    "latest": {
-      "revision": "d71094c5-8685-4928-979b-01cc3c22362d",
-      "id": "c1e62e7c-7118-422f-ac27-10a026ec6224"
-    },
+    "latest": null,
     "revisions": {
       "d71094c5-8685-4928-979b-01cc3c22362d": [
         {
           "id": "c1e62e7c-7118-422f-ac27-10a026ec6224",
           "scope": "project",
-          "report": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/checks/c1e62e7c-7118-422f-ac27-10a026ec6224.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -471,7 +467,9 @@
           "revision": "d71094c5-8685-4928-979b-01cc3c22362d",
           "inputFingerprint": "53d96db261b9b5854352b60c715ce88a3b77276ee81ad787a3d4ca5c85651ddd",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         }
       ]
     },
@@ -487,7 +485,6 @@
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-0",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-00-at-13.5s.png",
           "time": 13.5,
           "metadata": {
             "width": 1080,
@@ -502,12 +499,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-1",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-01-at-37.5s.png",
           "time": 37.5,
           "metadata": {
             "width": 1080,
@@ -522,12 +520,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-2",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-02-at-47s.png",
           "time": 47,
           "metadata": {
             "width": 1080,
@@ -542,12 +541,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-3",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-03-at-52s.png",
           "time": 52,
           "metadata": {
             "width": 1080,
@@ -562,12 +562,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-4",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-04-at-57.5s.png",
           "time": 57.5,
           "metadata": {
             "width": 1080,
@@ -582,12 +583,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-5",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-05-at-66s.png",
           "time": 66,
           "metadata": {
             "width": 1080,
@@ -602,12 +604,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-6",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-06-at-72s.png",
           "time": 72,
           "metadata": {
             "width": 1080,
@@ -622,12 +625,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-7",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-07-at-100s.png",
           "time": 100,
           "metadata": {
             "width": 1080,
@@ -642,12 +646,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-8",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-08-at-113s.png",
           "time": 113,
           "metadata": {
             "width": 1080,
@@ -662,12 +667,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-9",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-09-at-138s.png",
           "time": 138,
           "metadata": {
             "width": 1080,
@@ -682,12 +688,13 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "d1496077-2f94-41e7-af87-40c8b11b5732-10",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/d6fd9a61-c657-4a86-8817-e960b85a1611/frame-10-at-143.75s.png",
           "time": 143.75,
           "metadata": {
             "width": 1080,
@@ -702,14 +709,15 @@
           "revision": "736d13bd-18e9-4c11-8bdf-b6ca499a8603",
           "inputFingerprint": "f510f9e6fefbc53ecab5737013dec6d3e14fc96dc064cae15005f068d3410bff",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         }
       ],
       "4c562065-0220-43f5-9110-4bcfca098c9d": [
         {
           "scope": "full",
           "id": "a04b5875-5579-4d5d-bd38-bb907b963d86-0",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/736b8cd5-6edb-456d-859f-69e079858115/frame-00-at-39.8s.png",
           "time": 39.8,
           "metadata": {
             "width": 1080,
@@ -724,12 +732,13 @@
           "revision": "4c562065-0220-43f5-9110-4bcfca098c9d",
           "inputFingerprint": "c9585d7771527a03a5a5029cd9beb3b95af493751895592e513c9f187bc74960",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "a04b5875-5579-4d5d-bd38-bb907b963d86-1",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/736b8cd5-6edb-456d-859f-69e079858115/frame-01-at-53s.png",
           "time": 53,
           "metadata": {
             "width": 1080,
@@ -744,12 +753,13 @@
           "revision": "4c562065-0220-43f5-9110-4bcfca098c9d",
           "inputFingerprint": "c9585d7771527a03a5a5029cd9beb3b95af493751895592e513c9f187bc74960",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "a04b5875-5579-4d5d-bd38-bb907b963d86-2",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/736b8cd5-6edb-456d-859f-69e079858115/frame-02-at-143.75s.png",
           "time": 143.75,
           "metadata": {
             "width": 1080,
@@ -764,14 +774,15 @@
           "revision": "4c562065-0220-43f5-9110-4bcfca098c9d",
           "inputFingerprint": "c9585d7771527a03a5a5029cd9beb3b95af493751895592e513c9f187bc74960",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         }
       ],
       "4e49b7c3-1dac-4dc4-8167-5d861dfd90c9": [
         {
           "scope": "full",
           "id": "bba876df-55af-4d25-ae19-d8321d29e357-0",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/b82fe846-dcea-47be-a3a2-8a5416b71408/frame-00-at-39.8s.png",
           "time": 39.8,
           "metadata": {
             "width": 1080,
@@ -786,12 +797,13 @@
           "revision": "4e49b7c3-1dac-4dc4-8167-5d861dfd90c9",
           "inputFingerprint": "d7e4fdc5e7430f92aecce873b7093c872f2ce835b13921e928a8e8dcef631117",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "bba876df-55af-4d25-ae19-d8321d29e357-1",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/b82fe846-dcea-47be-a3a2-8a5416b71408/frame-01-at-53s.png",
           "time": 53,
           "metadata": {
             "width": 1080,
@@ -806,12 +818,13 @@
           "revision": "4e49b7c3-1dac-4dc4-8167-5d861dfd90c9",
           "inputFingerprint": "d7e4fdc5e7430f92aecce873b7093c872f2ce835b13921e928a8e8dcef631117",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "bba876df-55af-4d25-ae19-d8321d29e357-2",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/b82fe846-dcea-47be-a3a2-8a5416b71408/frame-02-at-143.75s.png",
           "time": 143.75,
           "metadata": {
             "width": 1080,
@@ -826,14 +839,15 @@
           "revision": "4e49b7c3-1dac-4dc4-8167-5d861dfd90c9",
           "inputFingerprint": "d7e4fdc5e7430f92aecce873b7093c872f2ce835b13921e928a8e8dcef631117",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         }
       ],
       "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd": [
         {
           "scope": "full",
           "id": "9df7c8a9-0494-438f-9c47-3ca8f5e72a5b-0",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/81178d18-2bcf-4665-b9eb-1bd14d0947bb/frame-00-at-30.5s.png",
           "time": 30.5,
           "metadata": {
             "width": 1080,
@@ -848,12 +862,13 @@
           "revision": "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd",
           "inputFingerprint": "8f3a3fedfddbfa0f08795362744d799ee2104691e075070f589fd44ca5891932",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "9df7c8a9-0494-438f-9c47-3ca8f5e72a5b-1",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/81178d18-2bcf-4665-b9eb-1bd14d0947bb/frame-01-at-32.5s.png",
           "time": 32.5,
           "metadata": {
             "width": 1080,
@@ -868,12 +883,13 @@
           "revision": "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd",
           "inputFingerprint": "8f3a3fedfddbfa0f08795362744d799ee2104691e075070f589fd44ca5891932",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "9df7c8a9-0494-438f-9c47-3ca8f5e72a5b-2",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/81178d18-2bcf-4665-b9eb-1bd14d0947bb/frame-02-at-45s.png",
           "time": 45,
           "metadata": {
             "width": 1080,
@@ -888,12 +904,13 @@
           "revision": "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd",
           "inputFingerprint": "8f3a3fedfddbfa0f08795362744d799ee2104691e075070f589fd44ca5891932",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "9df7c8a9-0494-438f-9c47-3ca8f5e72a5b-3",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/81178d18-2bcf-4665-b9eb-1bd14d0947bb/frame-03-at-47s.png",
           "time": 47,
           "metadata": {
             "width": 1080,
@@ -908,12 +925,13 @@
           "revision": "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd",
           "inputFingerprint": "8f3a3fedfddbfa0f08795362744d799ee2104691e075070f589fd44ca5891932",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "9df7c8a9-0494-438f-9c47-3ca8f5e72a5b-4",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/81178d18-2bcf-4665-b9eb-1bd14d0947bb/frame-04-at-121s.png",
           "time": 121,
           "metadata": {
             "width": 1080,
@@ -928,12 +946,13 @@
           "revision": "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd",
           "inputFingerprint": "8f3a3fedfddbfa0f08795362744d799ee2104691e075070f589fd44ca5891932",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "9df7c8a9-0494-438f-9c47-3ca8f5e72a5b-5",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/81178d18-2bcf-4665-b9eb-1bd14d0947bb/frame-05-at-143.75s.png",
           "time": 143.75,
           "metadata": {
             "width": 1080,
@@ -948,14 +967,15 @@
           "revision": "9f9c77fd-7deb-469a-b1f7-5aa96dcafddd",
           "inputFingerprint": "8f3a3fedfddbfa0f08795362744d799ee2104691e075070f589fd44ca5891932",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         }
       ],
       "713735bc-8970-4ad6-a9b7-c99fd668b409": [
         {
           "scope": "full",
           "id": "4c2b2e9b-425f-441a-a9e3-25ee56a77a1e-0",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/ba5b2693-188e-46bc-b7ec-6da93d7630fb/frame-00-at-45s.png",
           "time": 45,
           "metadata": {
             "width": 1080,
@@ -970,12 +990,13 @@
           "revision": "713735bc-8970-4ad6-a9b7-c99fd668b409",
           "inputFingerprint": "b8128ac858958e97cbd6cbed5c126a71b58b099e01fcde276a9c137c88ae65b4",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "4c2b2e9b-425f-441a-a9e3-25ee56a77a1e-1",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/ba5b2693-188e-46bc-b7ec-6da93d7630fb/frame-01-at-47s.png",
           "time": 47,
           "metadata": {
             "width": 1080,
@@ -990,12 +1011,13 @@
           "revision": "713735bc-8970-4ad6-a9b7-c99fd668b409",
           "inputFingerprint": "b8128ac858958e97cbd6cbed5c126a71b58b099e01fcde276a9c137c88ae65b4",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "4c2b2e9b-425f-441a-a9e3-25ee56a77a1e-2",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/ba5b2693-188e-46bc-b7ec-6da93d7630fb/frame-02-at-121s.png",
           "time": 121,
           "metadata": {
             "width": 1080,
@@ -1010,12 +1032,13 @@
           "revision": "713735bc-8970-4ad6-a9b7-c99fd668b409",
           "inputFingerprint": "b8128ac858958e97cbd6cbed5c126a71b58b099e01fcde276a9c137c88ae65b4",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         },
         {
           "scope": "full",
           "id": "4c2b2e9b-425f-441a-a9e3-25ee56a77a1e-3",
-          "image": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/snapshots/ba5b2693-188e-46bc-b7ec-6da93d7630fb/frame-03-at-143.75s.png",
           "time": 143.75,
           "metadata": {
             "width": 1080,
@@ -1030,7 +1053,9 @@
           "revision": "713735bc-8970-4ad6-a9b7-c99fd668b409",
           "inputFingerprint": "b8128ac858958e97cbd6cbed5c126a71b58b099e01fcde276a9c137c88ae65b4",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "0248e1af-57b5-4437-8b48-932b56b83d6c"
         }
       ],
       "c75f0a48-727b-42a1-8d73-d9925248914b": [
@@ -1321,15 +1346,15 @@
   },
   "renders": {
     "latest": {
-      "id": "ad4dfe8b-1a9d-4bd5-a6b4-45aed3297e92",
-      "completedAt": 1796310766883,
+      "id": "0248e1af-57b5-4437-8b48-932b56b83d6c",
+      "completedAt": 1796316059681,
       "output": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/renders/raw.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "c75f0a48-727b-42a1-8d73-d9925248914b"
     },
     "retainedRevisions": [
-      "f7968498-139c-4599-9f31-05ef8e5fa67f",
-      "c178c8cb-e139-4143-80ca-b0cc1afe1a6e"
+      "c75f0a48-727b-42a1-8d73-d9925248914b",
+      "f7968498-139c-4599-9f31-05ef8e5fa67f"
     ]
   },
   "pendingArtifactCleanup": []
