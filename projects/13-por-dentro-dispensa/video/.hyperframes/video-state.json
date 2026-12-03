@@ -360,8 +360,44 @@
     }
   },
   "checks": {
-    "latest": null,
-    "revisions": {},
+    "latest": {
+      "revision": "d71094c5-8685-4928-979b-01cc3c22362d",
+      "id": "c1e62e7c-7118-422f-ac27-10a026ec6224"
+    },
+    "revisions": {
+      "d71094c5-8685-4928-979b-01cc3c22362d": [
+        {
+          "id": "c1e62e7c-7118-422f-ac27-10a026ec6224",
+          "scope": "project",
+          "report": "/home/user/licit-conteudo/projects/13-por-dentro-dispensa/video/.hyperframes/artifacts/checks/c1e62e7c-7118-422f-ac27-10a026ec6224.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796307063405,
+          "contentHash": "6fddef62aba44d8504f387af7714e9b549017ef21f8881a2e85a5f8aef263060",
+          "revision": "d71094c5-8685-4928-979b-01cc3c22362d",
+          "inputFingerprint": "53d96db261b9b5854352b60c715ce88a3b77276ee81ad787a3d4ca5c85651ddd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
     "unversioned": []
   },
   "snapshots": {
