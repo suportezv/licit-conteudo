@@ -1,0 +1,18 @@
+{
+ "rodape": "Toda a sua operação de licitações",
+ "recesso": [
+  {"tipo": "capa", "tema": "escuro", "assinatura": "institucional", "rotulo": "Operação",
+   "titulo": "A certidão vence\n*no recesso*.", "apoio": "E a sessão é em janeiro. Antes das férias da equipe, vale olhar a validade de cada documento.", "acao": "Arraste →"},
+  {"tipo": "tempo", "tema": "floresta", "rotulo": "Quanto dura cada uma", "titulo": "Validades que\n*não esperam* janeiro.",
+   "marcos": [["FGTS (CRF)", "30 dias. É a que mais vence no meio do caminho."], ["Federal e trabalhista", "180 dias cada, contados da emissão."], ["Estadual e municipal", "Depende do órgão que emite. Confira na própria certidão."]]},
+  {"tipo": "numero", "tema": "escuro", "rotulo": "Passo 1", "numero": "1", "titulo": "lista com o que\nvence até\nfim de janeiro.",
+   "apoio": "Documento por documento, com a data de validade ao lado. O que vence em janeiro entra na lista de dezembro.", "chips": ["Validade ao lado do nome"]},
+  {"tipo": "numero", "tema": "floresta", "rotulo": "Passo 2", "numero": "2", "titulo": "renove o que dá\nantes de sair.",
+   "apoio": "A certidão do FGTS emitida em 18/12 vale até 17/01. Para sessão no fim de janeiro, ela precisa ser emitida de novo na volta.", "chips": ["FGTS: 30 dias"]},
+  {"tipo": "numero", "tema": "escuro", "rotulo": "Passo 3", "numero": "3", "titulo": "alguém de plantão\npara a primeira\nsemana do ano.",
+   "apoio": "Edital publicado em dezembro pode ter sessão nos primeiros dias úteis de janeiro. Um nome responsável, com a data no calendário.", "chips": ["Nome, não setor"]},
+  {"tipo": "fecho", "tema": "acento", "assinatura": "institucional", "rotulo": "Conheça a operação na Licit",
+   "titulo": "Cada documento\ncom *a validade ao lado*.", "apoio": "Os documentos da empresa num lugar só, com o aviso antes de vencer.",
+   "chips": ["30 dias sem cartão", "Comece até 19/dez"], "acao": "Link na bio"}
+ ]
+}

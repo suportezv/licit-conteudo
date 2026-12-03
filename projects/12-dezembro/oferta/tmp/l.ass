@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,6,2,2,60,60,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.41,0:00:01.17,L,,0,0,0,,É até amanhã.
+Dialogue: 0,0:00:01.87,0:00:02.99,L,,0,0,0,,Quem começa a usar
+Dialogue: 0,0:00:03.05,0:00:04.41,L,,0,0,0,,a Profissio Licit
+Dialogue: 0,0:00:04.81,0:00:06.47,L,,0,0,0,,até 19 de dezembro
+Dialogue: 0,0:00:06.57,0:00:07.69,L,,0,0,0,,tem 30 dias pra
+Dialogue: 0,0:00:07.75,0:00:08.01,L,,0,0,0,,usar,
+Dialogue: 0,0:00:08.57,0:00:09.09,L,,0,0,0,,sem cartão.
+Dialogue: 0,0:00:10.62,0:00:12.12,L,,0,0,0,,Digita o CNPJ da
+Dialogue: 0,0:00:12.22,0:00:13.98,L,,0,0,0,,sua empresa e descubra
+Dialogue: 0,0:00:14.06,0:00:15.92,L,,0,0,0,,as licitações abertas pra
+Dialogue: 0,0:00:16.00,0:00:16.18,L,,0,0,0,,ela.
+Dialogue: 0,0:00:16.94,0:00:18.78,L,,0,0,0,,Teste grátis, sem cartão.
