@@ -10,15 +10,15 @@ Style: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.41,0:00:01.17,L,,0,0,0,,É até amanhã.
-Dialogue: 0,0:00:01.69,0:00:02.81,L,,0,0,0,,Quem começa a usar
-Dialogue: 0,0:00:02.87,0:00:04.23,L,,0,0,0,,a Profissio Licit
-Dialogue: 0,0:00:04.63,0:00:06.29,L,,0,0,0,,até 19 de dezembro
-Dialogue: 0,0:00:06.39,0:00:07.51,L,,0,0,0,,tem 30 dias pra
-Dialogue: 0,0:00:07.57,0:00:07.83,L,,0,0,0,,usar,
-Dialogue: 0,0:00:08.39,0:00:08.91,L,,0,0,0,,sem cartão.
-Dialogue: 0,0:00:09.91,0:00:11.41,L,,0,0,0,,Digita o CNPJ da
-Dialogue: 0,0:00:11.51,0:00:13.27,L,,0,0,0,,sua empresa e descubra
-Dialogue: 0,0:00:13.35,0:00:15.21,L,,0,0,0,,as licitações abertas pra
-Dialogue: 0,0:00:15.29,0:00:15.47,L,,0,0,0,,ela.
-Dialogue: 0,0:00:16.23,0:00:18.07,L,,0,0,0,,Teste grátis, sem cartão.
+Dialogue: 0,0:00:00.43,0:00:02.13,L,,0,0,0,,Prorrogamos até 31 de
+Dialogue: 0,0:00:02.21,0:00:02.65,L,,0,0,0,,dezembro.
+Dialogue: 0,0:00:03.20,0:00:04.28,L,,0,0,0,,Quem começa a usar
+Dialogue: 0,0:00:04.34,0:00:06.60,L,,0,0,0,,a Profissio Licit até 31
+Dialogue: 0,0:00:06.66,0:00:08.00,L,,0,0,0,,de dezembro, tem 30
+Dialogue: 0,0:00:08.12,0:00:09.36,L,,0,0,0,,dias pra usar, sem
+Dialogue: 0,0:00:09.42,0:00:09.76,L,,0,0,0,,cartão.
+Dialogue: 0,0:00:10.78,0:00:12.28,L,,0,0,0,,Digita o CNPJ da
+Dialogue: 0,0:00:12.38,0:00:14.14,L,,0,0,0,,sua empresa e descubra
+Dialogue: 0,0:00:14.22,0:00:16.08,L,,0,0,0,,as licitações abertas pra
+Dialogue: 0,0:00:16.16,0:00:16.34,L,,0,0,0,,ela.
+Dialogue: 0,0:00:17.10,0:00:18.94,L,,0,0,0,,Teste grátis, sem cartão.
