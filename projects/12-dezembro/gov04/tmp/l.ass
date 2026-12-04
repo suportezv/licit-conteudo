@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,6,2,2,60,60,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.43,0:00:01.07,L,,0,0,0,,Quem instala
+Dialogue: 0,0:00:01.13,0:00:02.39,L,,0,0,0,,ar-condicionado também
+Dialogue: 0,0:00:02.47,0:00:03.49,L,,0,0,0,,vende pro governo.
+Dialogue: 0,0:00:03.98,0:00:04.50,L,,0,0,0,,Olha essa:
+Dialogue: 0,0:00:04.82,0:00:06.04,L,,0,0,0,,a Ancine, no Rio
+Dialogue: 0,0:00:06.10,0:00:07.38,L,,0,0,0,,de Janeiro, 1 milhão
+Dialogue: 0,0:00:07.54,0:00:09.04,L,,0,0,0,,e 800 mil reais
+Dialogue: 0,0:00:09.20,0:00:11.20,L,,0,0,0,,em 119 aparelhos de
+Dialogue: 0,0:00:11.30,0:00:12.62,L,,0,0,0,,ar-condicionado, com a
+Dialogue: 0,0:00:12.68,0:00:14.66,L,,0,0,0,,instalação, proposta até
+Dialogue: 0,0:00:14.84,0:00:16.24,L,,0,0,0,,24 de dezembro.
+Dialogue: 0,0:00:16.69,0:00:17.83,L,,0,0,0,,E a instalação tem
+Dialogue: 0,0:00:17.95,0:00:19.29,L,,0,0,0,,item próprio no edital,
+Dialogue: 0,0:00:19.61,0:00:22.03,L,,0,0,0,,935 mil reais só
+Dialogue: 0,0:00:22.07,0:00:22.71,L,,0,0,0,,em serviço.
+Dialogue: 0,0:00:23.24,0:00:24.76,L,,0,0,0,,Na Profissio Licit, você
+Dialogue: 0,0:00:24.84,0:00:26.68,L,,0,0,0,,digita o CNPJ
+Dialogue: 0,0:00:27.14,0:00:28.38,L,,0,0,0,,e vê as licitações
+Dialogue: 0,0:00:28.46,0:00:29.42,L,,0,0,0,,abertas pro que a
+Dialogue: 0,0:00:29.56,0:00:30.68,L,,0,0,0,,sua empresa vende.
+Dialogue: 0,0:00:31.77,0:00:33.13,L,,0,0,0,,Digita o CNPJ da
+Dialogue: 0,0:00:33.23,0:00:34.83,L,,0,0,0,,sua empresa e descubra
+Dialogue: 0,0:00:34.91,0:00:36.47,L,,0,0,0,,as licitações abertas pra
+Dialogue: 0,0:00:36.55,0:00:36.77,L,,0,0,0,,ela.
+Dialogue: 0,0:00:37.09,0:00:37.89,L,,0,0,0,,Teste grátis,
+Dialogue: 0,0:00:38.27,0:00:39.53,L,,0,0,0,,sem cartão, pra quem
+Dialogue: 0,0:00:39.61,0:00:41.41,L,,0,0,0,,começa até 31 de
+Dialogue: 0,0:00:41.49,0:00:41.99,L,,0,0,0,,dezembro.
