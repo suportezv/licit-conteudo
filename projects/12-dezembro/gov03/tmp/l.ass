@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,6,2,2,60,60,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.43,0:00:01.47,L,,0,0,0,,Loja de informática
+Dialogue: 0,0:00:01.77,0:00:02.83,L,,0,0,0,,também vende pra
+Dialogue: 0,0:00:02.87,0:00:03.45,L,,0,0,0,,prefeitura.
+Dialogue: 0,0:00:04.03,0:00:04.53,L,,0,0,0,,Olha essa.
+Dialogue: 0,0:00:04.93,0:00:05.29,L,,0,0,0,,Mauá,
+Dialogue: 0,0:00:05.69,0:00:06.29,L,,0,0,0,,São Paulo.
+Dialogue: 0,0:00:06.61,0:00:08.55,L,,0,0,0,,490 mil reais em
+Dialogue: 0,0:00:08.61,0:00:09.37,L,,0,0,0,,computadores,
+Dialogue: 0,0:00:09.73,0:00:11.45,L,,0,0,0,,notebooks, tablets e
+Dialogue: 0,0:00:11.59,0:00:12.35,L,,0,0,0,,projetores.
+Dialogue: 0,0:00:12.67,0:00:14.63,L,,0,0,0,,Proposta até 21 de
+Dialogue: 0,0:00:14.71,0:00:15.19,L,,0,0,0,,dezembro.
+Dialogue: 0,0:00:15.68,0:00:16.56,L,,0,0,0,,E o edital é
+Dialogue: 0,0:00:16.62,0:00:18.36,L,,0,0,0,,dividido em 11 itens.
+Dialogue: 0,0:00:18.78,0:00:19.96,L,,0,0,0,,Dá pra disputar só
+Dialogue: 0,0:00:20.02,0:00:21.68,L,,0,0,0,,os computadores ou só
+Dialogue: 0,0:00:21.76,0:00:22.66,L,,0,0,0,,os projetores.
+Dialogue: 0,0:00:23.16,0:00:24.68,L,,0,0,0,,Na Profissio Licit, você
+Dialogue: 0,0:00:24.76,0:00:26.60,L,,0,0,0,,digita o CNPJ
+Dialogue: 0,0:00:27.06,0:00:28.30,L,,0,0,0,,e vê as licitações
+Dialogue: 0,0:00:28.38,0:00:29.34,L,,0,0,0,,abertas pro que a
+Dialogue: 0,0:00:29.48,0:00:30.60,L,,0,0,0,,sua empresa vende.
+Dialogue: 0,0:00:31.68,0:00:33.26,L,,0,0,0,,Digita o CNPJ da
+Dialogue: 0,0:00:33.36,0:00:35.02,L,,0,0,0,,sua empresa e descubra
+Dialogue: 0,0:00:35.08,0:00:36.76,L,,0,0,0,,as licitações abertas pra
+Dialogue: 0,0:00:36.86,0:00:37.08,L,,0,0,0,,ela.
+Dialogue: 0,0:00:37.40,0:00:39.24,L,,0,0,0,,Teste grátis, sem cartão.
