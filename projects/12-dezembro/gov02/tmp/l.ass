@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,6,2,2,60,60,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.43,0:00:01.85,L,,0,0,0,,Açougue também vende pra
+Dialogue: 0,0:00:01.91,0:00:03.11,L,,0,0,0,,merenda da prefeitura.
+Dialogue: 0,0:00:03.59,0:00:04.11,L,,0,0,0,,Olha essa.
+Dialogue: 0,0:00:04.43,0:00:06.07,L,,0,0,0,,Dourados, Mato Grosso do
+Dialogue: 0,0:00:06.19,0:00:06.37,L,,0,0,0,,Sul.
+Dialogue: 0,0:00:06.69,0:00:08.41,L,,0,0,0,,9 milhões e 400
+Dialogue: 0,0:00:08.49,0:00:09.77,L,,0,0,0,,mil reais em carne
+Dialogue: 0,0:00:09.85,0:00:11.65,L,,0,0,0,,bovina, frango e peixe
+Dialogue: 0,0:00:11.97,0:00:12.93,L,,0,0,0,,pra educação e
+Dialogue: 0,0:00:13.01,0:00:14.07,L,,0,0,0,,assistência social.
+Dialogue: 0,0:00:14.39,0:00:16.11,L,,0,0,0,,Proposta até 28 de
+Dialogue: 0,0:00:16.19,0:00:16.65,L,,0,0,0,,dezembro.
+Dialogue: 0,0:00:17.16,0:00:17.94,L,,0,0,0,,E tem uma parte
+Dialogue: 0,0:00:18.00,0:00:19.22,L,,0,0,0,,reservada só pra
+Dialogue: 0,0:00:19.34,0:00:21.16,L,,0,0,0,,microempresa e empresa de
+Dialogue: 0,0:00:21.28,0:00:22.08,L,,0,0,0,,pequeno porte.
+Dialogue: 0,0:00:22.40,0:00:23.32,L,,0,0,0,,Cada item tem a
+Dialogue: 0,0:00:23.44,0:00:24.06,L,,0,0,0,,sua cota
+Dialogue: 0,0:00:24.50,0:00:26.08,L,,0,0,0,,e empresa grande não
+Dialogue: 0,0:00:26.18,0:00:26.80,L,,0,0,0,,entra nela.
+Dialogue: 0,0:00:27.24,0:00:28.76,L,,0,0,0,,Na Profissio Licit, você
+Dialogue: 0,0:00:28.84,0:00:30.68,L,,0,0,0,,digita o CNPJ
+Dialogue: 0,0:00:31.14,0:00:32.38,L,,0,0,0,,e vê as licitações
+Dialogue: 0,0:00:32.46,0:00:33.42,L,,0,0,0,,abertas pro que a
+Dialogue: 0,0:00:33.56,0:00:34.68,L,,0,0,0,,sua empresa vende.
+Dialogue: 0,0:00:35.77,0:00:37.35,L,,0,0,0,,Digita o CNPJ da
+Dialogue: 0,0:00:37.45,0:00:39.11,L,,0,0,0,,sua empresa e descubra
+Dialogue: 0,0:00:39.17,0:00:40.85,L,,0,0,0,,as licitações abertas pra
+Dialogue: 0,0:00:40.95,0:00:41.17,L,,0,0,0,,ela.
+Dialogue: 0,0:00:41.49,0:00:43.33,L,,0,0,0,,Teste grátis, sem cartão.
