@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Sora,84,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,0,1,7,2,2,60,60,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.98,L,,0,0,0,,Três coisas que
+Dialogue: 0,0:00:01.02,0:00:01.58,L,,0,0,0,,eu queria que
+Dialogue: 0,0:00:01.76,0:00:02.68,L,,0,0,0,,todo fornecedor
+Dialogue: 0,0:00:02.78,0:00:05.06,L,,0,0,0,,soubesse pra 2027.
+Dialogue: 0,0:00:05.34,0:00:06.82,L,,0,0,0,,Primeiro, leia o
+Dialogue: 0,0:00:06.90,0:00:08.24,L,,0,0,0,,{\c&H7AF2A8&}edital{\c&HFFFFFF&} antes de
+Dialogue: 0,0:00:08.32,0:00:09.42,L,,0,0,0,,dizer que não
+Dialogue: 0,0:00:09.52,0:00:10.26,L,,0,0,0,,é pra você.
+Dialogue: 0,0:00:10.58,0:00:11.18,L,,0,0,0,,Segundo:
+Dialogue: 0,0:00:11.40,0:00:12.62,L,,0,0,0,,documento em dia
+Dialogue: 0,0:00:12.86,0:00:13.42,L,,0,0,0,,na data da
+Dialogue: 0,0:00:13.54,0:00:14.02,L,,0,0,0,,{\c&H7AF2A8&}sessão.{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.36,0:00:14.86,L,,0,0,0,,Terceiro:
+Dialogue: 0,0:00:15.10,0:00:15.72,L,,0,0,0,,{\c&H7AF2A8&}apareça.{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.04,0:00:16.60,L,,0,0,0,,Eu não posso
+Dialogue: 0,0:00:16.64,0:00:17.18,L,,0,0,0,,te ligar.
+Dialogue: 0,0:00:17.50,0:00:18.02,L,,0,0,0,,Eu publico o
+Dialogue: 0,0:00:18.08,0:00:18.58,L,,0,0,0,,{\c&H7AF2A8&}edital{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.98,0:00:19.68,L,,0,0,0,,e espero quem
+Dialogue: 0,0:00:19.74,0:00:19.92,L,,0,0,0,,leu.
+Dialogue: 0,0:00:20.26,0:00:21.46,L,,0,0,0,,Na Profissio Licit,
+Dialogue: 0,0:00:21.76,0:00:22.90,L,,0,0,0,,cada exigência vem
+Dialogue: 0,0:00:22.98,0:00:23.74,L,,0,0,0,,com a página
+Dialogue: 0,0:00:23.80,0:00:24.36,L,,0,0,0,,do edital.
