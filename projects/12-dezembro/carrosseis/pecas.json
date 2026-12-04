@@ -1,157 +1,408 @@
 {
- "rodape": "Toda a sua operação de licitações",
- "recesso": [
-  {
-   "tipo": "capa",
-   "tema": "escuro",
-   "assinatura": "institucional",
-   "rotulo": "Operação",
-   "titulo": "A certidão vence\n*no recesso*.",
-   "apoio": "E a sessão é em janeiro. Antes das férias da equipe, vale olhar a validade de cada documento.",
-   "acao": "Arraste →"
-  },
-  {
-   "tipo": "tempo",
-   "tema": "floresta",
-   "rotulo": "Quanto dura cada uma",
-   "titulo": "Validades que\n*não esperam* janeiro.",
-   "marcos": [
-    [
-     "FGTS (CRF)",
-     "30 dias. É a que mais vence no meio do caminho."
-    ],
-    [
-     "Federal e trabalhista",
-     "180 dias cada, contados da emissão."
-    ],
-    [
-     "Estadual e municipal",
-     "Depende do órgão que emite. Confira na própria certidão."
-    ]
-   ]
-  },
-  {
-   "tipo": "numero",
-   "tema": "escuro",
-   "rotulo": "Passo 1",
-   "numero": "1",
-   "titulo": "lista com o que\nvence até\nfim de janeiro.",
-   "apoio": "Documento por documento, com a data de validade ao lado. O que vence em janeiro entra na lista de dezembro.",
-   "chips": [
-    "Validade ao lado do nome"
-   ]
-  },
-  {
-   "tipo": "numero",
-   "tema": "floresta",
-   "rotulo": "Passo 2",
-   "numero": "2",
-   "titulo": "renove o que dá\nantes de sair.",
-   "apoio": "A certidão do FGTS emitida em 18/12 vale até 17/01. Para sessão no fim de janeiro, ela precisa ser emitida de novo na volta.",
-   "chips": [
-    "FGTS: 30 dias"
-   ]
-  },
-  {
-   "tipo": "numero",
-   "tema": "escuro",
-   "rotulo": "Passo 3",
-   "numero": "3",
-   "titulo": "alguém de plantão\npara a primeira\nsemana do ano.",
-   "apoio": "Edital publicado em dezembro pode ter sessão nos primeiros dias úteis de janeiro. Um nome responsável, com a data no calendário.",
-   "chips": [
-    "Nome, não setor"
-   ]
-  },
-  {
-   "tipo": "fecho",
-   "tema": "acento",
-   "assinatura": "institucional",
-   "rotulo": "Conheça a operação na Licit",
-   "titulo": "Cada documento\ncom *a validade ao lado*.",
-   "apoio": "Os documentos da empresa num lugar só, com o aviso antes de vencer.",
-   "chips": [
-    "30 dias sem cartão",
-    "Comece até 19/dez"
-   ],
-   "acao": "Link na bio"
-  }
- ],
- "dezembro": [
-  {
-   "tipo": "capa",
-   "tema": "escuro",
-   "assinatura": "institucional",
-   "rotulo": "Licitações na prática",
-   "titulo": "Por que *dezembro*\ntem tanta licitação?",
-   "apoio": "Não é impressão. O fim do ano mexe com o calendário de compras do governo.",
-   "acao": "Arraste →"
-  },
-  {
-   "tipo": "numero",
-   "tema": "floresta",
-   "rotulo": "Motivo 1",
-   "numero": "1",
-   "titulo": "orçamento,\num ano.",
-   "apoio": "O dinheiro de cada órgão é autorizado para o exercício, que vai de 1º de janeiro a 31 de dezembro.",
-   "chips": [
-    "Ano orçamentário"
-   ]
-  },
-  {
-   "tipo": "numero",
-   "tema": "escuro",
-   "rotulo": "Motivo 2",
-   "numero": "2",
-   "titulo": "o que não foi\nempenhado\nnão passa igual.",
-   "apoio": "Empenho é a reserva do dinheiro para uma compra. O que não virou empenho até 31/12 não segue igual para o ano seguinte.",
-   "chips": [
-    "Lei 4.320/1964"
-   ]
-  },
-  {
-   "tipo": "tempo",
-   "tema": "floresta",
-   "rotulo": "Na prática",
-   "titulo": "O que isso muda\n*para quem vende*.",
-   "marcos": [
-    [
-     "Até 31/12",
-     "O órgão corre para contratar o que planejou para o ano."
-    ],
-    [
-     "Prazo curto",
-     "Pregão de produto fecha em cerca de 8 dias úteis, com feriado no meio."
-    ],
-    [
-     "Janeiro",
-     "Orçamento novo e o plano de contratações do ano."
-    ]
-   ]
-  },
-  {
-   "tipo": "numero",
-   "tema": "escuro",
-   "rotulo": "Para não perder",
-   "numero": "3",
-   "titulo": "olhos nos avisos\nantes do recesso.",
-   "apoio": "A licitação aberta em dezembro pode ter sessão nos primeiros dias de janeiro. Documento em dia e alguém de plantão.",
-   "chips": [
-    "Lei 14.133, art. 55"
-   ]
-  },
-  {
-   "tipo": "fecho",
-   "tema": "acento",
-   "assinatura": "institucional",
-   "rotulo": "Descobrir oportunidades grátis",
-   "titulo": "As licitações abertas\n*pro seu ramo*.",
-   "apoio": "Digita o CNPJ da sua empresa e descubra as licitações abertas pra ela.",
-   "chips": [
-    "Teste grátis, sem cartão",
-    "Comece até 19/dez"
-   ],
-   "acao": "Link na bio"
-  }
- ]
+  "rodape": "Toda a sua operação de licitações",
+  "recesso": [
+    {
+      "tipo": "capa",
+      "tema": "escuro",
+      "assinatura": "institucional",
+      "rotulo": "Operação",
+      "titulo": "A certidão vence\n*no recesso*.",
+      "apoio": "E a sessão é em janeiro. Antes das férias da equipe, vale olhar a validade de cada documento.",
+      "acao": "Arraste →"
+    },
+    {
+      "tipo": "tempo",
+      "tema": "floresta",
+      "rotulo": "Quanto dura cada uma",
+      "titulo": "Validades que\n*não esperam* janeiro.",
+      "marcos": [
+        [
+          "FGTS (CRF)",
+          "30 dias. É a que mais vence no meio do caminho."
+        ],
+        [
+          "Federal e trabalhista",
+          "180 dias cada, contados da emissão."
+        ],
+        [
+          "Estadual e municipal",
+          "Depende do órgão que emite. Confira na própria certidão."
+        ]
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Passo 1",
+      "numero": "1",
+      "titulo": "lista com o que\nvence até\nfim de janeiro.",
+      "apoio": "Documento por documento, com a data de validade ao lado. O que vence em janeiro entra na lista de dezembro.",
+      "chips": [
+        "Validade ao lado do nome"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Passo 2",
+      "numero": "2",
+      "titulo": "renove o que dá\nantes de sair.",
+      "apoio": "A certidão do FGTS emitida em 18/12 vale até 17/01. Para sessão no fim de janeiro, ela precisa ser emitida de novo na volta.",
+      "chips": [
+        "FGTS: 30 dias"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Passo 3",
+      "numero": "3",
+      "titulo": "alguém de plantão\npara a primeira\nsemana do ano.",
+      "apoio": "Edital publicado em dezembro pode ter sessão nos primeiros dias úteis de janeiro. Um nome responsável, com a data no calendário.",
+      "chips": [
+        "Nome, não setor"
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "tema": "acento",
+      "assinatura": "institucional",
+      "rotulo": "Conheça a operação na Licit",
+      "titulo": "Cada documento\ncom *a validade ao lado*.",
+      "apoio": "Os documentos da empresa num lugar só, com o aviso antes de vencer.",
+      "chips": [
+        "30 dias sem cartão",
+        "Comece até 19/dez"
+      ],
+      "acao": "Link na bio"
+    }
+  ],
+  "dezembro": [
+    {
+      "tipo": "capa",
+      "tema": "escuro",
+      "assinatura": "institucional",
+      "rotulo": "Licitações na prática",
+      "titulo": "Por que *dezembro*\ntem tanta licitação?",
+      "apoio": "Não é impressão. O fim do ano mexe com o calendário de compras do governo.",
+      "acao": "Arraste →"
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Motivo 1",
+      "numero": "1",
+      "titulo": "orçamento,\num ano.",
+      "apoio": "O dinheiro de cada órgão é autorizado para o exercício, que vai de 1º de janeiro a 31 de dezembro.",
+      "chips": [
+        "Ano orçamentário"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Motivo 2",
+      "numero": "2",
+      "titulo": "o que não foi\nempenhado\nnão passa igual.",
+      "apoio": "Empenho é a reserva do dinheiro para uma compra. O que não virou empenho até 31/12 não segue igual para o ano seguinte.",
+      "chips": [
+        "Lei 4.320/1964"
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "tema": "floresta",
+      "rotulo": "Na prática",
+      "titulo": "O que isso muda\n*para quem vende*.",
+      "marcos": [
+        [
+          "Até 31/12",
+          "O órgão corre para contratar o que planejou para o ano."
+        ],
+        [
+          "Prazo curto",
+          "Pregão de produto fecha em cerca de 8 dias úteis, com feriado no meio."
+        ],
+        [
+          "Janeiro",
+          "Orçamento novo e o plano de contratações do ano."
+        ]
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Para não perder",
+      "numero": "3",
+      "titulo": "olhos nos avisos\nantes do recesso.",
+      "apoio": "A licitação aberta em dezembro pode ter sessão nos primeiros dias de janeiro. Documento em dia e alguém de plantão.",
+      "chips": [
+        "Lei 14.133, art. 55"
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "tema": "acento",
+      "assinatura": "institucional",
+      "rotulo": "Descobrir oportunidades grátis",
+      "titulo": "As licitações abertas\n*pro seu ramo*.",
+      "apoio": "Digita o CNPJ da sua empresa e descubra as licitações abertas pra ela.",
+      "chips": [
+        "Teste grátis, sem cartão",
+        "Comece até 19/dez"
+      ],
+      "acao": "Link na bio"
+    }
+  ],
+  "operacao": [
+    {
+      "tipo": "capa",
+      "tema": "escuro",
+      "assinatura": "institucional",
+      "rotulo": "Operação",
+      "titulo": "Quem confere\n*o quê* antes da sessão?",
+      "apoio": "Quando todo mundo confere tudo, alguma coisa fica sem conferir. Divida por área.",
+      "acao": "Arraste →"
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Área 1",
+      "numero": "1",
+      "titulo": "comercial:\npreço e\nproposta.",
+      "apoio": "Modelo da proposta, marca e modelo de cada item, prazo de entrega e validade da proposta, conferidos contra o edital.",
+      "chips": [
+        "Modelo do edital"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Área 2",
+      "numero": "2",
+      "titulo": "documentação:\ncertidões e\ndeclarações.",
+      "apoio": "Cada certidão válida na data da sessão e cada declaração que o edital pede, assinada.",
+      "chips": [
+        "Validade na data da sessão"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Área 3",
+      "numero": "3",
+      "titulo": "técnico:\natestados e\namostras.",
+      "apoio": "O atestado que prova o que o edital exige, catálogo e amostra quando o edital pede.",
+      "chips": [
+        "Exigência com a página"
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "tema": "escuro",
+      "rotulo": "A regra",
+      "titulo": "Uma pendência,\n*um dono*, um prazo.",
+      "marcos": [
+        [
+          "Pendência",
+          "O que falta, escrito como tarefa."
+        ],
+        [
+          "Dono",
+          "Uma pessoa, não um setor."
+        ],
+        [
+          "Prazo",
+          "Uma data antes da sessão, não a da sessão."
+        ]
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "tema": "acento",
+      "assinatura": "institucional",
+      "rotulo": "Conheça a operação na Licit",
+      "titulo": "Tarefas com\n*responsável e prazo*",
+      "apoio": "Na Licit, cada pendência da participação tem dono e data, junto do edital.",
+      "chips": [
+        "Teste grátis, sem cartão",
+        "Comece até 31/dez"
+      ],
+      "acao": "Link na bio"
+    }
+  ],
+  "glossario": [
+    {
+      "tipo": "capa",
+      "tema": "escuro",
+      "assinatura": "institucional",
+      "rotulo": "Licitações na prática",
+      "titulo": "Dez palavras do edital\n*que você vai ver em 2027*",
+      "apoio": "Um glossário curto para ler o próximo edital sem travar.",
+      "acao": "Arraste →"
+    },
+    {
+      "tipo": "tempo",
+      "tema": "floresta",
+      "rotulo": "1 a 3",
+      "titulo": "Antes de *participar*.",
+      "marcos": [
+        [
+          "Edital",
+          "O documento com o que vai ser comprado e as regras da disputa."
+        ],
+        [
+          "Termo de referência",
+          "A descrição do que se quer: quantidade, prazo e local de entrega."
+        ],
+        [
+          "Impugnação",
+          "O pedido para corrigir uma regra do edital, feito antes da abertura."
+        ]
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "tema": "escuro",
+      "rotulo": "4 a 6",
+      "titulo": "Na *disputa*.",
+      "marcos": [
+        [
+          "Pregão",
+          "A modalidade de bens e serviços comuns, decidida por preço ou desconto."
+        ],
+        [
+          "Lance",
+          "Cada nova oferta de preço durante a disputa."
+        ],
+        [
+          "Aceitação",
+          "A conferência da proposta de quem ficou em primeiro."
+        ]
+      ]
+    },
+    {
+      "tipo": "tempo",
+      "tema": "floresta",
+      "rotulo": "7 a 9",
+      "titulo": "Nos *documentos*.",
+      "marcos": [
+        [
+          "Habilitação",
+          "A fase que confere se a empresa tem os documentos que o edital exige."
+        ],
+        [
+          "Certidão",
+          "Comprova uma situação da empresa, como estar em dia com o FGTS. Tem validade."
+        ],
+        [
+          "Atestado de capacidade técnica",
+          "Declaração de um cliente de que a empresa já fez algo parecido."
+        ]
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Palavra 10",
+      "numero": "10",
+      "titulo": "homologação.",
+      "apoio": "A aprovação do resultado pela autoridade do órgão. Depois dela vem o contrato ou o pedido de compra.",
+      "chips": [
+        "Lei 14.133, art. 71"
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "tema": "acento",
+      "assinatura": "institucional",
+      "rotulo": "Blog Licitações na prática",
+      "titulo": "Cada etapa,\n*do planejamento ao pagamento*",
+      "apoio": "O artigo \"Como o governo compra\" explica o caminho inteiro. E na Licit, você digita o CNPJ e vê as licitações abertas pra sua empresa.",
+      "chips": [
+        "Teste grátis, sem cartão",
+        "Comece até 31/dez"
+      ],
+      "acao": "Link na bio"
+    }
+  ],
+  "janeiro": [
+    {
+      "tipo": "capa",
+      "tema": "escuro",
+      "assinatura": "institucional",
+      "rotulo": "Operação",
+      "titulo": "Janeiro começa\n*em dezembro*.",
+      "apoio": "Cinco coisas para deixar prontas antes do primeiro edital do ano.",
+      "acao": "Arraste →"
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Passo 1",
+      "numero": "1",
+      "titulo": "certidões\nrenovadas.",
+      "apoio": "A do FGTS vale 30 dias. A emitida antes do recesso pode vencer antes da primeira sessão do ano.",
+      "chips": [
+        "FGTS: 30 dias"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Passo 2",
+      "numero": "2",
+      "titulo": "atestados\nnuma pasta só.",
+      "apoio": "Os atestados de capacidade técnica digitalizados, com uma linha dizendo o que cada um comprova.",
+      "chips": [
+        "O que cada um prova"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Passo 3",
+      "numero": "3",
+      "titulo": "o plano de 2027\ndos órgãos.",
+      "apoio": "O plano de contratações anual mostra o que cada órgão pretende comprar no ano. Procure o dos órgãos que você atende.",
+      "chips": [
+        "Lei 14.133, art. 12, VII"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "escuro",
+      "rotulo": "Passo 4",
+      "numero": "4",
+      "titulo": "cadastro em dia\nnos portais.",
+      "apoio": "Senha, representante e dados da empresa conferidos nos portais onde você disputa.",
+      "chips": [
+        "Antes do primeiro aviso"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "tema": "floresta",
+      "rotulo": "Passo 5",
+      "numero": "5",
+      "titulo": "alguém olhando\nos avisos.",
+      "apoio": "Um nome responsável pelos avisos da primeira quinzena de janeiro, com a data no calendário.",
+      "chips": [
+        "Nome, não setor"
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "tema": "acento",
+      "assinatura": "institucional",
+      "rotulo": "Descobrir oportunidades grátis",
+      "titulo": "Comece 2027\n*com a lista pronta*.",
+      "apoio": "Digita o CNPJ da sua empresa e descubra as licitações abertas pra ela.",
+      "chips": [
+        "Teste grátis, sem cartão",
+        "Comece até 31/dez"
+      ],
+      "acao": "Link na bio"
+    }
+  ]
 }
