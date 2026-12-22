@@ -29,6 +29,7 @@ def gera(k):
     try: j=json.load(urllib.request.urlopen(r,timeout=900))
     except urllib.error.HTTPError as e: return k,'HTTP %s %s'%(e.code,e.read().decode()[:300]),0
     tok=sum(m['tokens'] for m in j.get('usage',{}).get('output_tokens_by_modality',[]) if m['modality']=='video')
+    open('/home/user/licit-conteudo/custos.csv','a').write(f"{__import__('time').strftime('%Y-%m-%d %H:%M')},google-omni,{tok*12/1e6:.4f},{k}\n")
     for s in j.get('steps',[]):
         for c in (s.get('content') or []):
             if isinstance(c,dict) and c.get('type')=='video' and c.get('data'):

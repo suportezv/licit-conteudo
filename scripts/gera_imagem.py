@@ -46,8 +46,20 @@ def chave(nome):
     return v
 
 
+def anota_custo(api, usd, detalhe=""):
+    """Uma linha por chamada paga em custos.csv (fora do git): data, api, US$, detalhe."""
+    import time
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "custos.csv"), "a") as f:
+        f.write(f"{time.strftime('%Y-%m-%d %H:%M')},{api},{usd:.4f},{detalhe}\n")
+
+
 def _resposta(d):
     """Mesma leitura para os dois endpoints da OpenAI."""
+    u = d.get("usage") or {}
+    if u:  # gpt-image-2: US$ 5 texto, 8 imagem de entrada, 30 imagem de saida, por milhao
+        i = u.get("input_tokens_details") or {}
+        anota_custo("openai-imagem", (i.get("text_tokens", 0) * 5 + i.get("image_tokens", 0) * 8 + u.get("output_tokens", 0) * 30) / 1e6,
+                    f"saida {u.get('output_tokens')} entrada {u.get('input_tokens')}")
     if "error" in d:
         return None, str(d["error"].get("message", d["error"]))[:300]
     dados = (d.get("data") or [{}])[0]
