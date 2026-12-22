@@ -12,6 +12,6 @@ C={
 'w7':(4,W+"She looks at the man, half teasing, and says, word for word: \"E pra marcenaria, será que tem?\""),
 'h8':(5,H+"He smiles, eyes on the phone, and says, word for word: \"Vamos ver.\" Then he tilts the phone toward her, she raises both eyebrows, pleasantly surprised, and looks at him. Nobody says anything else."),
 }
-T={'h6':('Agora eu coloquei o CNPJ na Profício Liciti, e vejo o que tá aberto pra minha empresa.','nando',['cnpj','empresa'],4,'eleven_multilingual_v2'),
+T={'h6':('Agora eu coloquei o CNPJ na Profício Licíti e vejo o que tá aberto pra minha empresa.','nando',['cnpj','empresa'],4,'eleven_multilingual_v2'),
 'f':('[casually] Digita o CNPJ da sua empresa e veja as licitações abertas pra ela. [warmly] Grátis.','nando',['cnpj','grátis'])}
 M.roda(C,I,{k:('nando' if k[0]=='h' else 'lu') for k in C},T,sys.argv[1:])

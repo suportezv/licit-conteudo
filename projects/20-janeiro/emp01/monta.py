@@ -27,4 +27,4 @@ def movel(im,t,at):
     return im
 S=[dict(k='h1',v='h1',pre=.25,pos=.1),dict(k='w2',v='w2',pos=.12),dict(k='h3',v='h3',pos=.35),dict(k='w4',v='w4',pos=.12),dict(k='h5',v='h5',zoom=(1.16,.25,.1),pos=.2),dict(k='h6',tela=lista),dict(k='w7',v='w7',zoom=(1.12,.8,.15),pos=.15),dict(k='h8',v='h8',tela=movel,pos=3.1)]
 ev=lambda at,s,T0:[('ar',s('h6')+.15,1),('teclas',at('h6','cnpj')-.35,1),('papel',at('h6','cnpj',True)+.35,1),('toque',at('h6','cnpj',True)+.75,.7),('nota',at('h8','ver')+.8,.9),('toque',at('h8','ver')+1.25,.7)]
-if __name__=='__main__': monta(S,'Licit_Empresarios01_EuSoSabiaDepois_v2.mp4',ev,{'Proficio':'Profissio','Profício':'Profissio','Licite':'Licit','que':'que'},{'depois','concorrente','avisa','semanas','marcenaria'},0.08)
+if __name__=='__main__': monta(S,'Licit_Empresarios01_EuSoSabiaDepois_v3.mp4',ev,{'Proficio':'Profissio','Profício':'Profissio','Licite':'Licit','que':'que'},{'depois','concorrente','avisa','semanas','marcenaria'},0.08)
