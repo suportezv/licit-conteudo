@@ -237,14 +237,14 @@ Componentes prontos no Remotion: `Slide` (carrossel 4:5, tipos `capa`, `etapa`, 
 
 ## Editorias e regras de janeiro/2027 (feedback do usuário em 22/dez/2026)
 
-Plano (26 peças, duas quinzenas, **aguardando aprovação**): `https://claude.ai/artifact/C68Cr4wKg4rqQcesNvZbie`. Dados comerciais (planos, preços, cadastros, regras do teste) são **internos**: ficam no doc e na conversa, **nunca neste repo, que é público**, nem nas peças.
+Plano (26 peças, duas quinzenas, **APROVADO pelo usuário em 22/dez/2026**, com a direção de luz; parte jurídica validada por ele; termos do teste só depois de estarem no site): `https://claude.ai/artifact/C68Cr4wKg4rqQcesNvZbie`. Dados comerciais (planos, preços, cadastros, regras do teste) são **internos**: ficam no doc e na conversa, **nunca neste repo, que é público**, nem nas peças.
 
 - **Oferta aberta prorrogada até 15/jan/2027.** Depois entra um teste grátis com outra regra: não publicar os termos antes de estarem no site.
 - **O governo compra isso**: escolher a compra mais atrativa, não a de maior valor (exclusiva ME/EPP ou com cota, poucos itens, produto comum no ramo, valor que cabe no caixa, prazo sobrando).
 - **Dona Norma**: aprovada, precisa subir de nível. **Nada de luz amarela**: branco neutro, verde-limão em um só objeto por cena (a pasta do processo), clima por situação (expediente, corredor, véspera). Testes em `projects/18-direcao-janeiro/`.
 - **Por Dentro**: pauta não óbvia e relevante; roteiro de tentativa e consequência, planos de 3 a 4 s, fotografia, personagem que age. Medição em `referencias/PADRAO-DESMONTANDO.md`.
 - **Carrossel é formato, não editoria**: só para o que se salva e consulta (lista, passo a passo, comparação, modelo de texto).
-- **Na Licit** (produto) volta: a plataforma é meio, não fim. Problema primeiro, tela depois. O app exige login com verificação que não passa do container: depende de gravação do usuário.
+- **Na Licit** (produto) volta: a plataforma é meio, não fim. Problema primeiro, tela depois. O app exige login: o usuário não grava tela, ele faz o login num navegador que eu navego. Telas na branch `claude/licit-telas-app` (`projects/19-na-licit/`).
 - **De empresário pra empresário** (nova): dois donos conversando, experiência passada que a Licit ajudou a ressignificar (referência: os sócios da construtora). Encenação, nunca apresentada como depoimento.
 - **Mínimo de 25 peças no mês.**
 
