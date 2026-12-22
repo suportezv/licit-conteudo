@@ -5,7 +5,7 @@ V='wHnxjlY53t8X9Oi14Awz'
 F={'n1':'Quem instala ar-condicionado também vende pro governo.',
 'n2':'Olha essa. A Ancine, no Rio de Janeiro. Um milhão e oitocentos mil reais em cento e dezenove aparelhos de ar-condicionado, com a instalação. Proposta até vinte e quatro de dezembro.',
 'n3':'E a instalação tem item próprio no edital: novecentos e trinta e cinco mil reais só em serviço.',
-'n4':'Na Profissio Licíte, você digita o CNPJ e vê as licitações abertas pro que a sua empresa vende.',
+'n4':'Na Profício Liciti, você digita o CNPJ e vê as licitações abertas pro que a sua empresa vende.',
 'n5':'Digita o CNPJ da sua empresa e descubra as licitações abertas pra ela. Teste grátis, sem cartão, pra quem começa até trinta e um de dezembro.'}
 L=list(F)
 for k in sys.argv[1:] or L:

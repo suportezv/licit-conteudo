@@ -28,3 +28,4 @@ projects/**/out/work-*
 projects/**/out/.*hf-transaction*
 projects/**/tmp/
 projects/**/.hyperframes/
+projects/**/out/
