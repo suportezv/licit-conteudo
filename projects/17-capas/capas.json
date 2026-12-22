@@ -1,0 +1,141 @@
+{
+ "lancamento": {
+  "data": "2026-11-10",
+  "serie": "Conheça a Licit",
+  "titulo": "Seu próximo\ncontrato pode\nestar *aqui*",
+  "foto": "../15-ads-pack02/p04/c.png",
+  "dy": 60
+ },
+ "pd1": {
+  "data": "2026-11-12",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "O menor lance\nnem sempre\n*leva*",
+  "foto": "pd1"
+ },
+ "pd2": {
+  "data": "2026-11-18",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Ganhar no preço\nnão é ganhar\n*o contrato*",
+  "foto": "pd2"
+ },
+ "pd3": {
+  "data": "2026-11-25",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Venceu a disputa.\nAí veio\n*o recurso*",
+  "foto": "pd3"
+ },
+ "pd4": {
+  "data": "2026-11-26",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Ganhou a\nlicitação.\n*E o dinheiro?*",
+  "foto": "pd4"
+ },
+ "norma1": {
+  "data": "2026-12-07",
+  "serie": "Dona Norma, pregoeira",
+  "titulo": "Por que eu não\nchamo a empresa\n*da cidade*",
+  "foto": "/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/r04.png"
+ },
+ "gov1": {
+  "data": "2026-12-08",
+  "serie": "O governo compra isso",
+  "titulo": "*R$ 1,55 milhão*\npra reformar\numa escola",
+  "foto": "obra",
+  "dy": -190
+ },
+ "pd5": {
+  "data": "2026-12-09",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Dá pra vender\npro governo\n*sem pregão*",
+  "foto": "pd5",
+  "dy": -230,
+  "foco": [
+   0,
+   0.5
+  ]
+ },
+ "oferta1": {
+  "data": "2026-12-11",
+  "serie": "Oferta de lançamento",
+  "titulo": "dias grátis.\n*Sem cartão*",
+  "cor": "lima",
+  "num": "30"
+ },
+ "gov2": {
+  "data": "2026-12-15",
+  "serie": "O governo compra isso",
+  "titulo": "*R$ 9,4 milhões*\nem carne\npra merenda",
+  "foto": "merenda"
+ },
+ "pd6": {
+  "data": "2026-12-16",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Ganhou a ata.\n*Cadê o pedido?*",
+  "foto": "pd6"
+ },
+ "oferta2": {
+  "data": "2026-12-18",
+  "serie": "Oferta de lançamento",
+  "titulo": "Comece *antes*\ndo recesso",
+  "cor": "lima",
+  "ord": 0,
+  "num": "24/12",
+  "numt": 330
+ },
+ "gov3": {
+  "data": "2026-12-18",
+  "serie": "O governo compra isso",
+  "titulo": "*R$ 490 mil*\nem computador\ne notebook",
+  "foto": "informatica",
+  "ord": 1,
+  "dy": -240
+ },
+ "oferta3": {
+  "data": "2026-12-20",
+  "serie": "Oferta de lançamento",
+  "titulo": "de dezembro.\n*Prorrogamos*",
+  "cor": "lima",
+  "num": "31"
+ },
+ "norma3": {
+  "data": "2026-12-21",
+  "serie": "Dona Norma, pregoeira",
+  "titulo": "O erro de\nproposta que\neu *mais vejo*",
+  "foto": "/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/r08.png"
+ },
+ "gov4": {
+  "data": "2026-12-22",
+  "serie": "O governo compra isso",
+  "titulo": "*R$ 1,8 milhão*\nem ar-condicionado",
+  "foto": "ar",
+  "dy": -60
+ },
+ "norma2": {
+  "data": "2026-12-23",
+  "serie": "Dona Norma, pregoeira",
+  "titulo": "O que mais tira\n*empresa boa*\ndo pregão",
+  "foto": "/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/r01.png",
+  "dy": 190
+ },
+ "pd7": {
+  "data": "2026-12-28",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "A lista do que\na prefeitura\n*vai comprar*",
+  "foto": "pd7",
+  "dy": -230
+ },
+ "norma4": {
+  "data": "2026-12-29",
+  "serie": "Dona Norma, pregoeira",
+  "titulo": "O que todo\nfornecedor devia\nsaber *em 2027*",
+  "foto": "/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/r03.png",
+  "dy": 0
+ },
+ "gov5": {
+  "data": "2027-01-04",
+  "serie": "O governo compra isso",
+  "titulo": "*R$ 2,8 milhões*\nem uniforme\nescolar",
+  "foto": "uniforme",
+  "dy": -280
+ }
+}
