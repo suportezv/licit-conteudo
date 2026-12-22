@@ -1,7 +1,7 @@
 # Por Dentro #8 (piloto): planos animados (Omni) + placar e conta desenhados no tempo da fala + narracao do Juliano + assinatura.
 import sys,os,glob; os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,'../../22-na-licit'); from base import *
 from PIL import ImageFilter
-OUT='../Licit_PorDentro08_BaratoDemais_v1.mp4'; VM=(226,72,60)
+OUT='../Licit_PorDentro08_BaratoDemais_v2.mp4'; VM=(226,72,60)
 P=Peca([f'n{i:02d}' for i in range(1,15)],gap=0.06); at=P.at; S=P.S; T0=P.T0
 # (inicio, clipe, trecho do clipe em s)  | tempo do clipe corre linear entre c0 e c1 ate o proximo plano
 nao=at('n07','não'); pag=at('n09','ia')
@@ -14,10 +14,15 @@ SH=[(0,'a1',0,4.3),(S['n02']-.03,'a1<',4.2,.3),(at('n02','a')-.04,'a2',.2,3.6),(
 E=[len(glob.glob(f'tmp/f/{k}/*.jpg')) for k in ()]
 NF={k:len(glob.glob(f'tmp/f/{k}/*.jpg')) for k in {s[1].strip('<') for s in SH}}
 IMP=[(at('n08','madeira')+.5,14),(pag+.35,18),(nao+.1,8),(at('n03','80')-.75,10),(at('n04','45')-.2,14)]
+MV={'a1':((1.02,.4,.3),(1.22,.35,.25)),'a2':((1.16,.5,.6),(1.02,.5,.5)),'a3':((1.02,.4,.3),(1.2,.6,.45)),'b1':((1.02,.5,.0),(1.02,.5,.0)),'b2':((1.05,.5,.1),(1.3,.55,.12)),'b3':((1.1,.5,.05),(1.4,.45,.08)),
+'c1':((1.5,.5,.8),(1.28,.45,.8)),'d1':((1.45,.05,.95),(1.02,.2,.2)),'e1':((1.02,.7,.4),(1.35,.75,.2)),'f1':((1.02,.5,.2),(1.2,.5,.15)),'g1':((1.02,.5,.5),(1.14,.5,.75)),'g2':((1.18,.3,.4),(1.02,.6,.5)),'g3':((1.15,.8,.5),(1.05,.1,.5)),'g4':((1.02,.5,.5),(1.2,.5,.6)),
+'h1':((1.02,.6,.4),(1.2,.7,.25)),'i1':((1.02,.4,.4),(1.25,.55,.35)),'i2':((1.0,.5,.5),(1.07,.5,.4)),'j1':((1.3,.6,.0),(1.02,.5,.3)),'k2':((1.02,.4,.4),(1.22,.35,.6)),'k1':((1.2,.5,.1),(1.02,.5,.5)),'l1':((1.0,.47,.5),(1.05,.47,.45)),'l2':((1.02,.45,.3),(1.2,.4,.25)),'l3':((1.02,.6,.4),(1.16,.6,.4))}
 def plano(t):
     i=max(j for j,s in enumerate(SH) if t>=s[0]); a,k,c0,c1=SH[i]; b=SH[i+1][0] if i+1<len(SH) else T0; u=(t-a)/(b-a)
-    if k=='b2': im,_=foto('q/b2.png',1.02+.13*ease(u),.5,.42)
-    else: k=k.strip('<'); n=min(max(int((c0+(c1-c0)*u)*30)+1,1),NF[k]); im=Image.open(f'tmp/f/{k}/{n:04d}.jpg').convert('RGB')
+    k=k.strip('<')
+    if NF[k]: n=min(max(int((c0+(c1-c0)*u)*30)+1,1),NF[k]); im=Image.open(f'tmp/f/{k}/{n:04d}.jpg').convert('RGB')
+    else:   # quadro parado com camera: (zoom, foco x, foco y) do inicio ao fim
+        m0,m1=MV.get((k,i),MV.get(k,((1.02,.5,.4),(1.14,.5,.4)))); e=u if (b-a)>1.6 else ease(u); im,_=foto(f'q/{k}.png',*[p+(r-p)*e for p,r in zip(m0,m1)])
     z=1+.03*u; dx=dy=0
     for ti,am in IMP:
         if 0<=t-ti<.4: e=am*(1-(t-ti)/.4)**2; dx+=e*math.sin((t-ti)*95); dy+=e*math.cos((t-ti)*80); z+=.02
@@ -99,7 +104,7 @@ def quadro(t):
         for i,(a,tt) in enumerate(its):
             if t>=tt-.08: kk=back((t-tt+.08)/.3); y=1150+50*(1-kk); caixa(im,50+i*247,y,50+i*247+236,y+130,LIM if a=='Lucro' else GRAF,.94,28); ImageDraw.Draw(im).text((50+i*247+118,y+65),a,font=font(42,600),fill=GRAF if a=='Lucro' else BR,anchor='mm')
         if t>=at('n12','esse'): linhas(im,t,[(at('n12','esse'),'Seu piso','R$ 52 mil',1)],1300)
-    if S['n13']-.03<=t<at('n13','a',occ=2)-.04: placar(im,t,LB,1290)
+    if S['n13']-.03<=t<at('n13','a',occ=2)-.04: placar(im,t,LB,255)
     if t>=S['n14']-.05:
         k=ease((t-S['n14'])/.35); b=im.resize((216,384)).filter(ImageFilter.GaussianBlur(5)).resize((W,H),Image.BICUBIC); im=Image.blend(im,Image.blend(b,Image.new('RGB',(W,H),FLO),.62),k)
         pill(im,W/2,250,'Antes do lance',44,k=back((t-S['n14'])/.3)); y1=430+900*(1-ease((t-S['n14']-.1)/.45)); cartao(im,marca(R1,(40,112,600,228),ease((t-at('n14','valor'))/.7)),60,y1)
@@ -134,7 +139,7 @@ for a,b,w in P.words+[(T0+LEAD+x['start'],T0+LEAD+x['end'],x['text']) for x in f
 flush(); open('tmp/l.ass','w').write(''.join(sub))
 sys.path.insert(0,R+'assets/sfx/licit'); import kit
 ev=kit.eventos([('ar',S['n02']+.3,1),('nota',LA[0][0]+.1,.7),('nota_mi',LA[1][0]+.1,.7),('nota',LA[2][0]+.1,.7),('nota_mi',LA[3][0]+.1,.7),('papel',nao+.1,1.2),('carimbo',at('n09','desclassificado'),1),('nota_sol',at('n10','31'),.9),('nota',at('n11','75'),.8),('nota_sol',at('n12','piso'),.9),('papel',S['n14']+.2,.8),('fecho',T0+.1,1),('teclas',T0+A[0]+.2,.9),('nota_sol',T0+A[2],.9)])
-FO=[(i,s) for i,s in enumerate(SH) if s[1] in ('g1','g2','g3','g4','h1')]  # som direto da cena
+FO=[(i,s) for i,s in enumerate(SH) if s[1]=='h1' and NF['h1']]  # som direto da cena
 cmd=X[:]; fc=[]; mix=[]; n=0
 for k in P.seg+['n15']: cmd+=['-i',f'tmp/{k}.wav']; fc.append(f"[{n}]adelay={int((S[k] if k in S else T0+LEAD)*1000)}:all=1[x{n}]"); mix.append(f'[x{n}]'); n+=1
 for nm,tt,v in ev: cmd+=['-i',nm]; fc.append(f"[{n}]volume={v},adelay={int(max(tt,0)*1000)}:all=1[x{n}]"); mix.append(f'[x{n}]'); n+=1

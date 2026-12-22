@@ -1,6 +1,6 @@
 import sys,os; os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,'..'); from base import *
 P=Peca(['n1','n2','n3','n4','n5']); at=P.at; S=P.S; L=lambda n:Image.open(f'telas/{n}.png').convert('RGB'); q=3.527; r=lambda *a:tuple(v*q for v in a)
-FO='../../17-capas/fotos/aviso15.png'
+FO='../../17-capas/fotos/aviso15m.png'
 C=[(lambda c:c.resize((960,int(c.height*960/c.width)),Image.BICUBIC))(L(n).crop((0,0,1088,650))) for n in ('r2','r3','r4')]
 AN2,AN3,TOPO,FIMC=L('h_an2'),L('h_an3'),L('h_topo'),L('h_fim')
 tAm=at('n1','amanhã'); tCt=at('n1','cartão'); tTr=at('n1','três'); tB=S['n2']-.05; tCn=at('n2','cnpj'); tLi=at('n2','lista')
@@ -9,7 +9,7 @@ def num(im,n,t,t0):
     k=back((t-t0-.1)/.35)
     if k>0: d=ImageDraw.Draw(im); a=58*k; d.ellipse((540-a,175-a,540+a,175+a),fill=LIM); d.text((540,175),str(n),font=font(max(8,int(66*k)),700),fill=GRAF,anchor='mm')
 def cA(t):
-    im,_=foto(FO,1.16+.012*t,.45,.80); sombra(im); d=ImageDraw.Draw(im)
+    im,_=foto(FO,1.0+.010*t,.56,.5); sombra(im); d=ImageDraw.Draw(im)
     if t<tTr-.15:
         for tt,x,a,b in ((tAm-.1,300,'15','de janeiro'),(tCt-.1,780,'R$ 0','sem cartão')):
             if t<tt: continue
@@ -60,4 +60,4 @@ def cE(t):
 CEN=[(0,cA),(tB,cB),(tC,cC),(tD,cD),(tE,cE)]
 ev=[('nota',tAm,1),('papel',tCt,1),('papel',tTr,.9),('papel',tTr+.32,.8),('ar',tB+.15,1),('teclas',tCn-.35,.8),('papel',tLi,.9),('ar',tC+.15,1),('toque',tVa,.9),('toque',tPz,.9),('papel',tX+.15,.8),('ar',tD+.15,1),('nota_mi',tRp,1),('clique',tPg+.2,1),('ar',tE+.15,1),('nota_sol',t15,1)]
 FIX={'Proficio':'Profissio','Licite':'Licit','amanhã,':'amanhã' }
-if __name__=='__main__': print({k:round(v,2) for k,v in S.items()},round(P.T0,2)); render(P,CEN,ev,FIX,'Licit_Aviso_AbertaAteAmanha_v1.mp4',[float(x) for x in sys.argv[1].split(',')] if len(sys.argv)>1 else None)
+if __name__=='__main__': print({k:round(v,2) for k,v in S.items()},round(P.T0,2)); render(P,CEN,ev,FIX,'Licit_Aviso_AbertaAteAmanha_v2.mp4',[float(x) for x in sys.argv[1].split(',')] if len(sys.argv)>1 else None)
