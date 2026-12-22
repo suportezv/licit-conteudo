@@ -10,31 +10,31 @@ Style: L,Sora,64,&H00FFFFFF,&H00FFFFFF,&H00181210,&H80000000,1,0,0,0,100,100,-1,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.43,0:00:01.07,L,,0,0,0,,Quem instala
-Dialogue: 0,0:00:01.13,0:00:02.39,L,,0,0,0,,ar-condicionado também
-Dialogue: 0,0:00:02.47,0:00:03.49,L,,0,0,0,,vende pro governo.
-Dialogue: 0,0:00:03.98,0:00:04.50,L,,0,0,0,,Olha essa:
-Dialogue: 0,0:00:04.82,0:00:06.04,L,,0,0,0,,a Ancine, no Rio
-Dialogue: 0,0:00:06.10,0:00:07.38,L,,0,0,0,,de Janeiro, 1 milhão
-Dialogue: 0,0:00:07.54,0:00:09.04,L,,0,0,0,,e 800 mil reais
-Dialogue: 0,0:00:09.20,0:00:11.20,L,,0,0,0,,em 119 aparelhos de
-Dialogue: 0,0:00:11.30,0:00:12.62,L,,0,0,0,,ar-condicionado, com a
-Dialogue: 0,0:00:12.68,0:00:14.66,L,,0,0,0,,instalação, proposta até
-Dialogue: 0,0:00:14.84,0:00:16.24,L,,0,0,0,,24 de dezembro.
-Dialogue: 0,0:00:16.69,0:00:17.83,L,,0,0,0,,E a instalação tem
-Dialogue: 0,0:00:17.95,0:00:19.29,L,,0,0,0,,item próprio no edital,
-Dialogue: 0,0:00:19.61,0:00:22.03,L,,0,0,0,,935 mil reais só
-Dialogue: 0,0:00:22.07,0:00:22.71,L,,0,0,0,,em serviço.
-Dialogue: 0,0:00:23.24,0:00:24.76,L,,0,0,0,,Na Profissio Licit, você
-Dialogue: 0,0:00:24.84,0:00:26.68,L,,0,0,0,,digita o CNPJ
-Dialogue: 0,0:00:27.14,0:00:28.38,L,,0,0,0,,e vê as licitações
-Dialogue: 0,0:00:28.46,0:00:29.42,L,,0,0,0,,abertas pro que a
-Dialogue: 0,0:00:29.56,0:00:30.68,L,,0,0,0,,sua empresa vende.
-Dialogue: 0,0:00:31.77,0:00:33.13,L,,0,0,0,,Digita o CNPJ da
-Dialogue: 0,0:00:33.23,0:00:34.83,L,,0,0,0,,sua empresa e descubra
-Dialogue: 0,0:00:34.91,0:00:36.47,L,,0,0,0,,as licitações abertas pra
-Dialogue: 0,0:00:36.55,0:00:36.77,L,,0,0,0,,ela.
-Dialogue: 0,0:00:37.09,0:00:37.89,L,,0,0,0,,Teste grátis,
-Dialogue: 0,0:00:38.27,0:00:39.53,L,,0,0,0,,sem cartão, pra quem
-Dialogue: 0,0:00:39.61,0:00:41.41,L,,0,0,0,,começa até 31 de
-Dialogue: 0,0:00:41.49,0:00:41.99,L,,0,0,0,,dezembro.
+Dialogue: 0,0:00:00.43,0:00:01.13,L,,0,0,0,,Quem instala
+Dialogue: 0,0:00:01.23,0:00:02.63,L,,0,0,0,,ar-condicionado também
+Dialogue: 0,0:00:02.79,0:00:03.77,L,,0,0,0,,vende pro governo.
+Dialogue: 0,0:00:04.35,0:00:04.91,L,,0,0,0,,Olha essa:
+Dialogue: 0,0:00:05.23,0:00:06.25,L,,0,0,0,,Campos do Jordão,
+Dialogue: 0,0:00:06.65,0:00:08.01,L,,0,0,0,,interior de São Paulo.
+Dialogue: 0,0:00:08.33,0:00:09.67,L,,0,0,0,,Mais de 3 milhões
+Dialogue: 0,0:00:09.81,0:00:10.87,L,,0,0,0,,e 100 mil reais
+Dialogue: 0,0:00:11.19,0:00:12.55,L,,0,0,0,,em ar-condicionado pras
+Dialogue: 0,0:00:12.61,0:00:13.17,L,,0,0,0,,escolas.
+Dialogue: 0,0:00:13.49,0:00:15.59,L,,0,0,0,,331 aparelhos.
+Dialogue: 0,0:00:15.91,0:00:17.57,L,,0,0,0,,Proposta até 11 de
+Dialogue: 0,0:00:17.67,0:00:18.09,L,,0,0,0,,janeiro.
+Dialogue: 0,0:00:18.70,0:00:19.44,L,,0,0,0,,E não é só
+Dialogue: 0,0:00:19.50,0:00:20.98,L,,0,0,0,,o aparelho, é lote
+Dialogue: 0,0:00:21.10,0:00:21.42,L,,0,0,0,,único.
+Dialogue: 0,0:00:21.72,0:00:23.00,L,,0,0,0,,Quem vencer, entrega e
+Dialogue: 0,0:00:23.08,0:00:25.54,L,,0,0,0,,instala em 38 locais.
+Dialogue: 0,0:00:26.02,0:00:27.52,L,,0,0,0,,Na Profissio Licit, você
+Dialogue: 0,0:00:27.60,0:00:29.24,L,,0,0,0,,digita o CNPJ e
+Dialogue: 0,0:00:29.36,0:00:31.06,L,,0,0,0,,vê as licitações abertas
+Dialogue: 0,0:00:31.18,0:00:31.84,L,,0,0,0,,pro que a sua
+Dialogue: 0,0:00:31.90,0:00:32.76,L,,0,0,0,,empresa vende.
+Dialogue: 0,0:00:33.89,0:00:35.45,L,,0,0,0,,Digita o CNPJ da
+Dialogue: 0,0:00:35.55,0:00:37.01,L,,0,0,0,,sua empresa e veja
+Dialogue: 0,0:00:37.09,0:00:38.69,L,,0,0,0,,as licitações abertas pra
+Dialogue: 0,0:00:38.77,0:00:38.99,L,,0,0,0,,ela.
+Dialogue: 0,0:00:39.41,0:00:39.99,L,,0,0,0,,Grátis.

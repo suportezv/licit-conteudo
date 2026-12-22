@@ -1,12 +1,12 @@
-# O governo compra isso #4: ar-condicionado (Ancine, Rio de Janeiro). Narracao do Juliano.
+# O governo compra isso #4: ar-condicionado (Campos do Jordão/SP; a da Ancine foi suspensa). Narracao do Juliano.
 import sys,json,urllib.request
 sys.path.insert(0,'../../10-ads-dezembro/storyboard-r1'); import gera_omni as G
 V='wHnxjlY53t8X9Oi14Awz'
 F={'n1':'Quem instala ar-condicionado também vende pro governo.',
-'n2':'Olha essa. A Ancine, no Rio de Janeiro. Um milhão e oitocentos mil reais em cento e dezenove aparelhos de ar-condicionado, com a instalação. Proposta até vinte e quatro de dezembro.',
-'n3':'E a instalação tem item próprio no edital: novecentos e trinta e cinco mil reais só em serviço.',
+'n2':'Olha essa. Campos do Jordão, interior de São Paulo. Mais de três milhões e cem mil reais em ar-condicionado pras escolas: trezentos e trinta e um aparelhos. Proposta até onze de janeiro.',
+'n3':'E não é só o aparelho. É lote único: quem vencer entrega e instala, em trinta e oito locais.',
 'n4':'Na Profício Liciti, você digita o CNPJ e vê as licitações abertas pro que a sua empresa vende.',
-'n5':'Digita o CNPJ da sua empresa e descubra as licitações abertas pra ela. Teste grátis, sem cartão, pra quem começa até trinta e um de dezembro.'}
+'n5':'Digita o CNPJ da sua empresa e veja as licitações abertas pra ela. Grátis.'}
 L=list(F)
 for k in sys.argv[1:] or L:
     i=L.index(k); b={'text':F[k],'model_id':'eleven_multilingual_v2','voice_settings':{'stability':0.45,'similarity_boost':0.8,'style':0.35,'speed':1.12}}

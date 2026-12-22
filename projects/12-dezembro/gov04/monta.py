@@ -1,4 +1,5 @@
-# O governo compra isso #4: ar-condicionado na Ancine/RJ (PNCP 04884574000120-1-000051/2026, pregao, ate 24/12).
+# O governo compra isso #4: ar-condicionado nas escolas de Campos do Jordao/SP (PNCP 45699626000176-1-000658/2026, pregao SRP, ate 11/01/2027). 331 aparelhos e 38 locais: edital, p. 39 e 40.
+import sys
 import json,subprocess,os,math
 from PIL import Image, ImageDraw, ImageFont
 R='/home/user/licit-conteudo/'; F=R+'assets/fonts/Sora-Variable.ttf'; FPS=30; W,H=1080,1920
@@ -36,8 +37,8 @@ def at(k,word,fim=False,occ=1):
 T0=t; LEAD=0.6
 nivela('audio/n5.mp3','tmp/n5.wav'); f5=Wd('n5'); tw=lambda p,fim=False:[x['end' if fim else 'start'] for x in f5 if x['text'].lower().startswith(p)][0]
 for x in f5: words.append((T0+LEAD+x['start'],T0+LEAD+x['end'],x['text']))
-T_CAMPO=LEAD-0.1; T_DIG=LEAD+tw('cnpj',True); T_PIL=LEAD+tw('teste')-0.05; T_URL=LEAD+f5[-1]['end']+0.25; DASS=T_URL+2.3
-subprocess.run(['/usr/bin/python3','/home/user/licit-conteudo/projects/10-ads-dezembro/assinatura.py','tmp/ass.mp4']+[f'{v:.2f}' for v in (T_CAMPO,T_DIG,T_PIL,T_URL,DASS)],timeout=600)
+T_CAMPO=LEAD-0.1; T_DIG=LEAD+tw('cnpj',True); T_PIL=LEAD+tw('grátis')-0.05; T_URL=LEAD+f5[-1]['end']+0.25; DASS=T_URL+2.3
+subprocess.run(['/usr/bin/python3','/home/user/licit-conteudo/projects/15-ads-pack02/assinatura2.py','tmp/ass.mp4']+[f'{v:.2f}' for v in (T_CAMPO,T_DIG,T_PIL,T_URL,DASS)],timeout=600)
 FIM=T0+DASS
 grade=Image.new('RGBA',(W,H),(0,0,0,0)); g=ImageDraw.Draw(grade)
 for x in range(0,W,90): g.line((x,0,x,H),fill=(255,255,255,9))
@@ -49,71 +50,53 @@ def pill(d,cx,cy,t,f,fg=GRAF,bg=LIM,pad=(44,22)):
     d.rounded_rectangle((cx-w/2-pad[0],cy-h/2-pad[1],cx+w/2+pad[0],cy+h/2+pad[1]),(h+2*pad[1])//2,fill=bg); d.text((cx,cy),t,font=f,fill=fg,anchor='mm')
 
 # ---------- ancoras
-tIns=at('n1','instala'); tAr=at('n1','ar-condicionado'); tPre=at('n1','governo'); tB=S['n2']; tMau=at('n2','ancine'); tVal=at('n2','1'); tCom=at('n2','119'); tProp=at('n2','proposta')
-tC=S['n3']-0.1; tIt=at('n3','instalação'); tVl=at('n3','935'); tSv=at('n3','serviço')
+tPre=at('n1','governo'); tB=S['n2']; tMau=at('n2','campos'); tVal=at('n2','3'); tCom=at('n2','331'); tProp=at('n2','proposta')
+tC=S['n3']-0.1; tIt=at('n3','aparelho'); tSv=at('n3','lote'); tVl=at('n3','38'); tIn=at('n3','instala')
 tD=S['n4']-0.1; tCn=at('n4','você'); tCnF=at('n4','cnpj',True); tVe=min(at('n4','vê'),tCnF+0.55)
 PNCP=Image.open('telas/m_pncp.png').convert('RGB')
-def split(d,cx,cy,t):
-    k=back((t-0.15)/0.45,1.2)
-    if k<=0: return
-    w=int(700*k); h=int(240*k)
-    d.rounded_rectangle((cx-w//2,cy-h//2,cx+w//2,cy+h//2),40,fill=SUP)
-    if k<0.95: return
-    for i in range(5): d.line((cx-w//2+60,cy+40+i*14,cx+w//2-60,cy+40+i*14),fill=(205,212,220),width=5)
-    on=t>=tAr; d.ellipse((cx+w//2-80,cy-h//2+40,cx+w//2-56,cy-h//2+64),fill=LIM if on else (150,158,170))
-    if on:
-        for j in range(4):
-            ph=((t-tAr)*1.2+j*0.25)%1.0
-            y0=cy+h//2+30+ph*360; al=int(255*(1-ph))
-            d.line((cx-260+j*40,y0,cx-200+j*40,y0+40),fill=(140,200,240),width=8); d.line((cx+80+j*40,y0,cx+140+j*40,y0+40),fill=(140,200,240),width=8)
-    if t>=tIns:
-        kk=back((t-tIns)/0.4,1.2); x=cx-w//2-40-60*(1-kk)
-        d.rounded_rectangle((x-120,cy-30,x-20,cy+30),14,fill=(232,170,60)); d.rectangle((x-170,cy-12,x-120,cy+12),fill=(140,146,155))
+_ft=Image.open(R+'projects/17-capas/fotos/ar.png').convert('RGB'); _ft=_ft.resize((1400,2100),Image.LANCZOS)
+_gr=Image.new('L',(1,H)); _gr.putdata([int(max(max(0,(520-y)/520)*190,min(max((y-1150)/420,0),1)*225)) for y in range(H)]); _gr=_gr.resize((W,H))
 def cenaA(t):
-    im=fundo(FLO); d=ImageDraw.Draw(im)
-    k=back((t-0.1)/0.4); pill(d,W/2,260+30*(1-k),'O governo compra isso',font(46,600)) if t>0.1 else None
-    if t>0.3: d.text((W/2,370),'#4 Climatização',font=font(40),fill=(200,214,206),anchor='mm')
-    d.rectangle((0,560,W,1200),fill=(42,70,58))
-    split(d,W/2,760,t)
-    if t>=tPre:
-        kk=back((t-tPre)/0.35,1.2); f=font(44,600); tx='Compra pública'; wv=d.textlength(tx,font=f)
-        d.rounded_rectangle((W/2-wv/2-40,1400+40*(1-kk),W/2+wv/2+40,1490+40*(1-kk)),45,fill=LIM); d.text((W/2,1445+40*(1-kk)),tx,font=f,fill=GRAF,anchor='mm')
+    z=1+0.035*t; w=int(1180/z); h=int(w*H/W); cx=700; cy=1080; im=_ft.resize((W,H),Image.BILINEAR,box=(cx-w/2,min(cy-h/2,2100-h),cx+w/2,min(cy-h/2,2100-h)+h))
+    im.paste(Image.new('RGB',(W,H),GRAF),(0,0),_gr); d=ImageDraw.Draw(im); k=back((t-0.1)/0.4)
+    if t>0.1: pill(d,W/2,260+30*(1-k),'O governo compra isso',font(46,600))
+    if t>0.3: d.text((W/2,370),'#4 Ar-condicionado',font=font(40),fill=BR,anchor='mm')
+    if t>=tPre: kk=back((t-tPre)/0.35,1.2); pill(d,W/2,1445+40*(1-kk),'Compra pública',font(44,600))
     return im
 def cenaB(t):
     im=fundo(); d=ImageDraw.Draw(im); k=ease((t-tB)/0.5)
     w=960; sc=w/PNCP.width; pg=PNCP.resize((w,int(PNCP.height*sc)),Image.LANCZOS)
     y=290+500*(1-k); d.rounded_rectangle((52,y-8,W-52,y+pg.height+8),20,fill=(60,64,74)); im.paste(pg,(60,int(y))); d=ImageDraw.Draw(im)
     pill(d,W/2,190,'Aberta no PNCP',font(46,600))
-    CH=[(tMau,'Ancine, Rio de Janeiro/RJ',None),(tVal,None,'valor'),(tCom,'119 aparelhos e a instalação',None),(tProp,'Proposta até 24/12',None)]
+    CH=[(tMau,'Prefeitura de Campos do Jordão/SP',None),(tVal,None,'valor'),(tCom,'331 aparelhos para as escolas',None),(tProp,'Proposta até 11/01',None)]
     yy=y+pg.height+50
     for i,(tt,txt,tp) in enumerate(CH):
         if t<tt-0.1: continue
         kk=back((t-tt+0.1)/0.35,1.2); yc=yy+i*115+40*(1-kk)
         if tp=='valor':
-            v=int(1822750*ease((t-tt)/0.8)); s='R$ '+f'{v:,}'.replace(',','.')
+            v=int(3177664*ease((t-tt)/0.8)); s='R$ '+f'{v:,}'.replace(',','.')
             d.rounded_rectangle((90,yc,W-90,yc+98),24,fill=LIM); d.text((130,yc+49),s,font=font(56,600),fill=GRAF,anchor='lm')
         else:
             d.rounded_rectangle((90,yc,W-90,yc+98),24,fill=SUP); d.text((130,yc+49),txt,font=font(44,600),fill=GRAF,anchor='lm')
     return im
+def casa(d,x,y,on):
+    c=LIM if on else (52,56,66); e=GRAF if on else (30,33,41)
+    d.polygon([(x,y+34),(x+42,y),(x+84,y+34)],fill=c); d.rectangle((x+8,y+34,x+76,y+84),fill=c); d.rectangle((x+34,y+52,x+50,y+84),fill=e)
 def cenaC(t):
-    im=fundo(); d=ImageDraw.Draw(im)
-    pill(d,W/2,190,'Itens do edital',font(46,600))
-    IT=[('Item 1','119 aparelhos de 24.000 BTUs',887083),('Item 2','Instalação e montagem',935667)]
-    for i,(a,b_,v) in enumerate(IT):
-        tt=tC+0.15*i; kk=back((t-tt)/0.35,1.2)
-        if t<tt: continue
-        yy=360+i*360+30*(1-kk); foco=(i==1 and t>=tIt)
-        bg=LIM if foco else ((60,64,74) if t>=tIt else SUP); fg=GRAF if (foco or t<tIt) else (170,176,186)
-        d.rounded_rectangle((90,yy,W-90,yy+300),32,fill=bg)
-        d.text((140,yy+60),a,font=font(36),fill=AP if not foco else FLO,anchor='lm'); d.text((140,yy+130),b_,font=font(52,600),fill=fg,anchor='lm')
-        vv=v if not (foco and t<tVl+0.8) else int(v*ease((t-tVl)/0.8)) if t>=tVl else 0
-        if not (foco and t<tVl): d.text((140,yy+225),'R$ '+f'{vv:,}'.replace(',','.'),font=font(60,600),fill=fg if not foco else GRAF,anchor='lm')
-    if t>=tSv:
-        kk=back((t-tSv)/0.35,1.2); f=font(40,600); tx='Só mão de obra e montagem'; wv=d.textlength(tx,font=f)
-        d.rounded_rectangle((W/2-wv/2-40,1130+30*(1-kk),W/2+wv/2+40,1220+30*(1-kk)),45,fill=FLO); d.text((W/2,1175+30*(1-kk)),tx,font=f,fill=BR,anchor='mm')
+    im=fundo(); d=ImageDraw.Draw(im); pill(d,W/2,190,'O que o edital pede',font(46,600))
+    k=back((t-tC)/0.4,1.1); y=330+40*(1-k); d.rounded_rectangle((90,y,W-90,y+290),36,fill=SUP)
+    d.text((140,y+110),'331',font=font(130,700),fill=GRAF,anchor='lm'); x=140+d.textlength('331',font=font(130,700))+36
+    d.text((x,y+82),'aparelhos de',font=font(46,600),fill=FLO,anchor='lm'); d.text((x,y+140),'18.000 BTUs',font=font(46,600),fill=FLO,anchor='lm'); d.text((140,y+232),'split quente e frio, com o kit de instalação',font=font(36),fill=AP,anchor='lm')
+    if t>=tSv: kk=back((t-tSv)/0.35,1.2); pill(d,W/2,712+30*(1-kk),'Lote único: aparelho + instalação',font(44,600))
+    n=int(38*ease((t-tVl)/0.9)) if t>=tVl else 0; kg=ease((t-tIn+0.25)/0.4)
+    if kg>0:
+        oy=60*(1-kg)
+        for i in range(38):
+            l,c=divmod(i,10); casa(d,98+c*89+(89 if l==3 else 0),830+l*112+oy,i<n)
+        if n: d.text((W/2,1360),f'{n} locais',font=font(76,700),fill=BR,anchor='mm')
     return im
 CNPJ='12.345.678/0001-90'
-LST=[('Ancine, Rio de Janeiro/RJ','Ar-condicionado e instalação','R$ 1.822.750','até 24/12'),('Prefeitura de Dourados/MS','Carne para a merenda','R$ 9.472.788','até 28/12'),('Prefeitura de Capão do Leão/RS','Reforma de quadra de escola','R$ 993.310','até 30/12')]
+LST=[('Prefeitura de Campos do Jordão/SP','Ar-condicionado com instalação','R$ 3.177.664','até 11/01'),('Prefeitura de Campo Mourão/PR','Ar-condicionado e instalação','R$ 2.070.738','até 11/01'),('Unesp, Botucatu/SP','Instalação e manutenção','R$ 1.938.068','até 25/01')]
 tEx=10**6; tDoc=10**6; tPg=10**6
 def cenaD(t):
     im=fundo(); d=ImageDraw.Draw(im); pill(d,W/2,190,'profissiolicit.ai',font(44,600))
@@ -122,7 +105,7 @@ def cenaD(t):
         d.text((110,350),'Licitações para sua empresa.',font=font(50,600),fill=GRAF); d.text((110,428),'Digite o CNPJ',font=font(32),fill=AP)
         d.rounded_rectangle((110,480,W-110,580),20,outline=FLO,width=4,fill=BR)
         n=int(len(CNPJ)*cl((t-tCn)/max(tCnF-tCn,0.4))); d.text((144,504),CNPJ[:n]+('|' if n<len(CNPJ) and int(t*4)%2 else ''),font=font(42),fill=GRAF)
-        pr=cl((t-tCnF)/0.15)-cl((t-tCnF-0.15)/0.2); d.rounded_rectangle((110+6*pr,610+4*pr,W-110-6*pr,710-4*pr),20,fill=FLO); d.text((W/2,660),'Descobrir oportunidades grátis',font=font(36,600),fill=BR,anchor='mm')
+        pr=cl((t-tCnF)/0.15)-cl((t-tCnF-0.15)/0.2); d.rounded_rectangle((110+6*pr,610+4*pr,W-110-6*pr,710-4*pr),20,fill=FLO); d.text((W/2,660),'Ver licitações abertas',font=font(36,600),fill=BR,anchor='mm')
         y=760
         for i,(a,b,c,e) in enumerate(LST):
             k=back((t-tVe-0.3*i)/0.35,1.2)
@@ -176,10 +159,9 @@ for a,b,w in words:
     if blk and (a-blk[-1][1]>0.35 or len(blk)>=4 or sum(len(x[2]) for x in blk)+len(w)>22 or blk[-1][2][-1] in '.?!:'): flush()
     blk.append((a,b,w))
 flush(); open('tmp/l.ass','w').write(''.join(sub))
-Sx=R+'remotion/public/sfx/'; CARIMBO='/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/audio/carimbo.wav'; TR=R+'remotion/public/trilha-tech-warm-33s.mp3'
-ev=[('swell',0.1,0.3),('pop',0.25,0.4),('pop',tIns,0.4),('ping',tAr,0.35),('tique',tPre,0.45),('sweep',tB,0.3),('tique',tMau,0.45),('ping',tVal+0.8,0.4),('tique',tCom,0.45),('pop',tProp,0.45),('sweep',tC,0.3),('tique',tC,0.35),('tique',tC+0.15,0.35),('shimmer',tIt,0.35),('ping',tVl+0.8,0.4),('pop',tSv,0.45),('sweep',tD,0.3),('typing',tCn,0.25)]+[('tique',tVe+0.3*i,0.45) for i in range(3)]+[('swell',T0+0.05,0.35),('typing',T0+T_CAMPO+0.2,0.3),('pop',T0+T_PIL,0.5),('shimmer',T0+T_URL,0.35)]
-CAM=lambda nm:nm if nm.startswith('/') else Sx+nm+'.mp3'
-ev=[e for e in ev if os.path.exists(CAM(e[0]))]
+sys.path.insert(0,R+'assets/sfx/licit'); import kit; TR=R+'remotion/public/trilha-tech-warm-33s.mp3'
+ev=[('toque',tPre,1),('ar',tB+0.15,1),('nota',tVal,1),('toque',tCom,.9),('papel',tProp,1),('ar',tC+0.15,1),('papel',tSv,1),('nota_mi',tVl,1),('ar',tD+0.15,1),('teclas',tCn,1),('papel',tVe,1),('toque',tVe+0.35,.8),('toque',tVe+0.7,.7),('fecho',T0+0.1,1),('teclas',T0+T_CAMPO+0.2,.9),('nota_sol',T0+T_PIL,.9)]
+ev=kit.eventos(ev); CAM=lambda nm:nm
 cmd=X[:]; fc=[]; mix=[]
 for i,k in enumerate(SEG+['n5']):
     cmd+=['-i',f'tmp/{k}.wav']; fc.append(f"[{i}]adelay={int((S[k] if k in S else T0+LEAD)*1000)}:all=1[a{i}]"); mix.append(f'[a{i}]')
@@ -187,9 +169,9 @@ n=len(SEG)+1
 for j,(nm,tt,vol) in enumerate(ev):
     cmd+=['-i',CAM(nm)]; fc.append(f"[{n+j}]volume={vol},adelay={int(max(tt,0)*1000)}:all=1[e{j}]"); mix.append(f'[e{j}]')
 cmd+=['-stream_loop','-1','-i',TR]; mi=n+len(ev)
-fc.append(f"[{mi}]volume=0.10,atrim=0:{FIM},afade=t=in:d=1.0,afade=t=out:st={FIM-1.5}:d=1.5[m]"); mix.append('[m]')
-fc.append(''.join(mix)+f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{FIM},loudnorm=I=-14.6:TP=-1.5:LRA=11,alimiter=limit=0.84[o]")
+fc.append(f"[{mi}]volume=0.13,atrim=0:{FIM},afade=t=in:d=1.0,afade=t=out:st={FIM-1.5}:d=1.5[m]"); mix.append('[m]')
+fc.append(''.join(mix)+f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{FIM},loudnorm=I=-13.9:TP=-1.5:LRA=11,volume=1.6dB,alimiter=limit=0.8:level=0[o]")
 subprocess.run(cmd+['-filter_complex',';'.join(fc),'-map','[o]','-ar','48000','tmp/a.wav'],timeout=300)
-OUT='Licit_GovCompra04_ArCondicionado.mp4'
+OUT='Licit_GovCompra04_ArCondicionado_v2.mp4'
 subprocess.run(X+['-i','tmp/v.mp4','-i','tmp/a.wav','-vf',f"ass=tmp/l.ass:fontsdir={R}assets/fonts",'-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',OUT],timeout=900)
 print('dur',dur(OUT),round(T0,2))
