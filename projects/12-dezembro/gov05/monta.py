@@ -1,4 +1,5 @@
 # O governo compra isso #5: uniforme escolar em Cruzeiro/SP (PNCP 46668596000101-1-000270/2026, pregao SRP, ate 15/01/2027).
+import sys
 import json,subprocess,os,math
 from PIL import Image, ImageDraw, ImageFont
 R='/home/user/licit-conteudo/'; F=R+'assets/fonts/Sora-Variable.ttf'; FPS=30; W,H=1080,1920
@@ -156,10 +157,9 @@ for a,b,w in words:
     if blk and (a-blk[-1][1]>0.35 or len(blk)>=4 or sum(len(x[2]) for x in blk)+len(w)>22 or blk[-1][2][-1] in '.?!:'): flush()
     blk.append((a,b,w))
 flush(); open('tmp/l.ass','w').write(''.join(sub))
-Sx=R+'remotion/public/sfx/'; CARIMBO='/home/user/licit-conteudo/projects/10-ads-dezembro/storyboard-r2/audio/carimbo.wav'; TR=R+'remotion/public/trilha-tech-warm-33s.mp3'
-ev=[('swell',0.1,0.3),('pop',0.25,0.4),('tique',tPre,0.45),('sweep',tB,0.3),('tique',tMau,0.45),('ping',tVal+0.8,0.4),('tique',tCom,0.45),('pop',tProp,0.45),('sweep',tC,0.3),('shimmer',tIt,0.35),('ping',tVl+0.8,0.4),('pop',tSv,0.45),('sweep',tD,0.3),('typing',tCn,0.25)]+[('tique',tVe+0.3*i,0.45) for i in range(3)]+[('swell',T0+0.05,0.35),('typing',T0+T_CAMPO+0.2,0.3),('pop',T0+T_PIL,0.5),('shimmer',T0+T_URL,0.35)]
-CAM=lambda nm:nm if nm.startswith('/') else Sx+nm+'.mp3'
-ev=[e for e in ev if os.path.exists(CAM(e[0]))]
+sys.path.insert(0,R+'assets/sfx/licit'); import kit; TR=R+'remotion/public/trilha-tech-warm-33s.mp3'
+ev=[('toque',tPre,1),('ar',tB+0.15,1),('nota',tVal,1),('toque',tCom,.9),('papel',tProp,1),('ar',tC+0.15,1),('toque',tIt,.9),('papel',tSv,1),('nota_mi',tVl,1),('ar',tD+0.15,1),('teclas',tCn,1),('papel',tVe,1),('toque',tVe+0.35,.8),('toque',tVe+0.7,.7),('fecho',T0+0.1,1),('teclas',T0+T_CAMPO+0.2,.9),('nota_sol',T0+T_PIL,.9)]
+ev=kit.eventos(ev); CAM=lambda nm:nm
 cmd=X[:]; fc=[]; mix=[]
 for i,k in enumerate(SEG+['n5']):
     cmd+=['-i',f'tmp/{k}.wav']; fc.append(f"[{i}]adelay={int((S[k] if k in S else T0+LEAD)*1000)}:all=1[a{i}]"); mix.append(f'[a{i}]')
@@ -167,9 +167,9 @@ n=len(SEG)+1
 for j,(nm,tt,vol) in enumerate(ev):
     cmd+=['-i',CAM(nm)]; fc.append(f"[{n+j}]volume={vol},adelay={int(max(tt,0)*1000)}:all=1[e{j}]"); mix.append(f'[e{j}]')
 cmd+=['-stream_loop','-1','-i',TR]; mi=n+len(ev)
-fc.append(f"[{mi}]volume=0.10,atrim=0:{FIM},afade=t=in:d=1.0,afade=t=out:st={FIM-1.5}:d=1.5[m]"); mix.append('[m]')
-fc.append(''.join(mix)+f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{FIM},loudnorm=I=-14.6:TP=-1.5:LRA=11,alimiter=limit=0.84[o]")
+fc.append(f"[{mi}]volume=0.13,atrim=0:{FIM},afade=t=in:d=1.0,afade=t=out:st={FIM-1.5}:d=1.5[m]"); mix.append('[m]')
+fc.append(''.join(mix)+f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{FIM},loudnorm=I=-13.9:TP=-1.5:LRA=11,alimiter=limit=0.8:level=0[o]")
 subprocess.run(cmd+['-filter_complex',';'.join(fc),'-map','[o]','-ar','48000','tmp/a.wav'],timeout=300)
-OUT='Licit_GovCompra05_Uniforme.mp4'
+OUT='Licit_GovCompra05_Uniforme_v2.mp4'
 subprocess.run(X+['-i','tmp/v.mp4','-i','tmp/a.wav','-vf',f"ass=tmp/l.ass:fontsdir={R}assets/fonts",'-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',OUT],timeout=900)
 print('dur',dur(OUT),round(T0,2))

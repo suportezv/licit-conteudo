@@ -5,7 +5,7 @@ V='wHnxjlY53t8X9Oi14Awz'
 F={'n1':'Quem tem confecção também vende pro governo.',
 'n2':'Olha essa. Cruzeiro, interior de São Paulo. Dois milhões e oitocentos mil reais em uniforme escolar: mais de sete mil kits. Proposta até quinze de janeiro.',
 'n3':'E uma parte é reservada pra micro e pequena empresa: setecentos e seis mil reais.',
-'n4':'Na Profissio Licíte, você digita o CNPJ e vê as licitações abertas pro que a sua empresa vende.',
+'n4':'Na Profício Liciti, você digita o CNPJ e vê as licitações abertas pro que a sua empresa vende.',
 'n5':'Digita o CNPJ da sua empresa e veja as licitações abertas pra ela. Grátis.'}
 L=list(F)
 for k in sys.argv[1:] or L:
