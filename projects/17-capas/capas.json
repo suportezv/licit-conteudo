@@ -156,5 +156,17 @@
   "serie": "De empresário pra empresário",
   "titulo": "Eu só fiquei\nsabendo\n*depois*",
   "foto": "../18-direcao-janeiro/empresarios.png"
+ },
+ "licit1": {
+  "data": "2027-01-05",
+  "serie": "Na Licit",
+  "titulo": "O que tem aberto\npra *sua empresa?*",
+  "foto": "../22-na-licit/fotos/aberto.png"
+ },
+ "licit2": {
+  "data": "2027-01-12",
+  "serie": "Na Licit",
+  "titulo": "Certidão vencida\nme tira da\n*licitação?*",
+  "foto": "../22-na-licit/fotos/pergunta_carimbo.png"
  }
 }
