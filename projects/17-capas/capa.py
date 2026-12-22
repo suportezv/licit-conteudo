@@ -11,7 +11,9 @@ def fundo(c):
     if c.get('foto'):
         a=Image.open(c['foto'] if '/' in c['foto'] else f"fotos/{c['foto']}.png").convert('RGB'); z=c.get('zoom',1.0); k=max(W/a.width,H/a.height)*z
         a=a.resize((round(a.width*k),round(a.height*k)),Image.LANCZOS); fx,fy=c.get('foco',(.5,.5)); x=round((a.width-W)*fx); y=round((a.height-H)*fy); im=a.crop((x,y,x+W,y+H)); dy=c.get('dy',0)
-        if dy>0: t=im.crop((0,0,W,dy)).transpose(Image.FLIP_TOP_BOTTOM).filter(ImageFilter.GaussianBlur(28)); n=Image.new('RGB',(W,H)); n.paste(im,(0,dy)); n.paste(t,(0,0)); im=n
+        if dy>0:   # desce a foto; o topo e espelhado e desfocado com emenda suave
+            n=Image.new('RGB',(W,H)); n.paste(im,(0,dy)); n.paste(im.crop((0,0,W,dy)).transpose(Image.FLIP_TOP_BOTTOM),(0,0))
+            m=Image.new('L',(1,H)); m.putdata([int(255*min(max((dy+40-y)/160,0),1)) for y in range(H)]); im=Image.composite(n.filter(ImageFilter.GaussianBlur(24)),n,m.resize((W,H)))
         if dy<0: n=Image.new('RGB',(W,H),GRA); n.paste(im,(0,dy)); im=n
         m=Image.new('L',(1,H)); ini=c.get('grad',860)
         m.putdata([int(max(min(max((y-ini)/420,0),1)**1.1*238, max(0,(470-y)/470)*110)) for y in range(H)]); im.paste(Image.new('RGB',(W,H),GRA),(0,0),m.resize((W,H))); return im
