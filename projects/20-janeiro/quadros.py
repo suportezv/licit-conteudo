@@ -17,5 +17,6 @@ Q={
 def f(k):
     if os.path.exists(k+'.png'): return k,'existe'
     p,r=Q[k]; q=subprocess.run(['python3','../../scripts/gera_imagem.py','openai',p,k+'.png','--tamanho','1024x1536','--modelo','gpt-image-2','--qualidade','high','--ref',r],capture_output=True,text=True,timeout=500); return k,q.returncode,(q.stdout+q.stderr)[-150:]
-with ThreadPoolExecutor(4) as e:
+if __name__=="__main__":
+  with ThreadPoolExecutor(4) as e:
     for r in e.map(f,sys.argv[1:] or Q): print(r,flush=True)

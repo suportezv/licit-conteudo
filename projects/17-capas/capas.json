@@ -180,5 +180,30 @@
   "serie": "O governo compra isso",
   "titulo": "Faz camiseta?\n*Vende pra eles*",
   "foto": "camiseta"
+ },
+ "aviso15": {
+  "data": "2027-01-14",
+  "serie": "Grátis, sem cartão",
+  "titulo": "Aberta até\n*amanhã*",
+  "foto": "fotos/aviso15.png"
+ },
+ "norma6": {
+  "data": "2027-01-13",
+  "serie": "Dona Norma",
+  "titulo": "Não adianta\n*me ligar*",
+  "foto": "fotos/norma6.png"
+ },
+ "pd9": {
+  "data": "2027-01-14",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Sem atestado,\n*como começar?*",
+  "foto": "fotos/pd9.png"
+ },
+ "emp2": {
+  "data": "2027-01-15",
+  "serie": "De empresário pra empresário",
+  "titulo": "Meu pai não\n*acreditava*",
+  "foto": "fotos/emp2.png",
+  "dy": 90
  }
 }

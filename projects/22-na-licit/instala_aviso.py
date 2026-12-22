@@ -1,0 +1,2 @@
+import sys,json,shutil; sys.path.insert(0,'../10-ads-dezembro/storyboard-r1'); import gera_omni as G
+o='aviso/audio/n1'; shutil.copy(f'tom/aviso_n1_{sys.argv[1]}.mp3',o+'.mp3'); s=json.loads(G.mp('https://api.elevenlabs.io/v1/speech-to-text',[('model_id','scribe_v1'),('language_code','pt'),('timestamps_granularity','word')],o+'.mp3','file')); w=[x for x in s['words'] if x['type']=='word']; json.dump(w,open(o+'.json','w'),ensure_ascii=False)
