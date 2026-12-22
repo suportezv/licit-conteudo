@@ -1,3 +1,5 @@
+> **Versão falada final em `video/falas.py`.** O gancho mudou para "Você deu o menor preço da licitação. E mesmo assim, perdeu.", porque no fim ele é desclassificado.
+
 # Por Dentro da Licitação #8 (piloto do novo padrão): barato demais também perde
 
 Publicação: 07/01/2027 12:00. Padrão: tentativa, consequência visível, conserto que cria o próximo problema. O mesmo dono de empresa em todas as cenas. Plano de 3 a 4 s. Sem pausa para curtir. Luz com hora do dia.

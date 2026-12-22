@@ -168,5 +168,11 @@
   "serie": "Na Licit",
   "titulo": "Certidão vencida\nme tira da\n*licitação?*",
   "foto": "../22-na-licit/fotos/pergunta_carimbo.png"
+ },
+ "pd8": {
+  "data": "2027-01-07",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Barato demais\n*também perde*",
+  "foto": "fotos/pd8b.png"
  }
 }

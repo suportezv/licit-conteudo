@@ -1,0 +1,16 @@
+T={
+'n01':"Você deu o menor preço da licitação. E mesmo assim, perdeu.",
+'n02':"Volta um pouco. A prefeitura quer comprar duzentas mesas escolares. Pelas contas dela, valem cem mil reais.",
+'n03':"Você abre com noventa. O concorrente vai a oitenta e cinco. Você, oitenta. Ele, setenta.",
+'n04':"No calor da disputa, você crava quarenta e cinco mil. Menor preço! É seu, né?",
+'n05':"Ainda não. Ficou abaixo da metade do valor estimado. E aí o preço vira suspeito.",
+'n06':"A pregoeira não te elimina na hora. Primeiro ela pergunta: como essa conta fecha?",
+'n07':"Você responde: confia, eu dou um jeito. Não serve.",
+'n08':"Então, abre a conta. Madeira, vinte e dois mil. Mão de obra, catorze. Frete, seis. Imposto, cinco.",
+'n09':"Deu quarenta e sete. E você cobrou quarenta e cinco. Ia pagar pra trabalhar. Desclassificado.",
+'n10':"Agora, e se essa madeira já estivesse no seu galpão, comprada por seis mil? A conta cai pra trinta e um. Com nota fiscal e planilha na mão, o preço baixo fica.",
+'n11':"E em obra, a régua sobe. Abaixo de setenta e cinco por cento do valor estimado, a lei já considera o preço inviável.",
+'n12':"Por isso a conta vem antes do lance. Custo, frete, imposto e o seu lucro. Esse é o seu piso.",
+'n13':"Próxima disputa. Bateu no piso, você para. O concorrente continua descendo, não consegue provar a conta, e a pregoeira chama você.",
+'n14':"Na Profício Licíti, você vê o valor estimado e as exigências do edital antes de entrar na disputa.",
+}
