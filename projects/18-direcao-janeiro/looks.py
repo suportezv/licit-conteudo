@@ -1,0 +1,17 @@
+# Testes de luz e cor para janeiro: Dona Norma em tres momentos e a conversa entre empresarios.
+import subprocess,sys
+from concurrent.futures import ThreadPoolExecutor
+N='../10-ads-dezembro/norma/norma_master.png'
+ID="Same woman as Attachment 1: identical face, age, skin texture, mole on the left cheek, grey curly hair in a loose low bun held by a blue pen, moss green bobble cardigan, cream blouse with small green leaves, tortoiseshell reading glasses on a bead cord. "
+REAL="Looks like a frame from a contemporary Brazilian documentary series shot on a digital cinema camera, 35mm lens, natural skin with pores and slight shine, imperfect real location, no beauty retouching, no text, no logos, no coat of arms. Vertical 9:16 composition with headroom and the lower quarter calm. White balance is neutral, absolutely no yellow, sepia or orange cast. "
+L={
+'norma_expediente':(ID+"Morning at a small Brazilian city hall procurement office. Soft overcast window light from the left at 5600K, whites are truly white, walls painted pale sage green, grey steel cabinets, white paper. She is caught mid-gesture turning from her desk toward the camera, one hand on an open case file, slightly off centre, shoulder of a shelf blurred in the foreground. A single vivid lime green (#A8F27A) document folder on the desk is the only saturated colour in frame. "+REAL,[N]),
+'norma_vespera':(ID+"Early evening, the office is almost empty and the ceiling lights are off. Her face is lit from the side by the cool white light of a computer monitor just outside the frame, with deep forest green (#243D32) shadows filling the room and a dark blue window behind her. She wears the reading glasses, leaning over a document, one finger holding the exact line, tense and concentrated. Low camera, close shot, shallow depth of field. A thin lime green (#A8F27A) folder edge catches the light. Strong contrast but readable face. "+REAL,[N]),
+'norma_corredor':(ID+"She is walking toward the camera along a bright municipal building corridor, carrying a stack of case files with one vivid lime green (#A8F27A) folder on top, speaking to the camera as if someone is filming while walking with her. Handheld framing, slight motion blur in her hands and in people passing in the background, green and white floor tiles, tall windows with clean daylight, waist-up. "+REAL,[N]),
+'empresarios':("Two Brazilian small business owners in real conversation at the open tailgate of a white work van outside a workshop, early morning. On the left a Black man around 45, owner of an air conditioning installation company, dark green polo shirt with dusty sleeves, leaning on the van. On the right a woman around 38, owner of a small furniture workshop, sawdust on her navy apron, holding a paper coffee cup, laughing slightly in disbelief at what he is telling her. They look at each other, not at the camera. Over-the-shoulder feel, 50mm lens, foreground blurred by the van door. Clean cool morning daylight, deep green shadows, one vivid lime green (#A8F27A) toolbox in the van is the only saturated colour. "+REAL,[])}
+def f(k):
+    p,r=L[k]; a=['python3','../../scripts/gera_imagem.py','openai',p,f'{k}.png','--tamanho','1024x1536','--modelo','gpt-image-2','--qualidade','high']
+    for x in r: a+=['--ref',x]
+    q=subprocess.run(a,capture_output=True,text=True); return k,q.returncode,(q.stdout+q.stderr)[-200:]
+with ThreadPoolExecutor(4) as e:
+    for r in e.map(f,sys.argv[1:] or L): print(r)

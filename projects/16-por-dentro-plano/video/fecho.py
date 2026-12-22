@@ -21,6 +21,6 @@ for i in range(n):
         if bg: g.rounded_rectangle((0,0,im.width-1,im.height-1),im.height//2,fill=bg)
         g.text((im.width/2,im.height/2),s,font=f,fill=cor,anchor='mm'); return im
     bota(L,690,.2); bota(txt('Toda a sua operação de licitações',42,400,(244,246,249)),905,.35)
-    bota(txt('Teste grátis, sem cartão',62,600,(16,18,24),(168,242,122)),1070,.6); bota(txt('Para quem começa até 31/dez',44,500,(255,255,255)),1215,.8); bota(txt('profissiolicit.ai',50,600,(168,242,122)),1330,1.0)
+    bota(txt('Teste grátis, sem cartão',62,600,(16,18,24),(168,242,122)),1070,.6); bota(txt('Para quem começa até 15/jan',44,500,(255,255,255)),1215,.8); bota(txt('profissiolicit.ai',50,600,(168,242,122)),1330,1.0)
     fr.paste(card,(0,y)); p.stdin.write(fr.tobytes())
 p.stdin.close(); sys.exit(p.wait())

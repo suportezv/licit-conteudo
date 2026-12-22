@@ -117,3 +117,19 @@ O que não muda: o porco da marca não entra na cena (não tem mãos), o veterin
 10. Quantos personagens por cena e se o protagonista fala (boca animada?).
 
 Rodar `python3 -I scripts/analisa_reel.py <pasta>` e registrar aqui, com a mesma tabela do `PADRAO-MAXAGRO.md`.
+
+## Medição em vídeo (22/dez/2026)
+
+Quatro Shorts da referência (muro de arrimo, casa na encosta, raio-x, estádio) e dois nossos (pregão, dispensa), decupados pelo Gemini a partir do YouTube. Tempos aproximados, sem conferência quadro a quadro. A Graph API não entrega `media_url` dessa conta; o canal do YouTube (`@DesmontandoOMundo`) tem os mesmos vídeos.
+
+| | Referência | Nossos |
+|---|---|---|
+| Duração | 140 a 178 s | 144 a 165 s |
+| Palavras | cerca de 370 (125 a 158 por minuto) | 320 a 375 (133 a 136 por minuto) |
+| Plano médio | 3,3 a 4,2 s em três; cerca de 10 s no muro | 4,7 s (pregão) e 9,6 s (dispensa) |
+| Efeitos | 15 a 20 por minuto (muro) | 15 a 20 por minuto (pregão) |
+
+- **O que sustenta o vídeo é o roteiro**: "Se você faz X, acontece o desastre Y". O personagem tenta, dá errado na tela, conserta, e o conserto cria o próximo problema. São de 5 a 8 rodadas.
+- O desastre está nos primeiros segundos, acontecendo com o personagem.
+- Sem pausa para pedir curtida. A nossa "pausa rapidinha" sai.
+- O acabamento 3D deles também é simples (luz chapada, rosto parado): fotografia, atuação e câmera são onde dá para passar à frente.

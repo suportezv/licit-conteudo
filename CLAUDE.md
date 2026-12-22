@@ -235,6 +235,19 @@ Componentes prontos no Remotion: `Slide` (carrossel 4:5, tipos `capa`, `etapa`, 
 - Trocar só o áudio de um Por Dentro já renderizado: `projects/16-por-dentro-plano/video/remixa.py`; cartela final da série: `fecho.py` na mesma pasta.
 - **Compra real citada: reconferir a situação no PNCP na véspera da publicação** (`/api/consulta/v1/orgaos/<cnpj>/compras/<ano>/<seq>`, campos `situacaoCompraNome` e `dataEncerramentoProposta`). Em 22/dez a compra da Ancine (gov04) apareceu **suspensa** horas antes do post.
 
+## Editorias e regras de janeiro/2027 (feedback do usuário em 22/dez/2026)
+
+Plano (26 peças, duas quinzenas, **aguardando aprovação**): `https://claude.ai/artifact/C68Cr4wKg4rqQcesNvZbie`. Dados comerciais (planos, preços, cadastros, regras do teste) são **internos**: ficam no doc e na conversa, **nunca neste repo, que é público**, nem nas peças.
+
+- **Oferta aberta prorrogada até 15/jan/2027.** Depois entra um teste grátis com outra regra: não publicar os termos antes de estarem no site.
+- **O governo compra isso**: escolher a compra mais atrativa, não a de maior valor (exclusiva ME/EPP ou com cota, poucos itens, produto comum no ramo, valor que cabe no caixa, prazo sobrando).
+- **Dona Norma**: aprovada, precisa subir de nível. **Nada de luz amarela**: branco neutro, verde-limão em um só objeto por cena (a pasta do processo), clima por situação (expediente, corredor, véspera). Testes em `projects/18-direcao-janeiro/`.
+- **Por Dentro**: pauta não óbvia e relevante; roteiro de tentativa e consequência, planos de 3 a 4 s, fotografia, personagem que age. Medição em `referencias/PADRAO-DESMONTANDO.md`.
+- **Carrossel é formato, não editoria**: só para o que se salva e consulta (lista, passo a passo, comparação, modelo de texto).
+- **Na Licit** (produto) volta: a plataforma é meio, não fim. Problema primeiro, tela depois. O app exige login com verificação que não passa do container: depende de gravação do usuário.
+- **De empresário pra empresário** (nova): dois donos conversando, experiência passada que a Licit ajudou a ressignificar (referência: os sócios da construtora). Encenação, nunca apresentada como depoimento.
+- **Mínimo de 25 peças no mês.**
+
 ## Oferta de lançamento (confirmada pelo usuário em 10/nov/2026)
 
 - **30 dias de uso, sem cartão.** Depois dos 30 dias, a contratação é pedida quando o usuário voltar a usar.
@@ -299,3 +312,4 @@ Componentes prontos no Remotion: `Slide` (carrossel 4:5, tipos `capa`, `etapa`, 
 - **22/dez/2026**: capas criadas para os 20 vídeos (15 retroativas entregues ao usuário para troca manual no app). Fila atualizada com capa: gov04 22/12 (480240527; LI 480240603), Dona Norma #4 29/12 (480240688; LI 480240765) e a republicação só no Instagram da Dona Norma #2 em 23/12 (480240831), que não tinha saído lá em 14/12. SFX e trilha da série Por Dentro agora versionados em `assets/sfx/por-dentro/`. Por Dentro #7, plano de contratações anual, em `projects/16-por-dentro-plano/`; O governo compra isso #5, uniforme escolar em Cruzeiro/SP, em `projects/12-dezembro/gov05/`. **Proposta de janeiro** (12 peças, aguardando aprovação): `https://claude.ai/artifact/C68Cr4wKg4rqQcesNvZbie`; números por `projects/11-planejamento-dezembro/insights.py` (281 seguidores, 565 visualizações em 27 peças, Por Dentro com 59%). PCA no PNCP: `pncp.gov.br/api/pncp/v1/orgaos/<cnpj>/pca/<ano>/consolidado` e `/pca/<ano>/<seq>/itens`. `planalto.gov.br` só responde com `curl --http1.1` e cabeçalho de navegador.
 - **22/dez/2026 (tarde)**: gov05 (uniforme) corrigido em nome e efeitos (`Licit_GovCompra05_Uniforme_v3.mp4`) e **antecipado de 04/01 para 22/12 12:00** (480303543; LI 480303666) no lugar do gov04, cuja compra foi suspensa. O gov04 virou rascunho em 04/01 (480303749; LI 480303834), a refazer com outra compra. **Por Dentro #7** (137 s, -14,8 LUFS) agendado para **28/12 12:00** (480304635; LI 480304790), com capa.
 - **22/dez/2026, gov04 refeito** com Campos do Jordão/SP (pregão SRP, 331 aparelhos de 18.000 BTUs, lote único com instalação em 38 locais, R$ 3.177.664,33, até 11/01; 45699626000176-1-000658/2026; quantidades lidas no edital, p. 39 e 40): `Licit_GovCompra04_ArCondicionado_v2.mp4` (42,5 s, -14,4 LUFS), **04/01/2027 12:00** (480319062; LI 480319134), com capa. **Reconferir a compra no PNCP em 03/01** (lembrete agendado não acorda esta sessão). A Dona Norma #4 (29/12) e a republicação da #2 (23/12) ainda levam os efeitos antigos.
+- **22/dez/2026 (fim da manhã)**: fila de 22 a 30/12 com a data trocada de 31/dez para 15/jan (legendas, último cartão dos três carrosséis, cartela do Por Dentro #7; a Dona Norma #4 ganhou o fecho sem data e os efeitos novos no fecho). Ids: 22/12 480403671/480403749 e carrossel 480403888/480403998; 23/12 480404092; 24/12 480404267/480404370; 28/12 480404554/480404667; 29/12 480404766/480404847; 30/12 480404992/480405113; 04/01 segue 480319062/480319134.
