@@ -1,33 +1,93 @@
 # Por Dentro #8 (piloto): planos animados (Omni) + placar e conta desenhados no tempo da fala + narracao do Juliano + assinatura.
 import sys,os,glob; os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0,'../../22-na-licit'); from base import *
 from PIL import ImageFilter
-OUT='../Licit_PorDentro08_BaratoDemais_v2.mp4'; VM=(226,72,60)
+OUT='../Licit_PorDentro08_BaratoDemais_v3.mp4'; VM=(226,72,60)
 P=Peca([f'n{i:02d}' for i in range(1,15)],gap=0.06); at=P.at; S=P.S; T0=P.T0
 # (inicio, clipe, trecho do clipe em s)  | tempo do clipe corre linear entre c0 e c1 ate o proximo plano
 nao=at('n07','não'); pag=at('n09','ia')
+icom=at('n10','nota')-.28
 SH=[(0,'a1',0,4.6),(S['n02']-.03,'a1<',4.6,.3),(at('n02','a')-.04,'a2',.2,3.6),(at('n02','pelas')-.04,'a3',0,3.2),
 (S['n03']-.03,'b1',0,.95),(at('n03','o')-.04,'b2',0,2.6),(at('n03','você',occ=2)-.04,'b3',0,1.5),(at('n03','ele')-.04,'b1',.95,2.05),
 (S['n04']-.03,'b3',1.2,2.4),(at('n04','você')-.02,'c1',.15,4.0),(S['n05']-.05,'d1',.6,5.0),(S['n06']-.03,'e1',0,4.9),
-(S['n07']-.03,'f1',0,1.45),(nao-.12,'f1',1.7,2.7),(S['n08']-.03,'f1',2.7,3.9),(at('n08','madeira')-.06,'g1',.1,2.4),(at('n08','mão')-.04,'g2',.3,2.7),(at('n08','frete')-.04,'g3',.1,2.2),(at('n08','imposto')-.04,'g4',.1,2.4),
-(S['n09']-.03,'h1',0,.95),(pag-.1,'h1',.95,3.9),(S['n10']-.03,'i1',0,4.9),(at('n10','com')-.04,'i2',.1,3.9),(S['n11']-.03,'j1',0,4.95),
+(S['n07']-.03,'f1',0,1.45),(nao-.12,'f1',1.7,2.7),(S['n08']-.03,'f1p',0,0),(at('n08','madeira')-.06,'g1',.1,2.4),(at('n08','mão')-.04,'g2',.3,2.7),(at('n08','frete')-.04,'g3',.1,2.2),(at('n08','imposto')-.04,'g4',.1,2.4),
+(S['n09']-.03,'h1',0,.95),(pag-.1,'h1',.95,3.9),(S['n10']-.03,'i1',0,4.9),(icom,'i2',.1,3.9),(S['n11']-.03,'j1',0,4.95),
 (S['n12']-.03,'k2',.2,3.9),(at('n12','custo')-.04,'k1',0,2.0),(S['n13']-.03,'l1',0,1.5),(at('n13','o')-.04,'l1',1.5,5.9),(at('n13','a',occ=2)-.04,'l2',.2,3.6),(S['n14']-.05,'l3',.4,3.9)]
 E=[len(glob.glob(f'tmp/f/{k}/*.jpg')) for k in ()]
-NF={k:len(glob.glob(f'tmp/f/{k}/*.jpg')) for k in {s[1].strip('<') for s in SH}}
-IMP=[(at('n08','madeira')+.5,14),(pag+.35,18),(nao+.1,8),(at('n03','80')-.75,10),(at('n04','45')-.2,14)]
-MV={'a1':((1.02,.4,.3),(1.22,.35,.25)),'a2':((1.16,.5,.6),(1.02,.5,.5)),'a3':((1.02,.4,.3),(1.2,.6,.45)),'b1':((1.02,.5,.0),(1.02,.5,.0)),'b2':((1.05,.5,.1),(1.3,.55,.12)),'b3':((1.1,.5,.05),(1.4,.45,.08)),
-'c1':((1.5,.5,.8),(1.28,.45,.8)),'d1':((1.45,.05,.95),(1.02,.2,.2)),'e1':((1.02,.7,.4),(1.35,.75,.2)),'f1':((1.02,.5,.2),(1.2,.5,.15)),'g1':((1.02,.5,.5),(1.14,.5,.75)),'g2':((1.18,.3,.4),(1.02,.6,.5)),'g3':((1.15,.8,.5),(1.05,.1,.5)),'g4':((1.02,.5,.5),(1.2,.5,.6)),
-'h1':((1.02,.6,.4),(1.2,.7,.25)),'i1':((1.02,.4,.4),(1.25,.55,.35)),'i2':((1.0,.5,.5),(1.07,.5,.4)),'j1':((1.3,.6,.0),(1.02,.5,.3)),'k2':((1.02,.4,.4),(1.22,.35,.6)),'k1':((1.2,.5,.1),(1.02,.5,.5)),'l1':((1.0,.47,.5),(1.05,.47,.45)),'l2':((1.02,.45,.3),(1.2,.4,.25)),'l3':((1.02,.6,.4),(1.16,.6,.4))}
+NF={k:len(glob.glob(f'tmp/f/{k}/*.jpg')) for k in ('a1','b1','e1','f1','h1','i2','l1')}
+IMP=[]
+# ---------- STOP MOTION: poses a 12 quadros por segundo, cenario travado, camera so com aproximacao lenta ----------
+import cv2, numpy as np
+SM=12
+icom=at('n10','nota')-.28
+def _q(k,n): return f'q/{k}.png' if n==0 else f'p/{k}_{n}.png'
+fr=lambda i,L:[(SH[i][0]+(SH[i+1][0]-SH[i][0])*f,n) for f,n in L]
+def seqs():
+    o={}; nb3=0
+    for i,s in enumerate(SH):
+        k=s[1]
+        if k=='a2': o[i]=fr(i,[(0,0),(.3,1),(.64,2)])
+        elif k=='a3': o[i]=[(0,0),(at('n02','contas'),1),(at('n02','valem'),2),(at('n02','reais')-.1,3)]
+        elif k=='b2': o[i]=fr(i,[(0,0),(.25,1),(.62,2)])
+        elif k=='b3': nb3+=1; o[i]=fr(i,[(0,0),(.35,1),(.75,2)] if nb3==1 else [(0,3),(.4,1),(.72,3)])
+        elif k=='c1': o[i]=[(0,1),(at('n04','45')+.1,0),(at('n04','menor')-.05,2),(at('n04','seu')-.05,3)]
+        elif k=='d1': o[i]=[(0,0),(at('n05','metade')-.1,1),(at('n05','aí')-.05,2),(at('n05','suspeito')-.05,3)]
+        elif k=='f1p': o[i]=fr(i,[(0,1),(.5,2)])
+        elif k=='g1': o[i]=fr(i,[(0,0),(.22,1),(.55,2)])
+        elif k=='g2': o[i]=fr(i,[(0,0),(.3,1),(.65,2)])
+        elif k=='g3': o[i]=fr(i,[(0,0),(.2,1),(.45,2),(.72,3)])
+        elif k=='g4': o[i]=fr(i,[(0,0),(.22,1),(.6,2)])
+        elif k=='i1': o[i]=[(0,0),(at('n10','madeira')-.05,1),(at('n10','galpão')-.1,2),(at('n10','comprada')+.1,1),(at('n10','conta')-.05,3),(at('n10','31')+.25,2)]
+        elif k=='j1': o[i]=[(0,0),(at('n11','sobe')-.1,2),(at('n11','75')-.05,3),(at('n11','valor')-.05,2),(at('n11','lei')-.05,3),(at('n11','inviável')-.05,2)]
+        elif k=='k2': o[i]=fr(i,[(0,0),(.22,1),(.5,2),(.8,3)])
+        elif k=='k1': o[i]=[(0,1),(at('n12','frete')-.1,0),(at('n12','lucro')-.1,2),(at('n12','piso')-.15,3)]
+        elif k=='l2': o[i]=fr(i,[(0,0),(.25,1),(.62,2)])
+        elif k=='l3': o[i]=[(0,0)]
+    return o
+_im={}; _mx={}; _fl={}
+def pimg(k,n):
+    if (k,n) not in _im: _im[k,n]=cv2.imread(_q(k,n))
+    return _im[k,n]
+GX,GY=np.meshgrid(np.arange(1024,dtype=np.float32),np.arange(1536,dtype=np.float32))
+def masca(k):   # onde o boneco se mexe: uniao das diferencas entre poses
+    if k not in _mx:
+        b=pimg(k,0); m=np.zeros(b.shape[:2],np.uint8); n=1
+        while os.path.exists(_q(k,n)): m|=((cv2.GaussianBlur(cv2.absdiff(b,pimg(k,n)),(0,0),6).max(2)>14)*255).astype(np.uint8); n+=1
+        m=cv2.dilate(cv2.morphologyEx(m,cv2.MORPH_CLOSE,np.ones((45,45),np.uint8)),np.ones((25,25),np.uint8)); _mx[k]=cv2.GaussianBlur(m,(0,0),22).astype(np.float32)/255
+    return _mx[k]
+def meio(k,a,b,f):   # quadro intermediario por fluxo optico, dura 1/12 s
+    if (k,a,b) not in _fl:
+        A,B=[cv2.resize(cv2.cvtColor(pimg(k,n),6),(512,768)) for n in (a,b)]; d=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM)
+        _fl[k,a,b]=[cv2.resize(d.calc(x,y,None),(1024,1536))*2 for x,y in ((A,B),(B,A))]
+    F,G=_fl[k,a,b]; mg=np.hypot(F[...,0],F[...,1])[masca(k)>.5]
+    if k=='g3' or mg.size and np.percentile(mg,97)>26: return pimg(k,b)   # gesto grande: corte seco de pose
+    wa=cv2.remap(pimg(k,a),GX-F[...,0]*f,GY-F[...,1]*f,1,borderMode=1); wb=cv2.remap(pimg(k,b),GX-G[...,0]*(1-f),GY-G[...,1]*(1-f),1,borderMode=1)
+    return wb if f>=.5 else wa
+def boneco(i,k,t):
+    L=SEQ[i]; tq_=math.floor(t*SM+1e-6)/SM; j=max(x for x in range(len(L)) if x==0 or tq_>=L[x][0]-1e-6); n=L[j][1]; kk='f1' if k=='f1p' else k
+    if j and tq_-L[j][0]<1/SM: im=meio(kk,L[j-1][1],n,.4)
+    elif j and tq_-L[j][0]<2/SM: im=meio(kk,L[j-1][1],n,.75)
+    else: im=pimg(kk,n)
+    # respiro do boneco: muda a cada 1/6 s, no maximo 2,5 px; cenario parado
+    if kk not in ('g1','g2','g3','g4','l3'):
+        p=math.floor(t*6); m=masca(kk); dx=1.3*math.sin(p*2.1); dy=2.4*math.sin(p*.9)
+        im=cv2.remap(im,GX+m*dx,GY+m*dy,1,borderMode=1)
+    return Image.fromarray(im[...,::-1])
+# camera por plano: (zoom, centro x, centro y) inicio e fim. Sempre aproximacao curta e continua, sem panoramica
+CAM={'a2':((1.02,.5,.55),(1.09,.45,.56)),'a3':((1.04,.5,.5),(1.12,.46,.45)),'b2':((1.04,.45,.4),(1.09,.45,.36)),'b3':((1.04,.45,.4),(1.09,.45,.36)),'c1':((1.24,.47,.66),(1.32,.47,.62)),'d1':((1.0,.45,.5),(1.05,.42,.55)),
+'f1p':((1.02,.5,.4),(1.06,.5,.36)),'g1':((1.03,.5,.6),(1.07,.5,.62)),'g2':((1.03,.5,.5),(1.07,.5,.52)),'g3':((1.0,.42,.5),(1.0,.42,.5)),'g4':((1.03,.5,.5),(1.07,.5,.52)),'i1':((1.03,.45,.5),(1.13,.45,.45)),'j1':((1.0,.45,.5),(1.05,.45,.45)),
+'k2':((1.03,.45,.55),(1.1,.45,.52)),'k1':((1.02,.4,.55),(1.06,.4,.52)),'l2':((1.03,.42,.5),(1.09,.42,.45)),'l3':((1.02,.6,.5),(1.05,.6,.5))}
+SEQ=seqs(); g1i=[i for i,s in enumerate(SH) if s[1]=='g1'][0]; IMP=[(SEQ[g1i][1][0]+.08,8),(pag+.45,8)]
 def plano(t):
     i=max(j for j,s in enumerate(SH) if t>=s[0]); a,k,c0,c1=SH[i]; b=SH[i+1][0] if i+1<len(SH) else T0; u=(t-a)/(b-a)
-    k=k.strip('<')
-    if NF[k]: n=min(max(int((c0+(c1-c0)*u)*30)+1,1),NF[k]); im=Image.open(f'tmp/f/{k}/{n:04d}.jpg').convert('RGB')
-    else:   # quadro parado com camera: (zoom, foco x, foco y) do inicio ao fim
-        m0,m1=MV.get((k,i),MV.get(k,((1.02,.5,.4),(1.14,.5,.4)))); e=u if (b-a)>1.6 else ease(u); im,_=foto(f'q/{k}.png',*[p+(r-p)*e for p,r in zip(m0,m1)])
-    z=1+.03*u; dx=dy=0
-    for ti,am in IMP:
-        if 0<=t-ti<.4: e=am*(1-(t-ti)/.4)**2; dx+=e*math.sin((t-ti)*95); dy+=e*math.cos((t-ti)*80); z+=.02
-    w,h=W/z,H/z; x=(W-w)/2+max(min(dx,(W-w)/2),-(W-w)/2); y=(H-h)/2+max(min(dy,(H-h)/2),-(H-h)/2)
-    return im.resize((W,H),Image.BICUBIC,box=(x,y,x+w,y+h)),SH[i][1]
+    if i in SEQ:
+        A=boneco(i,k,t); c=CAM[k]; z,cx,cy=[p+(r-p)*u for p,r in zip(*c)]; w=864/z; h=1536/z; x=min(max(cx*1024-w/2,0),1024-w); y=min(max(cy*1536-h/2,0),1536-h)
+        im=A.resize((W,H),Image.BICUBIC,box=(x,y,x+w,y+h))
+    else:
+        kk=k.strip('<'); tt=c0+(c1-c0)*u; tt=math.floor(tt*SM)/SM if k[-1]!='<' else tt; n=min(max(int(tt*30)+1,1),NF[kk]); im=Image.open(f'tmp/f/{kk}/{n:04d}.jpg').convert('RGB')
+    for ti,am in IMP:   # so dois impactos: madeira batendo na bancada e pilha caindo
+        if 0<=t-ti<.3:
+            e=am*(1-(t-ti)/.3)**2; dx=e*math.sin((t-ti)*70); dy=e*math.cos((t-ti)*60); g=1.012; w,h=W/g,H/g; im=im.resize((W,H),Image.BICUBIC,box=((W-w)/2+max(min(dx,5),-5),(H-h)/2+max(min(dy,9),-9),(W+w)/2+max(min(dx,5),-5),(H+h)/2+max(min(dy,9),-9)))
+    return im,k
 def caixa(im,x0,y0,x1,y1,cor=GRAF,al=.86,r=34):
     x0,y0,x1,y1=map(int,(x0,y0,x1,y1))
     if x1-x0<4 or y1-y0<4: return
@@ -46,7 +106,7 @@ def placar(im,t,ev,yc=1270,dest=None):
 CU=[('Madeira',22,(168,242,122)),('Mão de obra',14,(112,190,110)),('Frete',6,(74,140,98)),('Imposto',5,(226,232,228))]
 tq=[at('n08','22')-.1,at('n08','14')-.1,at('n08','seis')-.1,at('n08','cinco')-.1]
 def conta(im,t,modo):
-    y=1150; caixa(im,50,y,W-50,y+300); d=ImageDraw.Draw(im); X0,WW,MX=100,880,52
+    y=190; caixa(im,50,y,W-50,y+300); d=ImageDraw.Draw(im); X0,WW,MX=100,880,52
     vs=[c[1]*ease((t-tq[i])/.35) for i,c in enumerate(CU)] if modo=='soma' else [c[1] for c in CU]
     if modo=='estoque': vs[0]=22-16*io((t-at('n10','comprada'))/1.1)
     tot=sum(vs); est=tot>45.05; n=max([-1]+[i for i in range(4) if t>=tq[i]]) if modo=='soma' else -1
@@ -86,24 +146,24 @@ def quadro(t):
     if k=='a1<':
         c=font(60,600); caixa(im,W/2-110,190,W/2+110,320,GRAF,.8,60); d=ImageDraw.Draw(im)
         for x in (W/2-62,W/2+2): d.polygon([(x,255),(x+52,220),(x+52,290)],fill=LIM)
-    if S['n02']<=t<S['n03']-.05: linhas(im,t,[(at('n02','200')-.1,'Mesas escolares','200',0),(at('n02','100')-.1,'Valor estimado','R$ 100 mil',1)])
+    if S['n02']<=t<S['n03']-.05: linhas(im,t,[(at('n02','200')-.1,'Mesas escolares','200',0),(at('n02','100')-.1,'Valor estimado','R$ 100 mil',1)],1235)
     if S['n03']-.03<=t<S['n05']-.05: placar(im,t,LA)
     if S['n05']-.05<=t<S['n06']-.03:
-        linhas(im,t,[(at('n05','metade')-.1,'Metade do estimado','R$ 50 mil',0)],340); linhas(im,t,[(at('n05','valor')+.1,'Seu lance','R$ 45 mil',1)],1330); d=ImageDraw.Draw(im)
+        linhas(im,t,[(at('n05','metade')-.1,'Metade do estimado','R$ 50 mil',0)],340); linhas(im,t,[(at('n05','valor')+.1,'Seu lance','R$ 45 mil',1)],905); d=ImageDraw.Draw(im)
         if t>at('n05','metade'): pill(im,W/2,250,'Regra federal: IN 73/2022, art. 34',34,BR,(40,46,56),k=ease((t-at('n05','metade'))/.3))
     if S['n06']+.9<t<S['n07']-.03: pill(im,W/2,250,'O nome disso é diligência',42,k=back((t-S['n06']-.9)/.3))
     if at('n08','madeira')-.06<=t<S['n09']-.03: conta(im,t,'soma')
     if S['n09']-.03<=t<S['n10']-.03:
         conta(im,t,'fim'); carimbo(im,t,at('n09','desclassificado')-.05,'DESCLASSIFICADO',W/2,900)
-    if at('n10','madeira')-.1<=t<at('n10','com')-.04: conta(im,t,'estoque')
-    if at('n10','com')-.04<=t<S['n11']-.03: linhas(im,t,[(at('n10','nota')-.1,'Nota fiscal da madeira','v',0),(at('n10','planilha')-.1,'Planilha de custos','v',0)])
+    if at('n10','madeira')-.1<=t<icom: conta(im,t,'estoque')
+    if icom<=t<S['n11']-.03: linhas(im,t,[(at('n10','nota')-.1,'Nota fiscal da madeira','v',0),(at('n10','planilha')-.1,'Planilha de custos','v',0)])
     if S['n11']-.03<=t<S['n12']-.03:
         linhas(im,t,[(S['n11']+.3,'Compras e serviços','50%',0),(at('n11','75')-.1,'Obras e engenharia','75%',1)]); pill(im,W/2,250,'Lei 14.133, art. 59, § 4º',34,BR,(40,46,56),k=ease((t-at('n11','75'))/.3) if t>at('n11','75') else 0)
     if at('n12','custo')-.04<=t<S['n13']-.03:
         its=[('Custo',at('n12','custo')),('Frete',at('n12','frete')),('Imposto',at('n12','imposto')),('Lucro',at('n12','lucro'))]; x=50
         for i,(a,tt) in enumerate(its):
-            if t>=tt-.08: kk=back((t-tt+.08)/.3); y=1150+50*(1-kk); caixa(im,50+i*247,y,50+i*247+236,y+130,LIM if a=='Lucro' else GRAF,.94,28); ImageDraw.Draw(im).text((50+i*247+118,y+65),a,font=font(42,600),fill=GRAF if a=='Lucro' else BR,anchor='mm')
-        if t>=at('n12','esse'): linhas(im,t,[(at('n12','esse'),'Seu piso','R$ 52 mil',1)],1300)
+            if t>=tt-.08: kk=back((t-tt+.08)/.3); y=1235+50*(1-kk); caixa(im,50+i*247,y,50+i*247+236,y+130,LIM if a=='Lucro' else GRAF,.94,28); ImageDraw.Draw(im).text((50+i*247+118,y+65),a,font=font(42,600),fill=GRAF if a=='Lucro' else BR,anchor='mm')
+        if t>=at('n12','esse'): linhas(im,t,[(at('n12','esse'),'Seu piso','R$ 52 mil',1)],1380)
     if S['n13']-.03<=t<at('n13','a',occ=2)-.04: placar(im,t,LB,255)
     if t>=S['n14']-.05:
         k=ease((t-S['n14'])/.35); b=im.resize((216,384)).filter(ImageFilter.GaussianBlur(5)).resize((W,H),Image.BICUBIC); im=Image.blend(im,Image.blend(b,Image.new('RGB',(W,H),FLO),.62),k)
