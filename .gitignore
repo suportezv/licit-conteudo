@@ -23,3 +23,8 @@ remotion/out/
 projects/10-ads-dezembro/storyboard-*/tmp/
 projects/10-ads-dezembro/storyboard-*/omni/_v0/
 projects/10-ads-dezembro/entrega/
+
+projects/**/out/work-*
+projects/**/out/.*hf-transaction*
+projects/**/tmp/
+projects/**/.hyperframes/
