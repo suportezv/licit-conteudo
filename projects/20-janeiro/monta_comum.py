@@ -17,6 +17,18 @@ def fundo():
     for x in range(0,W,90): d.line((x,0,x,H),fill=(25,28,35))
     for y in range(0,H,90): d.line((0,y,W,y),fill=(25,28,35))
     return im
+def cenario(q,z=1.25):
+    """fundo de tela: o proprio cenario da cena, desfocado e escurecido, com aproximacao lenta. devolve f(t0,t)"""
+    from PIL import ImageFilter
+    a=Image.open(q).convert('RGB'); k=H*z/a.height; a=a.resize((round(a.width*k),round(H*z)),Image.LANCZOS).filter(ImageFilter.GaussianBlur(16)); a=Image.blend(a,Image.new('RGB',a.size,GRAF),.5)
+    def f(t0,t):
+        e=1-.02*min(max(t-t0,0),7); w,h=W*z*.98*e,H*z*.98*e; x,y=(a.width-w)/2,(a.height-h)/2; return a.resize((W,H),Image.BILINEAR,(x,y,x+w,y+h))
+    return f
+def cresce(t,*ps):
+    """altura que cresce a cada (instante, altura)"""
+    h=ps[0][1]
+    for ta,b in ps[1:]: h+=(b-h)*ease((t-ta)/.28)
+    return h
 def pill(d,cx,cy,t,f,fg=GRAF,bg=LIM):
     w=d.textlength(t,font=f); h=f.size; d.rounded_rectangle((cx-w/2-44,cy-h/2-22,cx+w/2+44,cy+h/2+22),(h+44)//2,fill=bg); d.text((cx,cy),t,font=f,fill=fg,anchor='mm')
 def dur(p): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p]).decode())
