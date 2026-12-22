@@ -27,7 +27,7 @@ def nivela(src,dst,a,d):
     subprocess.run(X+['-i','tmp/x.wav','-af',f"volume={-21-float(m.split('mean_volume:')[1].split('dB')[0]):.2f}dB,alimiter=limit=0.8:level=0,afade=t=in:d=0.03",dst],timeout=60)
 def limpo(x): return x.lower().strip('.,:?!')
 def ts(x): return f"{int(x//3600)}:{int(x%3600//60):02d}:{x%60:05.2f}"
-def monta(SEG,out,eventos,FIX={},DEST=(),trilha=0.10):
+def monta(SEG,out,eventos,FIX={},DEST=(),trilha=0.10,ritmo=1.0):
     t=0.0; A={}; words=[]
     for i,s in enumerate(SEG):
         k=s['k']; w=Wd(k); a=max(w[0]['start']-s.get('pre',0.12),0); b=w[-1]['end']+s.get('pos',0.18)
@@ -40,7 +40,9 @@ def monta(SEG,out,eventos,FIX={},DEST=(),trilha=0.10):
         for x in A[k][3]:
             if limpo(x['text']).startswith(p): return A[k][0]+x['end' if fim else 'start']-A[k][1]
         raise SystemExit(f'ancora {k} {p}')
-    T0=t; LEAD=0.35; F=Wd('f'); f0=max(F[0]['start']-0.05,0); nivela('omni/f_norma.mp3','tmp/f.wav',f0,dur('omni/f_norma.mp3')-f0-0.02)
+    T0=t; LEAD=0.35; F=Wd('f')
+    if ritmo!=1: subprocess.run(X+['-i','omni/f_norma.mp3','-af',f'atempo={ritmo}','tmp/f_r.mp3']); F=[dict(x,start=x['start']/ritmo,end=x['end']/ritmo) for x in F]
+    fs='tmp/f_r.mp3' if ritmo!=1 else 'omni/f_norma.mp3'; f0=max(F[0]['start']-0.05,0); nivela(fs,'tmp/f.wav',f0,dur(fs)-f0-0.02)
     F=[(x['text'],x['start']-f0,x['end']-f0) for x in F]; tw=lambda p,fim=False:[b if fim else a for x,a,b in F if x.lower().startswith(p)][0]
     for x,a,b in F: words.append((T0+LEAD+a,T0+LEAD+b,x))
     TC=LEAD-0.1; TD=LEAD+tw('cnpj',True); TP=LEAD+tw('grátis')-0.05; TU=LEAD+F[-1][2]+0.25; DA=TU+2.2; FIM=T0+DA
@@ -84,5 +86,6 @@ def monta(SEG,out,eventos,FIX={},DEST=(),trilha=0.10):
     fc.append(''.join(mix)+f"amix=inputs={len(mix)}:normalize=0:duration=longest,atrim=0:{FIM},loudnorm=I=-14:TP=-1.5:LRA=11,volume=1dB,alimiter=limit=0.8:level=0[o]")
     subprocess.run(cmd+['-filter_complex',';'.join(fc),'-map','[o]','-ar','48000','tmp/a.wav'],timeout=300)
     subprocess.run(X+['-i','tmp/v.mp4','-i','tmp/a.wav','-vf',f"ass=tmp/l.ass:fontsdir={R}assets/fonts",'-c:v','libx264','-crf','18','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',out],timeout=900)
+    import nivel; nivel.nivel(out)
     lu=subprocess.run(['ffmpeg','-nostdin','-i',out,'-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr.split('Summary:')[1].split()
     print(out,round(dur(out),1),'s','LUFS',lu[lu.index('I:')+1],[(s['k'],round(A[s['k']][0],1)) for s in SEG],'fecho',round(T0,1))
