@@ -137,5 +137,24 @@
   "titulo": "*R$ 2,8 milhões*\nem uniforme\nescolar",
   "foto": "uniforme",
   "dy": -280
+ },
+ "norma5": {
+  "data": "2027-01-06",
+  "serie": "Dona Norma, pregoeira",
+  "titulo": "A primeira coisa\nque eu olho na\n*sua proposta*",
+  "foto": "../20-janeiro/norma05/b.png"
+ },
+ "gov6": {
+  "data": "2027-01-07",
+  "serie": "O governo compra isso",
+  "titulo": "Essa licitação\nnão pede\n*atestado*",
+  "foto": "placas",
+  "dy": 180
+ },
+ "emp1": {
+  "data": "2027-01-08",
+  "serie": "De empresário pra empresário",
+  "titulo": "Eu só fiquei\nsabendo\n*depois*",
+  "foto": "../18-direcao-janeiro/empresarios.png"
  }
 }
