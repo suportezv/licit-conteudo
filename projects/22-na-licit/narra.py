@@ -3,7 +3,13 @@ import sys,json,os,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 A=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,A+'/../10-ads-dezembro/storyboard-r1'); import gera_omni as G
 V='wHnxjlY53t8X9Oi14Awz'
-T={'pergunta':{'n1':'Uma certidão vencida me tira da licitação?',
+T={'valida':{'n1':'A sua certidão está válida hoje. E no dia da licitação?',
+'n2':'Hoje é dia dezenove. A certidão vence dia dois. A sessão é dia quatro. Pra essa licitação, ela não serve.',
+'n3':'Quem tem uma licitação só confere isso de cabeça. Quem tem cinco, deixa passar.',
+'n4':'Na Profício Licíti, cada documento é comparado com o prazo de cada edital.',
+'n5':'Olha essa lista, de um edital de verdade. O FGTS está lá, mas com um aviso: vence antes do envio.',
+'n6b':'Aí dá tempo: você tira a certidão nova, põe no lugar, e continua na disputa.'},
+'pergunta':{'n1':'Uma certidão vencida me tira da licitação?',
 'n2':'Eu fiz essa pergunta pra um edital de verdade: a reforma de um prédio da USP, de cinco milhões e quatrocentos mil reais.',
 'n3':'A resposta veio na hora: em regra, sim. Mas esse edital tem uma exceção.',
 'n4':'Se a certidão venceu depois da data de recebimento das propostas, ela pode ser atualizada.',

@@ -51,3 +51,12 @@ Gerado em 23/12/2026. Arquivos, legenda completa e capa de cada peça em `lista.
 | 45 | 2027-01-14 12:00 | agendado | vídeo 9:16, 108,0 s | Sem atestado, como começar? |  | serve | 108 s, fecho sem data |
 | 46 | 2027-01-14 18:00 | agendado | vídeo 9:16, 42,9 s | Oferta: aberta até amanhã |  | não serve | só vale no dia 14/01 |
 | 47 | 2027-01-15 12:00 | agendado | vídeo 9:16, 38,7 s | Pai e filha: meu pai não acreditava | 2027-01-25 | serve | fecho sem data; obra vence 13h |
+| 48 | 2027-01-19 12:00 | agendado | vídeo 9:16, 48,5 s | Na Licit: a certidão está válida hoje, e na sessão? Tela real |  | serve | fecho sem data; os dias falados (19/01, 02/02, 04/02) são exemplo e envelhecem em fevereiro |
+| 49 | 2027-01-19 18:00 | agendado | carrossel 4:5, 8 lâminas | O edital está errado: prazo e dois modelos de texto |  | serve com cuidado | conteúdo de consulta, bom para salvar; pesquisa de CNPJ só na última lâmina |
+| 50 | 2027-01-20 12:00 | agendado | vídeo 9:16, 45,8 s | Dona Norma: a licitação em que ninguém apareceu |  | serve | fecho sem data; leva direto à pesquisa |
+| 51 | 2027-01-21 12:00 | agendado | vídeo 9:16, 101,7 s | Ganhou, e o preço do material subiu |  | serve | 102 s, fecho sem data |
+| 52 | 2027-01-22 12:00 | agendado | vídeo 9:16, 44,4 s | Dois donos conversando: ganhei e quase quebrei |  | serve | fecho sem data |
+| 53 | 2027-01-26 18:00 | agendado | carrossel 4:5, 8 lâminas | Quem faz o quê: a Licit e você |  | serve | explica o produto etapa por etapa; última lâmina com o CNPJ |
+| 54 | 2027-01-27 12:00 | agendado | vídeo 9:16, 50,3 s | Dona Norma: quando a primeira licitação dá certo |  | serve | fecho sem data |
+| 55 | 2027-01-28 12:00 | agendado | vídeo 9:16, 96,5 s | Sozinho não dá, juntos sim: consórcio |  | serve | 97 s, fecho sem data |
+| 56 | 2027-01-29 12:00 | agendado | vídeo 9:16, 47,6 s | Dois donos conversando: só ela sabia onde estava |  | serve | fecho sem data; dor de quem já licita |

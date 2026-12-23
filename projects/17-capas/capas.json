@@ -205,5 +205,53 @@
   "titulo": "Meu pai não\n*acreditava*",
   "foto": "fotos/emp2.png",
   "dy": 90
+ },
+ "valida": {
+  "data": "2027-01-19",
+  "serie": "Na Licit",
+  "titulo": "Válida hoje.\n*E na sessão?*",
+  "foto": "../22-na-licit/fotos/valida.png"
+ },
+ "norma7": {
+  "data": "2027-01-20",
+  "serie": "Dona Norma",
+  "titulo": "Ninguém\n*apareceu*",
+  "foto": "../20-janeiro/norma07/c.png"
+ },
+ "pd10": {
+  "data": "2027-01-21",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Ganhou, e o\n*preço subiu*",
+  "foto": "../25-por-dentro-reequilibrio/video/p/a1_3.png",
+  "foco": [
+   0.3,
+   0.5
+  ]
+ },
+ "emp3": {
+  "data": "2027-01-22",
+  "serie": "De empresário pra empresário",
+  "titulo": "Ganhei e\n*quase quebrei*",
+  "foto": "../20-janeiro/emp03/b.png"
+ },
+ "norma8": {
+  "data": "2027-01-27",
+  "serie": "Dona Norma",
+  "titulo": "Quando\n*dá certo*",
+  "foto": "../20-janeiro/norma08/b.png"
+ },
+ "pd11": {
+  "data": "2027-01-28",
+  "serie": "Por Dentro da Licitação",
+  "titulo": "Sozinho não dá.\n*Juntos, sim*",
+  "foto": "../26-por-dentro-consorcio/video/q/e1.png",
+  "grad": 1000,
+  "dy": 170
+ },
+ "emp4": {
+  "data": "2027-01-29",
+  "serie": "De empresário pra empresário",
+  "titulo": "Só ela sabia\n*onde estava*",
+  "foto": "../20-janeiro/emp04/b.png"
  }
 }

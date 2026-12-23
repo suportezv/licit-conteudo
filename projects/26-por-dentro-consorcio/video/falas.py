@@ -1,0 +1,16 @@
+T={
+'n01':"O edital pede quatrocentas mesas pra escola. Sozinho, você não dá conta.",
+'n02':"E ainda tem a prova. O edital quer atestado de duzentas. Você já entregou cento e vinte.",
+'n03':"A maioria para aqui. E deixa a vaga pra empresa grande.",
+'n04':"Só que do outro lado da rua tem uma serralheria com o mesmo problema. Ela já entregou cem, e também não alcança.",
+'n05':"As duas empresas podem entrar juntas, como se fossem uma só. O nome disso é consórcio.",
+'n06':"E no consórcio os atestados somam. Cento e vinte seus, com os cem dela: duzentos e vinte. Passou!",
+'n07':"O dinheiro também soma. O patrimônio de uma, com o patrimônio da outra.",
+'n08':"Agora, as regras. Vocês assinam um compromisso e escolhem a empresa líder. É ela que fala com a prefeitura.",
+'n09':"Entrou no consórcio? Não pode entrar sozinho na mesma licitação. Nem disfarçado.",
+'n10':"E a parte que quase ninguém lê: se uma falhar, a outra responde por tudo. Atrasou o ferro dela? A prefeitura cobra de você também.",
+'n11':"Por isso, combinem no papel: quem faz o quê, quem recebe quanto, e o que acontece se alguém parar.",
+'n12':"E confira o edital: ele pode proibir consórcio, mas tem que explicar por quê.",
+'n13':"Ganharam? Registrem o consórcio antes de assinar o contrato. E mãos à obra.",
+'n14':"Na Profício Licíti, você pergunta se o edital aceita consórcio, e a resposta vem com a página.",
+}
