@@ -6,9 +6,9 @@ def lista(im,t,at):
     d.rounded_rectangle((60,y,W-60,y+hh),40,fill=SUP); d.text((112,y+76),'Licitações para sua empresa',font=font(48,600),fill=GRAF,anchor='lm')
     d.rounded_rectangle((112,y+130,W-112,y+230),20,fill=BR,outline=FLO,width=4); n=int(len(CNPJ)*cl((t-a)/(b-a))); d.text((146,y+180),CNPJ[:n]+('|' if n<len(CNPJ) and int(t*4)%2 else ''),font=font(44),fill=GRAF,anchor='lm')
     if t<b+.15: return im
-    yy=y+270+60*(1-back((t-b-.15)/.35)); d.rounded_rectangle((112,yy,W-112,yy+hh-320),30,fill=BR,outline=(214,219,227),width=3)
+    yy=y+270+60*(1-back((t-b-.15)/.35)); fim=max(yy+62,y+hh-50); d.rounded_rectangle((112,yy,W-112,fim),30,fill=BR,outline=(214,219,227),width=3)
     if t<t0+.2:
-        for i,w in enumerate((420,640,520)): d.rounded_rectangle((156,yy+70+i*84,156+w,yy+106+i*84),18,fill=(226,230,236))
+        for i,w in enumerate((420,640,520)): yy+130+i*84<fim and d.rounded_rectangle((156,yy+70+i*84,156+w,yy+106+i*84),18,fill=(226,230,236))
     if t>=t0+.2: d.text((156,yy+72),'Aberta agora',font=font(36,600),fill=AL,anchor='lm')
     if t>=t0+.2: [d.text((156,yy+160+j*74),l,font=font(58,600),fill=GRAF,anchor='lm') for j,l in enumerate(('Reforma e pintura','da quadra do ginásio')) if t>=tp+.12*j]
     if t>=tg: d.text((156,yy+330),'Prefeitura de Três Coroas/RS',font=font(40),fill=AP,anchor='lm')
@@ -25,7 +25,7 @@ def folha(im,t,k,titulo,rot,lin,tem):
     return im
 def edital(im,t,at): return folha(im,t,'f5','Edital do ginásio, Três Coroas/RS',0,[('Obra','pintura da quadra'),('Prazo','até 25/01'),('Vence','menor preço')],[at('f5','pedem')-.1,at('f5','quando')-.1,at('f5','escolhem')-.1])
 def result(im,t,at): return folha(im,t,'f7','Etapa 1 do mesmo ginásio, no PNCP',0,[('Quem ganhou','nome e CNPJ'),('Fechou em','R$ 478.000')],[at('f7','nome')-.1,at('f7','valor')-.1])
-S=[dict(k='p1',v='p1',pre=.25,pos=.12),dict(k='f2',v='f2',pos=.12),dict(k='p3',v='p3',pos=.25),dict(k='f4',tela=lista,pos=.7),dict(k='f5',v='f5',tela=edital,pos=.5),dict(k='p6',v='p6',pos=.15),dict(k='f7',v='f7',tela=result,zoom=(1.14,.55,.2),pos=.9),dict(k='p8',v='p8',zoom=(1.18,.25,.45),pre=1.0,pos=.8)]
+S=[dict(k='p1',v='p1',pre=.25,pos=.12),dict(k='f2',v='f2',pos=.12),dict(k='p3',v='p3',pos=.25),dict(k='f4',tela=lista,pos=.7),dict(k='f5',v='f5',tela=edital,pos=.5),dict(k='p6',v='p6',pos=.15),dict(k='f7',v='f7',tela=result,zoom=(1.14,.55,.2),pos=.55),dict(k='p8',v='p8',zoom=(1.18,.25,.45),pre=.5,pos=.4)]
 ev=lambda at,s,T0:[('ar',s('f4')+.15,1),('teclas',at('f4','cnpj')-.35,1),('papel',at('f4','empresa',True)+.2,.9),('nota',at('f4','três',True)+.9,.8),('toque',at('f5','pedem'),.8),('toque',at('f5','quando'),.8),('toque',at('f5','escolhem'),.8),('toque',at('f7','nome'),.8),('nota_mi',at('f7','valor'),.8)]
 FX={'Proficio':'Profissio','Profício':'Profissio','Licite':'Licit','Liciti':'Licit','Digite':'Digita'}
 if __name__=='__main__': monta(S,sys.argv[1] if len(sys.argv)>1 else 'Licit_Empresarios02_MeuPaiNaoAcreditava_v1.mp4',ev,FX,{'dono','edital','r$ 230 mil','escrito','valor'},0.08)
