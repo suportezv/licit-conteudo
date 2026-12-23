@@ -60,3 +60,6 @@ Gerado em 23/12/2026. Arquivos, legenda completa e capa de cada peça em `lista.
 | 54 | 2027-01-27 12:00 | agendado | vídeo 9:16, 50,3 s | Dona Norma: quando a primeira licitação dá certo |  | serve | fecho sem data |
 | 55 | 2027-01-28 12:00 | agendado | vídeo 9:16, 96,5 s | Sozinho não dá, juntos sim: consórcio |  | serve | 97 s, fecho sem data |
 | 56 | 2027-01-29 12:00 | agendado | vídeo 9:16, 47,6 s | Dois donos conversando: só ela sabia onde estava |  | serve | fecho sem data; dor de quem já licita |
+| 57 | 2027-01-18 12:00 | agendado | vídeo 9:16, 52,0 s | O governo compra isso: laudo de avaliação em SC | 25/01 | serve com cuidado | fecho sem data; compra vence cedo, em 25/01 13h15 |
+| 58 | 2027-01-21 18:00 | agendado | vídeo 9:16, 55,3 s | O governo compra isso: reforma e pintura em Bataguassu/MS | 15/02 | serve | fecho sem data; só micro e pequena empresa; vence 15/02 13h30 |
+| 59 | 2027-01-25 12:00 | agendado | vídeo 9:16, 54,3 s | O governo compra isso: cama, mesa e banho em Limeira/SP | 15/02 | serve | fecho sem data; disputa por item; vence 15/02 9h30 |

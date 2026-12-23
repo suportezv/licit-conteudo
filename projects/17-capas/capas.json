@@ -253,5 +253,24 @@
   "serie": "De empresário pra empresário",
   "titulo": "Só ela sabia\n*onde estava*",
   "foto": "../20-janeiro/emp04/b.png"
+ },
+ "gov8": {
+  "data": "2027-01-18",
+  "serie": "O governo compra isso",
+  "titulo": "Engenheiro\nou arquiteto?\n*Tem laudo aqui*",
+  "foto": "laudo"
+ },
+ "gov9": {
+  "data": "2027-01-21",
+  "serie": "O governo compra isso",
+  "titulo": "Uma obra\nque cabe na\n*sua empresa*",
+  "foto": "pintura",
+  "ord": 1
+ },
+ "gov10": {
+  "data": "2027-01-25",
+  "serie": "O governo compra isso",
+  "titulo": "Vende roupa\nde cama?\n*Vende pra eles*",
+  "foto": "enxoval"
  }
 }
