@@ -3,7 +3,13 @@ import sys,json,os,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 A=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,A+'/../10-ads-dezembro/storyboard-r1'); import gera_omni as G
 V='wHnxjlY53t8X9Oi14Awz'
-T={'valida':{'n1':'A sua certidão está válida hoje. E no dia da licitação?',
+T={'agenda':{'n1':'Seis licitações na mesma semana. Quem lembra de tudo isso?',
+'n2':'Foi assim uma semana de dezembro, numa construtora de São Paulo. Duas sessões na segunda. Depois uma por dia, de terça até sexta.',
+'n3':'E na terça ainda vencia a certidão do FGTS. Sozinha, ela afetava vinte e duas licitações.',
+'n4':'Se as sessões ficam numa planilha e as certidões em outra, uma não avisa a outra.',
+'n5':'Na Profício Licíti, fica tudo na mesma agenda. A data vem do edital. A validade vem do documento. E aparece quanto falta pra cada entrega.',
+'n6b':'Você abre a segunda-feira já sabendo o que vem primeiro.'},
+'valida':{'n1':'A sua certidão está válida hoje. E no dia da licitação?',
 'n2':'Hoje é dia dezenove. A certidão vence dia dois. A sessão é dia quatro. Pra essa licitação, ela não serve.',
 'n3':'Quem tem uma licitação só confere isso de cabeça. Quem tem cinco, deixa passar.',
 'n4':'Na Profício Licíti, cada documento é comparado com o prazo de cada edital.',

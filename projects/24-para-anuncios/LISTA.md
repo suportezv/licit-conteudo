@@ -63,3 +63,4 @@ Gerado em 23/12/2026. Arquivos, legenda completa e capa de cada peça em `lista.
 | 57 | 2027-01-18 12:00 | agendado | vídeo 9:16, 52,0 s | O governo compra isso: laudo de avaliação em SC | 25/01 | serve com cuidado | fecho sem data; compra vence cedo, em 25/01 13h15 |
 | 58 | 2027-01-21 18:00 | agendado | vídeo 9:16, 55,3 s | O governo compra isso: reforma e pintura em Bataguassu/MS | 15/02 | serve | fecho sem data; só micro e pequena empresa; vence 15/02 13h30 |
 | 59 | 2027-01-25 12:00 | agendado | vídeo 9:16, 54,3 s | O governo compra isso: cama, mesa e banho em Limeira/SP | 15/02 | serve | fecho sem data; disputa por item; vence 15/02 9h30 |
+| 60 | 2027-01-26 12:00 | agendado | vídeo 9:16, 51,3 s | Na Licit: 6 licitações na mesma semana |  | serve | fecho sem data e sem compra citada; dor de quem já licita |

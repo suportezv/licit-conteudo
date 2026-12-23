@@ -272,5 +272,12 @@
   "serie": "O governo compra isso",
   "titulo": "Vende roupa\nde cama?\n*Vende pra eles*",
   "foto": "enxoval"
+ },
+ "agenda": {
+  "data": "2027-01-26",
+  "serie": "Na Licit",
+  "titulo": "6 licitações\nna mesma\n*semana*",
+  "foto": "../22-na-licit/fotos/agenda.png",
+  "dy": 110
  }
 }
